@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-11-29T03:58:02.487406+09:00",
+  "data_updated_at": "2026-11-29T04:58:28.167384+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.08,
       "change_unit": "pp",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-11-29T03:58:02.487406+09:00",
+      "fetched_at": "2026-11-29T04:58:28.167384+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.09,
       "change_unit": "pp",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-11-29T03:58:02.487406+09:00",
+      "fetched_at": "2026-11-29T04:58:28.167384+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -150,59 +150,59 @@
     ],
     "bonds": [
       {
-        "title": "11월 28일 금 가격: 세계 금 가격이 2주 연속 하락 후 첫 주간 상승세를 기록했으며, 국내 금 가격도 급등했습니다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFJjN1hVZlg0WTBvU3VnUUZvV0JiMG1QdE55cERNbmZMczVXR1ViNUZJN2tMUWNldHJFR0pjWmpaT1ZPRVVZN2FhRGlLYjhlTUp5Z3BXR292dVJjbUVnZ0hvYUQ0cG9Fa3h5Yi0xQmd6Nl93NlNKQWJBeWt0bXNXSzh3cEQtYjJtbXA4Y1dhVzlHSDF1eHhrR1F6em1oMWFtbnktbG1hc2w3VC1TR29jVGk2dG9LWmNuSEtpeGpCVW53QVBmYkpuMHdlMTNqQ28?oc=5",
-        "published_at": "2026-11-28T14:04:43+00:00",
-        "id": "bonds-0"
-      },
-      {
         "title": "미국 증시는 기술주 상승세를 주도하며 강하게 반등했다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjgxVFc5Z2xaV1lLWnp4aE4xNHMtdHFXb0h6akp3SWtoRXdBWWFlaXg4cXBZUi1oS0xubG1zaGxxOUFma25NTUkzcllheVBteUZpd2xKdkM1RFVvem9lZWRQRF9QYUktOUxfaEEwRVN0QUZ1RUI1RHVaRlZ3cUI5SktEdHNsUUhLblc1Y19PNUdDcjQ?oc=5",
         "published_at": "2026-11-28T06:16:22+00:00",
-        "id": "bonds-1"
+        "id": "bonds-0"
       },
       {
         "title": "AI 하락론자도 공매도 청산, 주가 바닥 찍었나 [트럼프 스톡커]",
         "publisher": "서울경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQ2g5OXpFdTNJVldsVVVkRHVrM1FfZHowbkVfUk1kbEVBZVVNNm9tN2NFblB0VS16LTZqcEFFWHMxR0dtMTVVRjdSSGlrN2g5U2fSAVNBVV95cUxNcFFiN2hnZ1kyQmpLTGFkd0tSb0ZCZDlXNWNYOXYxNERyd3BOYVlFcnlwRVNoaDRQN0Nja2pjVnJ1RWFzYXRjOWkzdHY0UlNuYjJ2cw?oc=5",
         "published_at": "2026-11-28T04:40:48+00:00",
-        "id": "bonds-2"
-      },
-      {
-        "title": "금 가격, 주간 회복세로 마감, 큰 시험대에 오르다",
-        "publisher": "Laodong.vn",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMm1EdWRFY2ZUN09kU29VaDBTaWRUSXpVLTFwQ0ZqeUVhV1lPR3QtM3g5bS1oU0hqcWZoMHFEYkFaNE9sVlJUdU1qeno2ZVp2SUZEZFpUeEVIM1pONEFPVzdwZ0Nuc05HUi1rZ2wyUkk3LU5vVE83bURRR1kxNHRDWHJhTlptWkNUSXl6QVViWENpOTBjWEtWYTNoVWkyVG1TXzhqNVNqNW1WcjVERkJjaVRB?oc=5",
-        "published_at": "2026-11-28T04:18:24+00:00",
-        "id": "bonds-3"
+        "id": "bonds-1"
       },
       {
         "title": "블랙 프라이데이 이후 미국 증시는 강하게 반등했습니다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0Zaa2owQ0V5RmExWEFHNEpERnZKOWxiUkpNQ0dJQnBIQUQwMk11ekMxZDZMRGhSQkNSblZpQkZmVERQY1lTVTFzb0ttNjJYM3pJNmhSUk9zMzhIWlB5dlZPay01WHFLTGdXVEhZMHpWcngwd1VrUWJIMFlHRmFBQzBYLWg?oc=5",
         "published_at": "2026-11-28T03:53:44+00:00",
-        "id": "bonds-4"
+        "id": "bonds-2"
       },
       {
         "title": "[11월 넷째 주 세계경제동향 브리핑] 코스닥 9.8% 급등…한미 증시 동반 반등",
         "publisher": "기호일보",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3X2FRWHd4ODNHM3U1bDV6MTZycmkwejFiN1JEM0Q1TDBLLXRPWVN4UUg4cXp0ajdZYUJGdHRfMkprN2NmTENJUHNWQkpWanExQXVsTV9wRGNicDlONWxiaG4xMHhXWWFUOC1mMmNvUQ?oc=5",
         "published_at": "2026-11-28T01:34:08+00:00",
-        "id": "bonds-5"
+        "id": "bonds-3"
       },
       {
         "title": "8거래일 연속 하락하더니…美 10년물 국채금리 '반등'",
         "publisher": "SBS Biz",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wOFZmVHc5TUlFOXF2Q1FtM0dKWHZiWmdwYTBmbk5ZazR0UTJqYnB2ZW4yZjkyZnZadkZjQ0h0SXJLLWo0UHVBWTRIS3o0ME5pdkhN?oc=5",
         "published_at": "2026-11-28T00:59:00+00:00",
-        "id": "bonds-6"
+        "id": "bonds-4"
+      },
+      {
+        "title": "8거래일 내리던 美 10년물 금리, 4.936%로 반등 : 금융",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJQXJDZURmRVdnb19RRDhXLUtiQWhvMFhkUGh5TXRIQmpJNDZMcGFqaFdJdFJrVEJaM2V3UEpudG9KcHA2TUVyc283RQ?oc=5",
+        "published_at": "2026-11-28T00:56:48+00:00",
+        "id": "bonds-5"
       },
       {
         "title": "美 10년물 국채금리 8거래일 연속 하락 뒤 반등",
         "publisher": "한국경제TV",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0VBZXY5X3htMzlZOEhjS3NTeVZwZ2pNMkFSeWVUT1dFVFZfTlpxTzNNb0xWRzNOYjd2bm9ta2s0dGtCUkZGMzJIUllQLUdUcU9iUUtBbHYtV2pYdVllUkVQVlVhRjdUZG5jdTQzWmx2N3lsQVg2cllDWElnRmNxbA?oc=5",
         "published_at": "2026-11-28T00:39:00+00:00",
+        "id": "bonds-6"
+      },
+      {
+        "title": "'투자하는 모든 것이 결국 손실을 가져올 때' 투자자들은 어디에 돈을 투자해야 할까요?",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFZ4UWpoRXdWRmY2QWwzbW5mTlFZMl9YZFdsTm9jNUpVX3dOaFJ6bEkxb1hJVHJfdVJtZXNZdzVpWkstdDc4RVoxWXU0Y2t6VVFzUG1LWVBjc2R6VXZUaTdCVzExZG5nNHFHa2VDbnBGV2tPYkRxUEcwekFyN3R2Tg?oc=5",
+        "published_at": "2026-11-27T23:31:06+00:00",
         "id": "bonds-7"
       }
     ]
