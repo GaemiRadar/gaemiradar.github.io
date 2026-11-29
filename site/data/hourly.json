@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-11-29T20:54:45.029608+09:00",
+  "data_updated_at": "2026-11-29T22:06:07.685195+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.08,
       "change_unit": "pp",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-11-29T20:54:45.029608+09:00",
+      "fetched_at": "2026-11-29T22:06:07.685195+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.09,
       "change_unit": "pp",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-11-29T20:54:45.029608+09:00",
+      "fetched_at": "2026-11-29T22:06:07.685195+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -69,47 +69,47 @@
         "id": "stocks_kr-4"
       },
       {
+        "title": "외국인·기관 동반 매수에 코스피 4.34% 상승",
+        "publisher": "유스연합",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LQ200TzQyXzZxcXdoVHF3SDJYUkhSWUFfLUhfRXBKSXN1SC1HNXdzRWVnN0NRZnpEN01ULUs5Z0NBVmI5X05nZzVzQlpFUndheTJB?oc=5",
+        "published_at": "2026-11-28T03:54:50+00:00",
+        "id": "stocks_kr-5"
+      },
+      {
         "title": "[아침 경제 브리핑] 11월 28일…중국 증시 급등·코스피 반등·종부세 증가 外 : 경제",
         "publisher": "재경일보",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbHhTRkZNM3dtRU4zYTJVdzNhMFlydU9BUGxWeHdFT2U1aElvc3VsZjZ4R0VMeU5OR1pKbDBlWnlNQ01uOHN0V2lIUQ?oc=5",
         "published_at": "2026-11-27T22:00:00+00:00",
-        "id": "stocks_kr-5"
+        "id": "stocks_kr-6"
       },
       {
         "title": "[주간증시분석] 코스닥 주간 9.81% 상승…700선 반등 이어갈까",
         "publisher": "강릉뉴스",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sdS0xd05kMWZaTkFRTE1IajR6TVM3dEtVZENsUXVuT0Z1YkJ1RGp6YXJYcTc0bU1BUFlsbVRmRk1ETURRVGNwd2c3aTVBOEYtcXlYQUIyLTlWWi1rOTFUSlJRUGZEQ29IbGpDS2ZvWQ?oc=5",
         "published_at": "2026-11-27T16:25:26+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "[증시분석] 코스닥 8.13% 급등…코스피, 다시 5,000선 앞에 섰다",
-        "publisher": "강릉뉴스",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KTGVfUzB4OElZSWdpMzk3ZVAyT0t3VFhPcWREN0lFUDk1VkNjbHFpN2h0QnpRLV9IS3gwNWxyZ2Q3OEY5VHlNSmprTDRIaEpOYzQxbDFUdHotRVlkendIQ2RKUVNIVVdtNkpEa0IwZw?oc=5",
-        "published_at": "2026-11-27T12:26:32+00:00",
         "id": "stocks_kr-7"
       }
     ],
     "stocks_us": [
       {
-        "title": "비트코인(BTC), 나스닥 6% 뛰어도 외면받았다",
-        "publisher": "코인리더스",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aY2FjX1JLNllnbXRWeVJYWjF3Z2ZNVW1adGF4Tk1USVZiekZmVG5CT2dJMEVCbURjaGdXSzQ0S05ubm1hQWF2YllR?oc=5",
-        "published_at": "2026-11-29T06:03:22+00:00",
-        "id": "stocks_us-0"
-      },
-      {
         "title": "\"월가 AI 투자 무너진다\"…나스닥 5.3% 급락 '검은 금요일' > 시애틀 뉴스/핫이슈",
         "publisher": "SeattleN",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MUHVFSkl5MTFqWEdFby1UUVBOdnd3WTE2eUlVN0ROV3VEVkhiODBpQTVEOHhENWpGcHBLaXNJY2c1ZGRaQ3NhbWpn?oc=5",
         "published_at": "2026-11-29T01:23:39+00:00",
-        "id": "stocks_us-1"
+        "id": "stocks_us-0"
       },
       {
         "title": "젠슨 황, 美 의회 첫 증언…'中 반도체 유출' 추궁받는다",
         "publisher": "자본시장뉴스",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VbXVYNVJJNDJMTHBLcXRnOUJrTVo1VjN0QkVnMzVMY1BrVXQ5a1p3R3ZRVXZjWk5yUXBYbVE1UHZMUGwzeXJSV1hLUWN2ZEkyek16NzJuSTYzeFdTVnJ2ajZBYnRvUnc?oc=5",
         "published_at": "2026-11-29T01:10:37+00:00",
+        "id": "stocks_us-1"
+      },
+      {
+        "title": "나스닥 오른 날 이더 6.8% 털렸다…ETF 8일째 유출",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LZkZxSmJ6d1l0ZDl5cjZocHgyX002VzNOWkNDZ2hfUUNyNjFyX0diQVkzV0VzOHMzZzhXUE5UY0RrTmlwUUpBdDFB?oc=5",
+        "published_at": "2026-11-28T15:53:27+00:00",
         "id": "stocks_us-2"
       },
       {
@@ -164,45 +164,45 @@
         "id": "bonds-1"
       },
       {
-        "title": "11월 28일 금 가격: 세계 금 가격이 2주 연속 하락 후 첫 주간 상승세를 기록했으며, 국내 금 가격도 급등했습니다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFJjN1hVZlg0WTBvU3VnUUZvV0JiMG1QdE55cERNbmZMczVXR1ViNUZJN2tMUWNldHJFR0pjWmpaT1ZPRVVZN2FhRGlLYjhlTUp5Z3BXR292dVJjbUVnZ0hvYUQ0cG9Fa3h5Yi0xQmd6Nl93NlNKQWJBeWt0bXNXSzh3cEQtYjJtbXA4Y1dhVzlHSDF1eHhrR1F6em1oMWFtbnktbG1hc2w3VC1TR29jVGk2dG9LWmNuSEtpeGpCVW53QVBmYkpuMHdlMTNqQ28?oc=5",
-        "published_at": "2026-11-28T14:04:43+00:00",
-        "id": "bonds-2"
-      },
-      {
         "title": "미국 증시는 기술주 상승세를 주도하며 강하게 반등했다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjgxVFc5Z2xaV1lLWnp4aE4xNHMtdHFXb0h6akp3SWtoRXdBWWFlaXg4cXBZUi1oS0xubG1zaGxxOUFma25NTUkzcllheVBteUZpd2xKdkM1RFVvem9lZWRQRF9QYUktOUxfaEEwRVN0QUZ1RUI1RHVaRlZ3cUI5SktEdHNsUUhLblc1Y19PNUdDcjQ?oc=5",
         "published_at": "2026-11-28T06:16:22+00:00",
-        "id": "bonds-3"
+        "id": "bonds-2"
       },
       {
         "title": "AI 하락론자도 공매도 청산, 주가 바닥 찍었나 [트럼프 스톡커]",
         "publisher": "서울경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQ2g5OXpFdTNJVldsVVVkRHVrM1FfZHowbkVfUk1kbEVBZVVNNm9tN2NFblB0VS16LTZqcEFFWHMxR0dtMTVVRjdSSGlrN2g5U2fSAVNBVV95cUxNcFFiN2hnZ1kyQmpLTGFkd0tSb0ZCZDlXNWNYOXYxNERyd3BOYVlFcnlwRVNoaDRQN0Nja2pjVnJ1RWFzYXRjOWkzdHY0UlNuYjJ2cw?oc=5",
         "published_at": "2026-11-28T04:40:48+00:00",
-        "id": "bonds-4"
-      },
-      {
-        "title": "금 가격, 주간 회복세로 마감, 큰 시험대에 오르다",
-        "publisher": "Laodong.vn",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMm1EdWRFY2ZUN09kU29VaDBTaWRUSXpVLTFwQ0ZqeUVhV1lPR3QtM3g5bS1oU0hqcWZoMHFEYkFaNE9sVlJUdU1qeno2ZVp2SUZEZFpUeEVIM1pONEFPVzdwZ0Nuc05HUi1rZ2wyUkk3LU5vVE83bURRR1kxNHRDWHJhTlptWkNUSXl6QVViWENpOTBjWEtWYTNoVWkyVG1TXzhqNVNqNW1WcjVERkJjaVRB?oc=5",
-        "published_at": "2026-11-28T04:18:24+00:00",
-        "id": "bonds-5"
+        "id": "bonds-3"
       },
       {
         "title": "블랙 프라이데이 이후 미국 증시는 강하게 반등했습니다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0Zaa2owQ0V5RmExWEFHNEpERnZKOWxiUkpNQ0dJQnBIQUQwMk11ekMxZDZMRGhSQkNSblZpQkZmVERQY1lTVTFzb0ttNjJYM3pJNmhSUk9zMzhIWlB5dlZPay01WHFLTGdXVEhZMHpWcngwd1VrUWJIMFlHRmFBQzBYLWg?oc=5",
         "published_at": "2026-11-28T03:53:44+00:00",
-        "id": "bonds-6"
+        "id": "bonds-4"
       },
       {
         "title": "[11월 넷째 주 세계경제동향 브리핑] 코스닥 9.8% 급등…한미 증시 동반 반등",
         "publisher": "기호일보",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3X2FRWHd4ODNHM3U1bDV6MTZycmkwejFiN1JEM0Q1TDBLLXRPWVN4UUg4cXp0ajdZYUJGdHRfMkprN2NmTENJUHNWQkpWanExQXVsTV9wRGNicDlONWxiaG4xMHhXWWFUOC1mMmNvUQ?oc=5",
         "published_at": "2026-11-28T01:34:08+00:00",
+        "id": "bonds-5"
+      },
+      {
+        "title": "8거래일 연속 하락하더니…美 10년물 국채금리 '반등'",
+        "publisher": "SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wOFZmVHc5TUlFOXF2Q1FtM0dKWHZiWmdwYTBmbk5ZazR0UTJqYnB2ZW4yZjkyZnZadkZjQ0h0SXJLLWo0UHVBWTRIS3o0ME5pdkhN?oc=5",
+        "published_at": "2026-11-28T00:59:00+00:00",
+        "id": "bonds-6"
+      },
+      {
+        "title": "8거래일 내리던 美 10년물 금리, 4.936%로 반등 : 금융",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJQXJDZURmRVdnb19RRDhXLUtiQWhvMFhkUGh5TXRIQmpJNDZMcGFqaFdJdFJrVEJaM2V3UEpudG9KcHA2TUVyc283RQ?oc=5",
+        "published_at": "2026-11-28T00:56:48+00:00",
         "id": "bonds-7"
       }
     ]
