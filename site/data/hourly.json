@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-02T00:20:47.432450+09:00",
+  "data_updated_at": "2026-12-02T03:03:22.705763+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -14,7 +14,8 @@
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-      "freshness_note": "미 재무부 공식 일별 공시 수익률(실시간 시세 아님)"
+      "freshness_note": "미 재무부 공식 일별 공시 수익률(실시간 시세 아님)",
+      "data_status": "previous_snapshot"
     },
     {
       "id": "UST10Y",
@@ -28,7 +29,8 @@
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-      "freshness_note": "미 재무부 공식 일별 공시 수익률(실시간 시세 아님)"
+      "freshness_note": "미 재무부 공식 일별 공시 수익률(실시간 시세 아님)",
+      "data_status": "previous_snapshot"
     }
   ],
   "news": {
@@ -150,52 +152,52 @@
     ],
     "bonds": [
       {
+        "title": "테슬라 주가, 오늘 상승하는 이유는?",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JaGdoa0dlQU13YWVPQmJUeW1jZXV2emxacE9Ia3hmU011VGtXSlJCRHpsV0JTNWNJdE9jNEpNWG00QWJGWmpzeDJlVkZjNzBxWHd6NmxabjNQNlVXUW9oNm5BTjZiVGljT3FvLVVMS2RBbXg4YWVj?oc=5",
+        "published_at": "2026-12-01T15:28:00+00:00",
+        "id": "bonds-0"
+      },
+      {
         "title": "미 달러화: 수익률곡선이 시사하는 성장 리스크 – BBH",
         "publisher": "www.tmgm.com",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkFBZjFfNFdyRDJHWVBPT1ZFYXJ2SUZwcm5NVERuSTdVT2prWmI5ajJIaHFtYVA3cTgwc29zWkNlRnlOODBWX2htQ2oxT2gxdlZjODgxSUl1c194M2NFNG5DM0sySUJNd0xCak5rX2pnU1MyWlRMMGYteVd1bGxyV0d0Yms2OGdHbk5WeU50RmdBdVFCa0tLOGdxTG9WcWpqaWtrdlpBVVdoQQ?oc=5",
         "published_at": "2026-12-01T15:02:33+00:00",
-        "id": "bonds-0"
+        "id": "bonds-1"
       },
       {
         "title": "[채권-마감] 금리 상승…K-보너스 우려 등 반영",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QVHYzM3pUSHVocnI0TUVYeHd4eXVuTFpFRFlLVE4xc05ObGs1bmJQeGJuVXdFTUptTGpqN3hfZTRGQWtkeDBtajNKVTA3aWFPSzh2bXBLb2dBVDZFcUlpU2t4RVl5a1hMV3dYRGFKMzQ?oc=5",
         "published_at": "2026-12-01T09:39:03+00:00",
-        "id": "bonds-1"
+        "id": "bonds-2"
       },
       {
         "title": "매파적 연준·경제지표 발표 앞두고 미 10년물 국채금리 5% 근접",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRXBNQWJOZXd0aVJoUng5QVA0ODh3WDJiNnlOX2V3c1J5ZkNlUDNvMFF2TE5ISUxmNkEzeFZGa3pLZ2c4MUMzM1AwVUZFeXdlZ3c0Q0hfMW1jQzY2ZkkxSEJaMzRFME0?oc=5",
         "published_at": "2026-12-01T09:07:00+00:00",
-        "id": "bonds-2"
+        "id": "bonds-3"
       },
       {
         "title": "李 대통령 “금리 조정 불가피”…국고채 금리 일제히 상승 [김혜란의 FX]",
         "publisher": "서울경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95NWRhVDJBMlhfSEhWR0pkZWMtWXdFZl9GNEJNUndLSDNsUldqenIzVGVjbUlQYUFIWkptY2doTlNfZkJtd2lQbkE4Q25lY2hiOHfSAVNBVV95cUxQcEFwT0dzQ0s0V3FZQWY2VkVMZEc1a0FjWE5UcFJxTjA1bzhYRUlKTVdDaXhPRktMY2h4aXZUaWFfUVpwTmd5LXpmYTZQYjFVWW5YRQ?oc=5",
         "published_at": "2026-12-01T08:40:37+00:00",
-        "id": "bonds-3"
+        "id": "bonds-4"
       },
       {
         "title": "증시 오르자 국고채 금리도 상승…3년물 3.693% : 금융",
         "publisher": "재경일보",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94aDBhQ2xncGl4cDF6aHhpTnpiQUgycVdKRGYzdGplRHRJMlNYTGZnNHJFX3Fla2YyREs1dGk3b2FqQ2d3MWF4QUowNA?oc=5",
         "published_at": "2026-12-01T08:20:35+00:00",
-        "id": "bonds-4"
+        "id": "bonds-5"
       },
       {
         "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%",
         "publisher": "SBS Biz",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwQm1jNm1rdnFsRzRIQ1d2MFRrdlV2OC1hSC1uWkgwVTNaV3ExbjViWFZkTTU2MTE5NnVnOXA5MUJfVWlhdWhPYzhoUlhhVzU2UjU40gFYQVVfeXFMT2dIaFBmR0YyTF84dzdTX1FvYlF0Sm03OU9nU2gzSFRQeVpTVDVpM1JtaDcxYld2eU5tQmNVQ05HejJtR2tnSlVKWXg5ejJPS1lSN0JxVUFFNg?oc=5",
         "published_at": "2026-12-01T08:09:00+00:00",
-        "id": "bonds-5"
-      },
-      {
-        "title": "국고채 금리 일제히 상승 마감…CD 금리는 제자리 : 금융",
-        "publisher": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zekYtcEstOUF3Q09HUEFtRVBhZmdlV1NCUExab3hyd0w3OEF4a2pGZHlVTWktLTh3YkJxbkR2ME9vNXZtSzhGamx4Zw?oc=5",
-        "published_at": "2026-12-01T08:04:49+00:00",
         "id": "bonds-6"
       },
       {
@@ -213,13 +215,15 @@
     "bonds": "ok"
   },
   "refresh_summary": {
-    "fresh_market_items": 2,
+    "fresh_market_items": 0,
     "fresh_news_items": 24,
     "market_items_visible": 2,
     "news_items_visible": 24,
     "gemini_called": false,
     "market_source_note": "미 국채 2·10년: 미국 재무부 일별 공시. 국내외 주가지수: 기존 TradingView 위젯 사용(본 파일에서 재게시하지 않음)."
   },
-  "errors": [],
+  "errors": [
+    "미국 국채금리 수집 실패: RuntimeError"
+  ],
   "source_note": "뉴스: Google 뉴스 RSS 기사 제목·발행처·링크, 원문 분석 아님. 금리: 미국 재무부 공시."
 }
