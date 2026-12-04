@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-04T21:12:31.871584+09:00",
+  "data_updated_at": "2026-12-04T22:28:51.871702+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-04T21:12:31.871584+09:00",
+      "fetched_at": "2026-12-04T22:28:51.871702+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-04T21:12:31.871584+09:00",
+      "fetched_at": "2026-12-04T22:28:51.871702+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
-        "title": "코스피, 오픈AI 성장 우려에 5% 급락…코스닥도 5.92% 하락",
-        "publisher": "폴리뉴스 Polinews",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92empod1dnXzg2Y2EwOEl0aTFETzdzbWNZemVDT0tBa2EyU1REMEctOHIwS2NZX0VtaVBJQVVmYV94QURmckViRVFQLTM1ZGQxOEpTMlJ3RVQzTEZLRUpTY2FacXRLUE5TeUdoRHRn?oc=5",
-        "published_at": "2026-12-04T08:19:01+00:00",
-        "id": "stocks_kr-0"
-      },
-      {
         "title": "\"코스피 급락한 날 또 폭등한 양자·보안주, 지금 올라타면 위험한 이유\" 차트에 나타난 과열 신호와 대응 기준",
         "publisher": "네이버 프리미엄콘텐츠",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0lXOW5IRWhkV1FuUXBaWm1ZUWVvMEZCLVpVR3BweVBjWlNJZVJzVjBHQ1BRdFdiNWxkMXhnYkthZ2pUWkFIU2NmTjNXbHl1aXZXT2QyQ2cxaThaTUtpbEVROG1tYXdzdlhlR1JTSjg0V3o5eTZ2MWFlU0ZDWElZV3h0R0NUSjR0X1E?oc=5",
         "published_at": "2026-12-04T08:09:00+00:00",
-        "id": "stocks_kr-1"
-      },
-      {
-        "title": "[오늘의 주목주] 'AI 수익성 우려' 두산에너빌리티 주가 9%대 내려, 코스피 5%대 하락",
-        "publisher": "비즈니스포스트",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MdEJCajh3UFlaQ1E3UFZXZ3NWTVRZUVNLZldtYm81ZFFSNXBocUxaT29JS1lJUXhrSUlkc3dtNWNVX05yYkpFQVlRQ2lyOVBsWWdLcXo4Z1lfSWxRZVlqOGdIaGotOEs5d2twZFVVY2t3Yms?oc=5",
-        "published_at": "2026-12-04T08:08:23+00:00",
-        "id": "stocks_kr-2"
+        "id": "stocks_kr-0"
       },
       {
         "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다",
         "publisher": "한국경제",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SVFRSG1ZOGZmYlBnZ3E4TjRkX3dKakZyTnU4NVpHcDV2Y1RrYmxBdFdkaW5EN0FDbmRJeU5GczJMZ0tjRDdMOHotUjlIS3B4dk5Ta0pJN1hxZw?oc=5",
         "published_at": "2026-12-04T07:56:04+00:00",
-        "id": "stocks_kr-3"
+        "id": "stocks_kr-1"
       },
       {
         "title": "[증시 인사이트] \"오전엔 천국 오후엔 지옥\"…코스피, 급등락 계속 될까",
         "publisher": "SBS Biz",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxZzN6MnlQMEtzSmszaHBvTHNLSkVKTHYwX1FTdmhOa3YtMlFCSjViY2daa1c4UjVEa3hRcVFPQmFMaXFjY0d3X1Fxc1JtTVFlQWZF?oc=5",
         "published_at": "2026-12-04T07:41:00+00:00",
-        "id": "stocks_kr-4"
+        "id": "stocks_kr-2"
       },
       {
         "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
         "publisher": "한국경제",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vR1d5bmVLU3ZrRUU1R3l2bjBhT1BZU0xPellqYlJvNS02QTNvaFVrdHB6Y0xhRVU4TzlwYXMwWTlqZlFmQTQzY3ZzaHVUandhaF96VE9fOXF3UQ?oc=5",
         "published_at": "2026-12-04T07:31:15+00:00",
-        "id": "stocks_kr-5"
+        "id": "stocks_kr-3"
       },
       {
         "title": "[오늘증시] 오픈AI 성장 둔화 우려에 증시 급락…코스피 5% 넘게 하락, AI주 투자심리 흔들",
         "publisher": "Queen 이코노미퀸",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Od2ZvWGsteXhIUU1MRG93cUpmcC1HODk1QWk1ajJTTUJaVzl6TlljSUJRZ215eEwteTN6TXNiSWh2a1lqVVJZS3BSTVIwRnJEOXNoSVlBc2cxYTA0Sks1Y0NVYlhMbWt6?oc=5",
         "published_at": "2026-12-04T07:31:05+00:00",
-        "id": "stocks_kr-6"
+        "id": "stocks_kr-4"
       },
       {
         "title": "[증시분석] 코스피 5.01% 급락해 5,241 마감…코스닥도 5.92% 하락",
         "publisher": "강릉뉴스",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PVFc4QnZlZnJsSllKdm5rZlY3cXkyVkVtNDNhd25Xb2dMRy1lQVl6Sk5BemdYUzk2ekxGMDRBNW5tTzViWDZGZHNWNTEtYkw5akMweHpWUTFrcmZYWW9yTHo2STNDV1hmcnZYRjFYNA?oc=5",
         "published_at": "2026-12-04T07:27:42+00:00",
+        "id": "stocks_kr-5"
+      },
+      {
+        "title": "전강후약 양 지수 -5%대↓",
+        "publisher": "KB Think",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nX0FUdk05MkIzeXJwdkd5c0o0cWxpb3Z4WERuZ3o2bjVva0ZPZVFhSGxOZ1FHYWpVN0JvVTlDYjBHclp4alB5NUNJQk9LLVdNLVJBSVUzMmtXSDVheGwyZF9Pa25lN0dpdVdRZg?oc=5",
+        "published_at": "2026-12-04T07:06:45+00:00",
+        "id": "stocks_kr-6"
+      },
+      {
+        "title": "[시황발자국] 12월 4일(금) 마감 시황 : '오픈AI 쇼크'에 양 시장 매도 사이드카 발동! 코스피 5,241선(-5.01%)·코스닥 711선(-5.92%) 급락 마감",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0FHOWZidFNpSUhSbHdNVWVDNVdNT3UwSkRUVXF4Sy1TYXRrU3BCX1p6V0d1anZGalA1MnN5WExRR1NZa0duQlFobDlOOTdNc044dEl6cGZBUl9JOHFfTFhVME5BUDlxczd6V3pnQkdmUGR6eVJEQVlDTzVYSTFWbTdpeEMyZXZr?oc=5",
+        "published_at": "2026-12-04T06:44:00+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -120,31 +120,31 @@
         "id": "stocks_us-3"
       },
       {
-        "title": "2026-12-04 일일 미장, 양자 섹터 시황",
-        "publisher": "네이버 프리미엄콘텐츠",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONlJRT0kxeGFxcHdXLVNPRnlOTENkZ0V1c3Q5UTRya0lKRFFEdnAtSnF5N0Q2MlJ5MWxEdkEyeThFRFBSSGdEaHlEQkx6a1RmSDR1YzJZeE9HLVNvQ2VOYU9HVFZyQkxuUlhNMTQxNzhfZXBncTdIb0FqM3lWUXlZTGszeUF0OElvQXdWTTlXaw?oc=5",
-        "published_at": "2026-12-03T23:37:00+00:00",
-        "id": "stocks_us-4"
-      },
-      {
-        "title": "[미국증시] 양자·보안주 급등…골드만삭스 마이크론 상향",
-        "publisher": "자본시장뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iM3VDYUxSaTVydlRBQ2I2X25aMkcwYnBJWVlkMUVyNVM0aHN0cnd0T1J2UDFCWTdtb2xORFkzMjJoaGw0MGV5c0ptNVN3c1dNMnVORWFFSWlPUjZibzhnaDIyUk9hS1E?oc=5",
-        "published_at": "2026-12-03T23:35:00+00:00",
-        "id": "stocks_us-5"
-      },
-      {
-        "title": "[박정식의 국내 주식시황] 美 반도체 반등에 코스피 5500선 돌파…다음 목표는 5870선",
-        "publisher": "뉴스퀘스트",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GamlVd0hDUS1XVktVenlvdlpOQVhpWHJaUmxFc3owUUxrek0yUEp5Vkk0YkZJOHdVRE5FR2JQcmhvcWc4eUZxSnNiaElSakNES1BzYmR6cWZpUjFScHZHa3F1VkRJMDFuMjREZ3BQVQ?oc=5",
-        "published_at": "2026-12-03T23:19:41+00:00",
-        "id": "stocks_us-6"
-      },
-      {
         "title": "[모닝 경제 브리핑] 뉴욕증시, 엔비디아 청문회 · 비트코인 급락 딛고 혼조 마감… 양자컴퓨팅 · 보안 · 반도체 ‘폭등’",
         "publisher": "프리진경제",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUG5GZjlVMWFaYnIzeEtGMXMxOWhyLTFWaGpYWlU4RHM0N1FqWUZISjBkV0VSQ3M1M2JQQzk1bHF0b0I5ZDZaTnc4VkJhX2dmX2pZV0ZzUi1IaW4zbXJnVzVxOWJvMjFwSEpvcA?oc=5",
         "published_at": "2026-12-03T23:06:35+00:00",
+        "id": "stocks_us-4"
+      },
+      {
+        "title": "“기존 암호 뚫린다” 美 경고에 비트코인 폭락…보안주 14% 불꽃",
+        "publisher": "직썰",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zN3RPV1VUZXZaLXBFUmhCUXdJanhHdnNmYWtnSnFVYURvUm1zTlVPY3FrX2NLYU1tdXEzSW12eWNWS09kUWJtQ0xPSXFlN0l4eVdEdE9aU0NXeXYwcnpTWXJXcFhJdnJJ0gFsQVVfeXFMTUNJWmJBNFBHNHpGSC1yMm9KQnB2blNTYkJKdjg2YjBDalg4QXJiMkN1cFQyeVJ3RDJzNG9PVWthTXdSZmFZa25EaEtLUV93bjlVaGtRS2hSYWhEemMyeklaOUFqMWw0ako2Uk1a?oc=5",
+        "published_at": "2026-12-03T22:46:16+00:00",
+        "id": "stocks_us-5"
+      },
+      {
+        "title": "[한입시황] AI가 사이버 보안 체계를 무력화한다고?",
+        "publisher": "머니네버슬립",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWGE0TEYtZVNfZU82NGNyZ2lUQVJ1MVdidVJoNDhYc0RLdTRkTzdsb1F2NGIxTHlUSjhsUEVjNlV3N0YzOTd6Y1F4ZXU5QWw0M3JMbGpqdEQ3ZjJjeDhNejRKVm1Lc2NlQ0xoWVRSUW05MUHSAXdBVV95cUxPUnNmNzRKQzJ0MTBCR3p5WU1JTHNwZHNORm52SWZQaEMyUEowVGJNdlhKM1dFMjN2R2dMLThTdEVtUm14ODVVUUFyeVc0akFwTmZObkNOd0ZDUnhmcFF1QnZLd2RsLTByeFdjMGJudHRoX1l3MHdCUQ?oc=5",
+        "published_at": "2026-12-03T22:15:11+00:00",
+        "id": "stocks_us-6"
+      },
+      {
+        "title": "뉴욕증시, AI발 보안 위협에 혼조…비트코인 급락·보안주 급등",
+        "publisher": "산경투데이",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tbHBkQWYzR3ZCNFY4QVpTZnJCbk9IVFMyX2ltSjU1NC1oVlVuSmNCMWYxbnJaWnFLRTJMYVBaOWF3WlQ3dzMzQ2NzTTVUWjkydjhlUUhiQjJEQUtZNUVOODI4dklwb0szRG9CdWNnUlXSAXRBVV95cUxORFl4dEVSZVM4SFlwdzZsb242WFlRMDc0X2FIT1BrYmtOZkVKdEppTEI4RDhuMWJYdDctTEZYdE5zeVVQWG5zOWM2cHJ6U0VMNFZ1NUVNOXNLeURCUzJsdmIwMmxHSGhjRFhMUmtld08xajJxQQ?oc=5",
+        "published_at": "2026-12-03T22:10:51+00:00",
         "id": "stocks_us-7"
       }
     ],
