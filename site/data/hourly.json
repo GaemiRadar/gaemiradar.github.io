@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-05T20:57:58.880545+09:00",
+  "data_updated_at": "2026-12-05T22:10:30.903294+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T20:57:58.880545+09:00",
+      "fetched_at": "2026-12-05T22:10:30.903294+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T20:57:58.880545+09:00",
+      "fetched_at": "2026-12-05T22:10:30.903294+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "에코프로비엠·에코프로 등 그룹주 일제히 급락…코스피·코스닥 양대지수도 '휘청'",
+        "publisher": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peXM3SjVFem5TZXN6WEpBRDNKSERrb2g2MFZ4d3pKRjlwczNtVlZSLWQweDQ0dTg1endYV2lWbTlNR0s1RE1UMFZJYXpSOFE2a25EM1JYaENIVC1DcFdwQ0VUNA?oc=5",
+        "published_at": "2026-12-05T11:37:47+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
         "title": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대",
         "publisher": "오늘경제",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWVuYXFDVTQ?oc=5",
         "published_at": "2026-12-05T02:00:00+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-1"
       },
       {
         "title": "오픈AI 쇼크에 코스피 5%대 급락, 외국인 선물 매수 주목",
         "publisher": "네이버페이 머니스토리",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVYXVUSTVoNE9oakpQZ19PVDRLVUtFYjI1YUJyZ2hfbndYaGRKVWJHanVNWW5ES2V2NVBfN3QtWEdGSTAzSTdUcW01U3FORDl6Y1lZNHliYS1mUQ?oc=5",
         "published_at": "2026-12-04T10:06:31+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-2"
       },
       {
         "title": "[위클리오늘] 오픈AI發 충격에 코스피 5.01% 급락······6거래일 상승 랠리 종료",
         "publisher": "위클리오늘",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQSW0xdlBIaFVOT3FKXzRmak0zV1Q3TmYtczVPMTNSNjJDTFpWU1dWcXZTNnlvVG9WWmxnUUcxS2ZsbjNVY1hwcm95Zm5Tc3RHWGdZR0hFQ0JyelcyTU1XbFhmakZFc0tyRF9BQ3NB?oc=5",
         "published_at": "2026-12-04T09:52:00+00:00",
-        "id": "stocks_kr-2"
+        "id": "stocks_kr-3"
       },
       {
         "title": "오픈AI 성장 우려에 5% '급락'…코스피, 7거래일 만에 \"하락 전환\"",
         "publisher": "청년일보",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DcHpjOEx4VjJGYzV2ZEZCRFNiUTVSbWVPaGFjS3I3bWRlaFZ5c3FwbUItOTBwSHRwSlZHMHBjOGM3cDZrNUVpQ0Y0SS1xNEpFZ2F1dEZxWnZET3NtYlJ2bld3?oc=5",
         "published_at": "2026-12-04T08:38:09+00:00",
-        "id": "stocks_kr-3"
+        "id": "stocks_kr-4"
       },
       {
         "title": "[마감시황] 코스피, 오픈AI 성장 우려에 5% 급락…코스닥도 5.92% 하락",
         "publisher": "폴리뉴스 Polinews",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92empod1dnXzg2Y2EwOEl0aTFETzdzbWNZemVDT0tBa2EyU1REMEctOHIwS2NZX0VtaVBJQVVmYV94QURmckViRVFQLTM1ZGQxOEpTMlJ3RVQzTEZLRUpTY2FacXRLUE5TeUdoRHRn?oc=5",
         "published_at": "2026-12-04T08:19:01+00:00",
-        "id": "stocks_kr-4"
+        "id": "stocks_kr-5"
       },
       {
         "title": "\"코스피 급락한 날 또 폭등한 양자·보안주, 지금 올라타면 위험한 이유\" 차트에 나타난 과열 신호와 대응 기준",
         "publisher": "네이버 프리미엄콘텐츠",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0lXOW5IRWhkV1FuUXBaWm1ZUWVvMEZCLVpVR3BweVBjWlNJZVJzVjBHQ1BRdFdiNWxkMXhnYkthZ2pUWkFIU2NmTjNXbHl1aXZXT2QyQ2cxaThaTUtpbEVROG1tYXdzdlhlR1JTSjg0V3o5eTZ2MWFlU0ZDWElZV3h0R0NUSjR0X1E?oc=5",
         "published_at": "2026-12-04T08:09:00+00:00",
-        "id": "stocks_kr-5"
+        "id": "stocks_kr-6"
       },
       {
         "title": "[오늘의 주목주] 'AI 수익성 우려' 두산에너빌리티 주가 9%대 내려, 코스피 5%대 하락",
         "publisher": "비즈니스포스트",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MdEJCajh3UFlaQ1E3UFZXZ3NWTVRZUVNLZldtYm81ZFFSNXBocUxaT29JS1lJUXhrSUlkc3dtNWNVX05yYkpFQVlRQ2lyOVBsWWdLcXo4Z1lfSWxRZVlqOGdIaGotOEs5d2twZFVVY2t3Yms?oc=5",
         "published_at": "2026-12-04T08:08:23+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "'AI 수익성' 우려에‥코스피·코스닥 5%대 급락",
-        "publisher": "MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FT0RvemZQeV9aZ0xOU2ljMXp6M3lBUUpkZGJaeVpRRklKYXprSnN1Unc2M21JWVp3cDh4clJMZTJFZHI4LUdfN2FUQWNzaUU0TnkwM0RJVmpLQ195dzJKYlN1NlNnZXpMZ3puN2dTZnZOY2FNRFRaVdIBeEFVX3lxTE40cVg3b1lrd0N4eHZXRlJ0OXN2LVhqSlprS3NuWnRPQk9vcTE3TUlQV0NkeW42WUJmemdQNm1kTU1WU2ZabjJtWGRkWW5rSldZQm1kRVdyQnUya095NmpLNmZIOEE2cmU4bnNkQXRUYS1DYlRMWU1RcQ?oc=5",
-        "published_at": "2026-12-04T08:00:42+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -199,10 +199,10 @@
         "id": "bonds-6"
       },
       {
-        "title": "[속보] 뉴욕증시, 상승…10월 금리 인상 가능성 여부가 투심 영향",
-        "publisher": "CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10cnJYRHI3Q20zcVl1N3VUb001M3hOOUZFZ3R5YW5LR1o4b2wxZldJa1JOVE1EOTBXYVJmRDd4TW90YUhCbUV4YkpYQ2cxZ2p1LTBPakIzWnB1emxILUl1a1Z3dw?oc=5",
-        "published_at": "2026-12-04T16:06:02+00:00",
+        "title": "비트코인·금 하락에 담긴 경고…추가 금리 인상이 AI 주식 위협할까",
+        "publisher": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YcE51Q0FJdVFQZmRoSXZRUmpCb1hscUJOUGlyS0RjN3JrS0RqQ2J6bDNRR0dvRGFHaUI1SUZFSXRLNWlXRFA5Z2ZfUXhKaUJNei0xQVNIZlppOTJBNGVQX9IBZkFVX3lxTFAxZjdoclFGZVF4LTdnc1p6ZktTTXR3bXppRTh3TEdKVDhkU1ZQRy1hel9mQzRwbTUyd2t1ZkxxbU1SYnplUkJ5TnpEb19fcTlZcl9XcW5ZWUxod3RuZTZnb1RTR1Nzdw?oc=5",
+        "published_at": "2026-12-04T15:32:21+00:00",
         "id": "bonds-7"
       }
     ]
