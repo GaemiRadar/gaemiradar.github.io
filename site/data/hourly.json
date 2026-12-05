@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-05T22:10:30.903294+09:00",
+  "data_updated_at": "2026-12-05T23:15:33.884374+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T22:10:30.903294+09:00",
+      "fetched_at": "2026-12-05T23:15:33.884374+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T22:10:30.903294+09:00",
+      "fetched_at": "2026-12-05T23:15:33.884374+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -134,75 +134,75 @@
         "id": "stocks_us-5"
       },
       {
-        "title": "[오늘장특징주]엔비디아, 오라클, 해외뉴스, TSMC",
-        "publisher": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEdzUC1kUGxWYjYwQlNIbGQ1ek1BZkNxejFYUU5qclAyRGhjRl9peWJSU05WZUJQTjhLUl9QVjZka0RDY09tRUFZZW45LXFNdGlpYU5KcHhjQXZYTklfSmgwSEdnZVNuOE1qNnJobGNrRHBvTElDTk1DaVVFU3JHbQ?oc=5",
-        "published_at": "2026-12-04T22:56:49+00:00",
-        "id": "stocks_us-6"
-      },
-      {
         "title": "미국증시 급락, AI 수익성 위기 부각",
         "publisher": "톱스타뉴스",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wc0xOQ1RDUnpfc3ktQUNtZ2gwNGQ1Qm9YeFFhZzdtc0Z0VHYtWDFTWmhadDAwOWVZVTlCZGdoekVSc1o5a2FIQjVON0MwTk1keFJjbWs0U2FfYlZCUWpNU1BOR182SEJfdGZTcm1rYW5idw?oc=5",
         "published_at": "2026-12-04T22:55:34+00:00",
+        "id": "stocks_us-6"
+      },
+      {
+        "title": "뉴욕증시, AI 불안감에 일제히 하락…나스닥 2.37%↓",
+        "publisher": "뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLUjg0ZHQ5VFVqdllRNW5xYnhsM09lalh4cjZfS1NJYy00OFBMWmxyZHFra0ttVVh2Y0llTkNfcTlOZ0pCc29QRFpvSnZDLUxIUWZTbTVFYjk?oc=5",
+        "published_at": "2026-12-04T21:26:01+00:00",
         "id": "stocks_us-7"
       }
     ],
     "bonds": [
       {
+        "title": "미국 달러는 6주 연속 강세를 보였지만, 어떤 장애물이 나타나고 있을까요?",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1JKYjBBRzY1Z1ZqMXQ4bXVQeU9VTlJBRUR0aFlTNWVEY0twSnhYTG1mVE5ITXMybUNrY3JZVDhBc0M1VS02VXRFalB1NTFGanpOSGNWY1gySXAtRTU1V3hIWDZweGVMOU15SUhfT3lBUk5KT1dLWFl2M3hRV2FvR3J5b09VZ21sV2lfN055WFZ6SFhl?oc=5",
+        "published_at": "2026-12-05T06:09:38+00:00",
+        "id": "bonds-0"
+      },
+      {
         "title": "전문가, 12월 7-11일 주간 금 가격에 대한 예상치 못한 예측",
         "publisher": "Laodong.vn",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjhXY1U5M0plZHliX19ST3NKeWpxREgzUnMtWFVEV05ZcHItZ1hXZlhwRmp5U1E2LVdzVEhNOHF3WDQ5MVViLVZUMzlfb2p3SDBqNkFJd1hTcGdtdllWY1h5bU82LV9nS3J3QUJCR2NwZlV5MUt3LVl6ZFhKWkdxSEQxQTljaFhXZUlyWi1GN3NBUVJFMXBUcmIwQjI5b2c?oc=5",
         "published_at": "2026-12-05T06:01:50+00:00",
-        "id": "bonds-0"
+        "id": "bonds-1"
       },
       {
         "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락",
         "publisher": "기호일보",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5",
         "published_at": "2026-12-05T03:08:47+00:00",
-        "id": "bonds-1"
+        "id": "bonds-2"
       },
       {
         "title": "국민연금 외화채권 발행 제안…초과수익 연 3.53% 시산",
         "publisher": "자본시장뉴스",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02clU1VzlyZWpFWHN0TEZHNVRCTDBhemJ4ZG1QZVVhNEtRR0FfNk9SNHNoRGxIOW5HcG1MUFZIcFR5WElIS3dsXzRJVGJXZTFDbHByd24zTlh5aVVlNDNmaTEwR0ZMSlk?oc=5",
         "published_at": "2026-12-05T03:05:00+00:00",
-        "id": "bonds-2"
+        "id": "bonds-3"
       },
       {
         "title": "USD 강세, 세계 금 및 은 가격 일제히 하락",
         "publisher": "Laodong.vn",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT01VOEJjNVlwVThZeU5qaHBrSGRnVVY3SEl1NjJoUDNYekZMTVpGUk0tLU85LVQ0NkdZc0VhTXNFYUx5dnYwUmhTQ2dONFFRbTlwaF9OemJtNGVBb25sWVFTd1RqUlNEMUM4SmZuVldjWDg4aW53eXBHV3hiT3hsdFV5RmhnS3hHTkdhTlRaRkZLa2ZHekVzUl9KY24tNklncm5j?oc=5",
         "published_at": "2026-12-05T01:03:19+00:00",
-        "id": "bonds-3"
+        "id": "bonds-4"
       },
       {
         "title": "[뉴욕마켓워치] 비트코인 5만달러 붕괴에 고용 쇼크…주가·달러↓채권↑",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03UjRlb1hVUVFIY3Y3MmJVUTgwU1NtWEtzZjF3QjlWakpCRm9ZWVRZNWgxYXRXcjJMbGhYdmg2d0JlVG1iWjFKSkplSmtRRDBrX1BvN0FmekozM2hMN3VubklzMnhCUGZGU2NQbXFYWlU?oc=5",
         "published_at": "2026-12-04T23:40:38+00:00",
-        "id": "bonds-4"
+        "id": "bonds-5"
       },
       {
         "title": "2026년 12월 5일 오늘 은 가격: 예상치 못한 하락.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkS1UzWDMzMnRLc0l4ei1uWEFpVlcwbHZXck5Rd1hTbU10OEF4NENsZlVoejdLcWh6dUZsSkhsNUFUck5oVkNsbjh4X1F2YnlFd0Z0d2tkVmUzY2UyMmJPR0QtMDZHRHFMRGZQQV9mWmxPTlhSNUVZ?oc=5",
         "published_at": "2026-12-04T22:43:05+00:00",
-        "id": "bonds-5"
+        "id": "bonds-6"
       },
       {
         "title": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HanV4emhndGRiNjN3Q0dqRG5HM2x2N0U4TmxBWUVUNTBJal9HUEVPX0U5bmstdU5ZX0sxS1owSDIxZFptQ0FTdV9hWGY1VWo4ZVdxOGpxOWNiVGd2WF9ZVnQ0T2ZiQWppRklvX29telo?oc=5",
         "published_at": "2026-12-04T22:36:47+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "비트코인·금 하락에 담긴 경고…추가 금리 인상이 AI 주식 위협할까",
-        "publisher": "토큰포스트",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YcE51Q0FJdVFQZmRoSXZRUmpCb1hscUJOUGlyS0RjN3JrS0RqQ2J6bDNRR0dvRGFHaUI1SUZFSXRLNWlXRFA5Z2ZfUXhKaUJNei0xQVNIZlppOTJBNGVQX9IBZkFVX3lxTFAxZjdoclFGZVF4LTdnc1p6ZktTTXR3bXppRTh3TEdKVDhkU1ZQRy1hel9mQzRwbTUyd2t1ZkxxbU1SYnplUkJ5TnpEb19fcTlZcl9XcW5ZWUxod3RuZTZnb1RTR1Nzdw?oc=5",
-        "published_at": "2026-12-04T15:32:21+00:00",
         "id": "bonds-7"
       }
     ]
