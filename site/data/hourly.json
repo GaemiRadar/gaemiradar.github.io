@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-05T13:11:32.011260+09:00",
+  "data_updated_at": "2026-12-05T14:11:51.525362+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T13:11:32.011260+09:00",
+      "fetched_at": "2026-12-05T14:11:51.525362+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-05T13:11:32.011260+09:00",
+      "fetched_at": "2026-12-05T14:11:51.525362+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -99,52 +99,52 @@
         "id": "stocks_us-0"
       },
       {
+        "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+        "publisher": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxeG1idzM1NUJJVkhTNXdIbURQR2JEM1U4UGllNmVnaGI2UjhoU0NzTm9BNjNlZ1RNazVrUVJmMnFIQ2hZbmRadmJ4bnRBc0phMjRoWVM4TWh2RjjSAWBBVV95cUxQeHFybGdncEhlVGZReUI1Z1lOcXVxQUpHU3d4SFhOdkpfU2praXF1eUs1TDFFQWdkWGxjM2p5cjJxNnh4U0JTMkRuVjdIc3RLbFF6TEVyUXhzODRQQjZjeFE?oc=5",
+        "published_at": "2026-12-05T02:16:41+00:00",
+        "id": "stocks_us-1"
+      },
+      {
         "title": "[숏폼뉴스] 2026년 12월 첫째 주, 주요 시장과 상품 변화율",
         "publisher": "기호일보",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hVi11STVVU01xQWpLblNHdmo2M2ItTkoyUEJkNmkwOURsbHkwSmg0TWJWdkxiMHNheHNDT2lMSzlRaTRFWVMta1ZjcmZlNlQ1em5tY0VMODg4WHBWeE1UekF0Wkt2d0t3SU1xWEVQZw?oc=5",
         "published_at": "2026-12-05T02:15:15+00:00",
-        "id": "stocks_us-1"
+        "id": "stocks_us-2"
       },
       {
         "title": "미국 증시 동향 (12월 5일): 엔비디아 7.8% 급락, 필라델피아 반도체 지수 6.4% 폭락, 비농업 고용 지표 예상과 달리 6,000명 감소",
         "publisher": "深潮TechFlow",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXg2d2F2OEpCZzd3RnB3c203R0JMOUZMaGdlaGNwZ09RU3BrZDNSWlJqb29KUS1NVG0yTF9HeGRDV3FuUGhCZXpfZmFGYklDLWVJQXFmc21UQ2xiS1NaWXJNR1ZCNzN6Y0N6M3pCREVVdWUwTEEwRUVQV3p6NnFzZUNEV1Nxb2xRVllPUjNiV3h1d3p1ZURHaHh6WmZDR1ctWlVFRW9Cal9jcDZSd3ZqNUFQd081TXlodm90X1BQeGNVc05QNGc?oc=5",
         "published_at": "2026-12-05T01:43:55+00:00",
-        "id": "stocks_us-2"
+        "id": "stocks_us-3"
       },
       {
         "title": "[뉴욕증시] 엔비디아·오픈AI 악재…나스닥 2.37% 급락",
         "publisher": "자본시장뉴스",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FVFp4VjI1cDJnU2ZxODFfaTBVRkh0bklCc3BLS2pqTFFpOGEzQ2J5SzBPUkJSR0t3a2RTVE15akNKclBOR1NRMGRMZ1kzeTVBcE1BOGNEdlFEamt5ejJHQmR5WjRCRGM?oc=5",
         "published_at": "2026-12-05T00:09:15+00:00",
-        "id": "stocks_us-3"
+        "id": "stocks_us-4"
+      },
+      {
+        "title": "[오늘장특징주]엔비디아, 오라클, 해외뉴스, TSMC",
+        "publisher": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEdzUC1kUGxWYjYwQlNIbGQ1ek1BZkNxejFYUU5qclAyRGhjRl9peWJSU05WZUJQTjhLUl9QVjZka0RDY09tRUFZZW45LXFNdGlpYU5KcHhjQXZYTklfSmgwSEdnZVNuOE1qNnJobGNrRHBvTElDTk1DaVVFU3JHbQ?oc=5",
+        "published_at": "2026-12-04T22:56:49+00:00",
+        "id": "stocks_us-5"
       },
       {
         "title": "미국증시 급락, AI 수익성 위기 부각",
         "publisher": "톱스타뉴스",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wc0xOQ1RDUnpfc3ktQUNtZ2gwNGQ1Qm9YeFFhZzdtc0Z0VHYtWDFTWmhadDAwOWVZVTlCZGdoekVSc1o5a2FIQjVON0MwTk1keFJjbWs0U2FfYlZCUWpNU1BOR182SEJfdGZTcm1rYW5idw?oc=5",
         "published_at": "2026-12-04T22:55:34+00:00",
-        "id": "stocks_us-4"
+        "id": "stocks_us-6"
       },
       {
         "title": "뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lM0FSYkVuV2JIbE1zeURZcjJzSjBucUNGWFd3U3ZOQnRzb25PN014di1GTlQ3c2pnTVE1VXFMUUIyOVpwSnNqSXVpc3IzOVllTzM4aWpUWXZMV3Ff?oc=5",
         "published_at": "2026-12-04T21:53:00+00:00",
-        "id": "stocks_us-5"
-      },
-      {
-        "title": "뉴욕증시, AI 불안감에 일제히 하락…나스닥 2.37%↓",
-        "publisher": "뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLUjg0ZHQ5VFVqdllRNW5xYnhsM09lalh4cjZfS1NJYy00OFBMWmxyZHFra0ttVVh2Y0llTkNfcTlOZ0pCc29QRFpvSnZDLUxIUWZTbTVFYjk?oc=5",
-        "published_at": "2026-12-04T21:26:01+00:00",
-        "id": "stocks_us-6"
-      },
-      {
-        "title": "뉴욕증시 급락 나스닥 2.4% 하락…AI 투자 회의론 재점화",
-        "publisher": "더페어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBob1BXNW1QVUxNZWxQeUk4UEt0dnV6RldKQmxNNGdrNUtKR3dxbExBVk5vaFJ2TEY5bFlYY09DUWhhby13SGN1d1VpTDRINnZGQmtxWThnU2JkSTRIajJtNFN3VV9ZNWpsZnUzUFNBSmvSAXRBVV95cUxPYlhBbUdyMkVwV1FscDl0MlRzbFFwM01rc29NdWE0MjB1YkYwX296Q3VEVDdNTXhtekR4aUl0c1M1ZkRWbWw1V25wWkdoNjdxTkFPTDdUOFZjOGpSd19hXzJMTW5nYXR3NFBKTzhrQXhmeFlGcA?oc=5",
-        "published_at": "2026-12-04T21:14:41+00:00",
         "id": "stocks_us-7"
       }
     ],
@@ -185,24 +185,24 @@
         "id": "bonds-4"
       },
       {
+        "title": "[속보] 뉴욕증시, 상승…10월 금리 인상 가능성 여부가 투심 영향",
+        "publisher": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10cnJYRHI3Q20zcVl1N3VUb001M3hOOUZFZ3R5YW5LR1o4b2wxZldJa1JOVE1EOTBXYVJmRDd4TW90YUhCbUV4YkpYQ2cxZ2p1LTBPakIzWnB1emxILUl1a1Z3dw?oc=5",
+        "published_at": "2026-12-04T16:06:02+00:00",
+        "id": "bonds-5"
+      },
+      {
+        "title": "미국 증시 전망, AI 거품 터지나?",
+        "publisher": "톱스타뉴스",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40R0drX3dQV3VxcjFYWGlQc1BLcG9LLUVPTVRjSEZfTUxPVXg1MUFfV0Z2UkpGZl9aSFdwWjBiMnp5bHJWUWx1cG9IV0NZdU1tbzI2cWo4Rm1hejF6RGszVnZTYjRLSTRTeEZFWjRxd0Jpdw?oc=5",
+        "published_at": "2026-12-04T13:41:05+00:00",
+        "id": "bonds-6"
+      },
+      {
         "title": "美 증시, 연준 추가 인상 공포에 AI 신용·지역은행 리스크 이중고",
         "publisher": "비즈월드",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sa19yeTNubHMtU0RnT0VzUk80TEk3eDgwOVhQdldtQThQbkZ2S3RFRUpmQUtZY3JmeXI3QVBTbFk4RDFnQlNYb1dfazBXTzk4eTRHQ3Vmaml5VzFSUlpmTWxMY3dvV0c5Mnc?oc=5",
         "published_at": "2026-12-04T13:24:00+00:00",
-        "id": "bonds-5"
-      },
-      {
-        "title": "[채권-마감] 강세 플래트닝…AI 투자 우려 재부각",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ITmdiVk11djBlX3BrZlhLWS0zNlFWWnNuX3MyVTB3Ti1vckJvNEFzN0hPLXpxN1FoOUhTc0NQbzdDbmlBdWZRM2FSSGptaXBvd3ZvUWJrcWlSd285NkRWdHBqaDZraGJEdmdROWlBRkc?oc=5",
-        "published_at": "2026-12-04T10:00:20+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "825조 원 슈퍼예산과 원화 나홀로 강세, 비상금은 미국채로 향할까",
-        "publisher": "네이버 프리미엄콘텐츠",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXY0LVdtbFdqN3dPRHhXYTg5Sll6dEpBTUxFZnJHWERpbW5fbVBKWWI5ZlRlOGpkSHE5SFVwUEtFVlktRDlkdi15QUFpbkFwR2pJMlprQm5GWkpkUlRhMFJUbllyUk1XQzVJSGNyNU9tc3Y1RFlVYUZzYmVTTFBmQVNGRWROWktiTi0tUE1vMA?oc=5",
-        "published_at": "2026-12-04T09:23:00+00:00",
         "id": "bonds-7"
       }
     ]
