@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-06T10:18:44.117441+09:00",
+  "data_updated_at": "2026-12-06T11:57:33.389121+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-06T10:18:44.117441+09:00",
+      "fetched_at": "2026-12-06T11:57:33.389121+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-06T10:18:44.117441+09:00",
+      "fetched_at": "2026-12-06T11:57:33.389121+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,31 +34,31 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "코스피·코스닥 반등에도 공매도 잔고 1.7조원 증가…경계감 여전",
+        "publisher": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWFl0d3Zzdl85anVNVkhmNkNiUFFhSERMNkN0ZGhPRm5FVkdKZTBpa0loRUx3RU1PYU1TNWtjdXlFUFMxR1YtX1R5bTlmdXhxcnZqb01KUE85VUV5X0NZN2gzWENTZ0NYaGh3TmNSdkpaQkNMRU5OdnBuZndxS3BMZw?oc=5",
+        "published_at": "2026-12-06T02:09:06+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
         "title": "오픈AI발 충격에 국내 증시 급락⋯코스피·코스닥 매도 사이드카 발동",
         "publisher": "경북신문",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlS0kxaGpGNlB0RVpWWGhUZXJQaHVxdC1rZU9OaWNjUnBpUjBqaXlxS2lYVk1RWlhnTTg3UTY5SHF5VEpkNE40TGwtZk1uUzBna2dzQ3BsWVk?oc=5",
         "published_at": "2026-12-05T16:12:48+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-1"
       },
       {
         "title": "에코프로비엠·에코프로 등 그룹주 일제히 급락…코스피·코스닥 양대지수도 '휘청'",
         "publisher": "CBC뉴스",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peXM3SjVFem5TZXN6WEpBRDNKSERrb2g2MFZ4d3pKRjlwczNtVlZSLWQweDQ0dTg1endYV2lWbTlNR0s1RE1UMFZJYXpSOFE2a25EM1JYaENIVC1DcFdwQ0VUNA?oc=5",
         "published_at": "2026-12-05T11:37:47+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-2"
       },
       {
         "title": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대",
         "publisher": "오늘경제",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnaklsenMxVjk4NmtsVTdURk9MU2N0Sk1GM3hhY3B0OGczRUpxejJ0elYyb1VLMk5UUWp2bW1wSW5jeG9YbUdiaG5HdVJOTkVRZnQwYVFiQ1BfQjhoOS14eVRBYjQtWXJrS0l0ZWVuYXFDVTQ?oc=5",
         "published_at": "2026-12-05T02:00:00+00:00",
-        "id": "stocks_kr-2"
-      },
-      {
-        "title": "[주간증시분석] 코스피 주간 6.63% 상승에도 금요일 5% 급락…다음 주 FOMC·브로드컴·美 물가",
-        "publisher": "강릉뉴스",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QZ2FuaTBVWXJlbmt0WXdxV1FTR3J1WFp0eG1iMkNyYjBNcF92RnRIaHN3TDJCYUhnSVB2MVBaNXNzXzFKb1l3TXB6Zmc1dU5Ca3FyTFIySVhXdXYwTWJoWDlaRVpTVTRWQkJhOV9fMA?oc=5",
-        "published_at": "2026-12-04T16:29:12+00:00",
         "id": "stocks_kr-3"
       },
       {
@@ -83,10 +83,10 @@
         "id": "stocks_kr-6"
       },
       {
-        "title": "오픈AI 성장 우려에 5% '급락'…코스피, 7거래일 만에 \"하락 전환\"",
-        "publisher": "청년일보",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DcHpjOEx4VjJGYzV2ZEZCRFNiUTVSbWVPaGFjS3I3bWRlaFZ5c3FwbUItOTBwSHRwSlZHMHBjOGM3cDZrNUVpQ0Y0SS1xNEpFZ2F1dEZxWnZET3NtYlJ2bld3?oc=5",
-        "published_at": "2026-12-04T08:38:09+00:00",
+        "title": "오픈AI 성장 둔화 우려에 코스피 5% 급락…5,240선 후퇴",
+        "publisher": "데일리굿뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54djNHRWxaeEc3aE56elh5Q0pPZm82cVg5aDllM0xQRU15bFo0bnQxY3VQLWJpSkw3cDdlTVNsclRjYzFQU3doT21QU0hoMFRKa3I4MFRqMTdqSS1raWRMNTg4QlZ4dk1UQmExdtIBcEFVX3lxTE5HbEV1VE1KQ25ZMHQ5Vkdkc041clpFMU9wUHpiZ0NGTE05c2YzdXl2ZEhmV1AzQ0g5a1puQ3hCX2dqYVo4QW91bWpyUnhXT0VILWw0WTROREUycW5UMEdBU1hLRDBNTmNlejNybTgyaGs?oc=5",
+        "published_at": "2026-12-04T09:42:06+00:00",
         "id": "stocks_kr-7"
       }
     ],
