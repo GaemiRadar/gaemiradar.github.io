@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-06T19:58:31.021859+09:00",
+  "data_updated_at": "2026-12-06T20:55:12.088160+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-06T19:58:31.021859+09:00",
+      "fetched_at": "2026-12-06T20:55:12.088160+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-06T19:58:31.021859+09:00",
+      "fetched_at": "2026-12-06T20:55:12.088160+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -134,17 +134,17 @@
         "id": "stocks_us-5"
       },
       {
-        "title": "비트코인(BTC) 14% 급락…4만 1,949달러 지킬까",
-        "publisher": "코인리더스",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpMXljRWVwVU90U0NFRnEyRGQ3MU1UWTZPcFdwWHZkd21oaE9NOFZKSnEyWVdoaUZ6N2d3anppalNsU0lBcDFENXNB?oc=5",
-        "published_at": "2026-12-05T06:04:30+00:00",
-        "id": "stocks_us-6"
-      },
-      {
         "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 하락…나스닥 2.4% 급락",
         "publisher": "공감신문",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zVXF3RUs4Ykk5QUR1ajhkdnNTbG1WdHpNZGp3OHdlRWtlNV80YUhudGhDOXVYU2JNQ2tUTHNET2F6RG1PRlJ5X3pBdlhveVlGZmk3dU9yai14cTdsenRnMW5sTFpaQzFI?oc=5",
         "published_at": "2026-12-05T03:25:58+00:00",
+        "id": "stocks_us-6"
+      },
+      {
+        "title": "엔비디아 악재에 출렁인 뉴욕증시, S&P500은 보합 : 금융",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZUFBYUzFDX3dZQnc5bExGaDdaTU9KWXFYb215SWV6NlNtelZfSGFVMTd3LUdtWkFzaUZFUW55RktRUXRrYUVmSXFsUQ?oc=5",
+        "published_at": "2026-12-05T02:23:15+00:00",
         "id": "stocks_us-7"
       }
     ],
