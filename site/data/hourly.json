@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-08T01:21:30.994338+09:00",
+  "data_updated_at": "2026-12-08T03:09:58.766509+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-08T01:21:30.994338+09:00",
+      "fetched_at": "2026-12-08T03:09:58.766509+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-03",
-      "fetched_at": "2026-12-08T01:21:30.994338+09:00",
+      "fetched_at": "2026-12-08T03:09:58.766509+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -41,10 +41,10 @@
         "id": "stocks_kr-0"
       },
       {
-        "title": "[마감시황] 반도체 대신 순환매…코스피 5220선 약보합",
-        "publisher": "자본시장뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PbmhGbldWeElRblQzNW5vT3dxRWtVX0F0TDZWVGlzMFIxLVdXSEVjdFNFLUpBaDRueTFWbUtWaEpfV2ZkWnJkaXB6cHFLLTlGdmV4S1JlN2dPVDRRb1BPTHduVlQ5R1E?oc=5",
-        "published_at": "2026-12-07T11:42:22+00:00",
+        "title": "[심층분석] 장중 210포인트 넘게 출렁인 코스피, 5340 출발부터 5128 저점 찍고 5223 마감하기까지 하루 증시 궤적",
+        "publisher": "더페어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wLUpadFVDWkxtTGgwZ3A2YWhLOVc4S3RGQk41bFRUR2NfMWx5TjZxTXhSblpSRWtyMHRSSlBlUzJ3bWRoaUZRX2RDcVV5akFTcFM5ZUNBREdJbGRtLXRzWXo2NjdwTnhyWFdCRXNxU2_SAXRBVV95cUxOU3pQZXhfZ19JanNybFNjUWhoZnNzdXI1UjJORFFmbzNacXZEbUlYT3JpbUJaWFZHdFdlTDVKQUlWQlpiVFFqUlNrZnVqdlpyaHFYdHlTczhhRTFma0dQNVBpbTZoYmxfWFR4ZkZ3Zno3aDN6VA?oc=5",
+        "published_at": "2026-12-07T15:00:00+00:00",
         "id": "stocks_kr-1"
       },
       {
@@ -150,31 +150,31 @@
     ],
     "bonds": [
       {
+        "title": "스테이블코인 35억 달러 몰리면…美 단기채 금리 5bp↓",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LX0JnMXh4cm1DQlhrLW9xV3NSUjIycVQ1VVc2R2tuUGJqcl9ldnFpOHgyRjNWUzAwVEVEc19FOEJZTVhVRGRYRHNB?oc=5",
+        "published_at": "2026-12-07T17:33:05+00:00",
+        "id": "bonds-0"
+      },
+      {
         "title": "뉴욕증시 프리뷰, 테슬라·엔비디아 급락에 나스닥 선물 하락…FOMC·CPI '촉각'",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0VnB4NDlFS3hiNVVSRDJueWZkNS1pcFlUa2ViS0RRUVhXRGNKWjNCbVp4SE1ucWF0djZleW1uUkxtVVJOTmtOY09BZHNhQW5neXVvbWdjVDR3Q2Vv?oc=5",
         "published_at": "2026-12-07T13:39:00+00:00",
-        "id": "bonds-0"
+        "id": "bonds-1"
       },
       {
         "title": "12월 7일~11일 주간 은 가격: 은 가격이 강하게 회복되었습니다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vc193WVVTZXR4TUhseHpPRjB0bmRleVlKY0dvT08yeUlZTkU2Ui1SVXVLMU1YVFdaV0dyRnFuNWRGR1V6Vl9JWEFNTEtsNkZrelRwTzdSWG5UWHFQY2cyUVNvdTBTRnB1U1J0eTRBbGtMbURWOXdF?oc=5",
         "published_at": "2026-12-07T10:54:20+00:00",
-        "id": "bonds-1"
+        "id": "bonds-2"
       },
       {
         "title": "[채권-마감] 강세 플래트닝…外人 매도보다 주가 하락 주시",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fN05RMjd4NG9HcTBObFQ4RUtDWDhTMkkzc3RFc1lhS2RRdHBfUVR6M19yTWg0ekhnNkFNOUlfdURyUExqckg5MVJVc1JvYkpKeUJEdk9Dd3ROWmY5RTNLc05yNWs5eTUzTFhsYWowQlk?oc=5",
         "published_at": "2026-12-07T09:53:01+00:00",
-        "id": "bonds-2"
-      },
-      {
-        "title": "중앙은행 금리 결정 앞두고 독일 국채 금리 대체로 보합",
-        "publisher": "Investing.com 한국어",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSV2d1aWFwdlF1RWR1U2UtN1o4c0t6akw2N05mM0VnMTdmeXRDb2VNcDVRRlRabVJOM2JIZVVGTk9ZTFZVNjRNVEhvZ2JWZVZhMzlOSXlmbXMySllvNkl1ZW5fQUJ1bWs?oc=5",
-        "published_at": "2026-12-07T09:46:00+00:00",
         "id": "bonds-3"
       },
       {
