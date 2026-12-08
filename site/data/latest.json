@@ -1,83 +1,83 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-07T10:10:41.842356+09:00",
+  "generated_at": "2026-12-08T10:13:19.213244+09:00",
   "source_note": "국내·미국 주식 및 채권 뉴스 RSS 제목/요약 + FRED/Yahoo 시장지표 + FRED/한국은행 ECOS 경제지표(연결된 경우). 원문 전체 분석은 아닙니다.",
   "ai": {
     "status": "ok",
-    "model": "gemini-3.6-flash → gemini-3.5-flash-lite",
+    "model": "gemini-3.6-flash → gemini-3.5-flash",
     "draft_model": "gemini-3.6-flash",
-    "review_model": "gemini-3.5-flash-lite",
+    "review_model": "gemini-3.5-flash",
     "review_status": "completed",
     "review_note": null,
-    "headline": "글로벌 금융시장, AI 수익성 논란 및 FOMC·물가 지표 대기 속 혼조세",
-    "overview": "국내외 증시는 오픈AI 관련 악재와 AI 수익성 우려로 변동성이 확대된 가운데 주요 경제 지표와 금리 결정을 앞두고 관망세를 보이고 있습니다. 채권 시장 역시 연준의 내년 금리 경로에 대한 극단적인 시각 차이로 향후 방향성을 탐색하는 흐름입니다.",
+    "headline": "글로벌 기술주 급락 여파로 증시 약세, 국채 금리는 소폭 하락",
+    "overview": "미국 시장에서 테슬라 합병 무산과 엔비디아 악재 등으로 기술주 및 반도체주가 급락하면서 한국과 미국 증시 모두 하락 압력을 받고 있습니다. 채권 시장은 미국 10년물 국채금리가 소폭 하락하며 국채선물이 강세를 보이는 가운데, 연준 금리 향방과 물가 지표를 주시하고 있습니다.",
     "analysis": {
       "stocks_kr": {
-        "direction": "중립",
+        "direction": "하락 우세",
         "confidence": "보통",
-        "horizon": "단기 (1~2주)",
-        "summary": "코스피는 개인과 기관의 매수세로 반등을 시도하고 있으나 외국인의 매도 전환과 AI 관련 악재로 변동성이 커지고 있습니다. 글로벌 기술주 불안감이 국내 반도체 대형주에 영향을 미치며 관망세가 이어지고 있습니다.",
+        "horizon": "단기",
+        "summary": "미국 AI 및 기술주 급락 여파로 국내 반도체 대형주를 중심으로 외국인 순매도가 출회되며 약세를 보이고 있습니다. FOMC를 앞둔 수급 경계감과 달러 강세에 따른 수출주 수혜 기대가 공존합니다.",
         "bull_cases": [
-          "개인 및 기관 매수세 유입을 통한 지수 반등 시도",
-          "AI 자금 조달 우려 완화 및 전력 수요 확대에 따른 전력기기 업종 매수세"
+          "달러 강세 유지 시 주요 수출 기업(삼성전자, 현대차, SK하이닉스) 수혜 가능성",
+          "연말 FOMC를 계기로 한 증시 반등 기대감"
         ],
         "bear_cases": [
-          "외국인 순매도 전환 및 AI 수익성 논란에 따른 투자심리 위축",
-          "오픈AI 매출 둔화 등 외부 악재에 따른 주요 반도체 종목 변동성"
+          "미국 AI주 약세 및 반도체 투자심리 악화로 인한 시가총액 상위주 하락",
+          "외국인 투자자 순매도세 지속에 따른 지수 하락 압력"
         ],
         "watch": [
-          "코스피 5300선 회복 지속 여부",
-          "미국 기준금리 결정 및 소비자물가 발표 일정"
+          "외국인 수급 방향성",
+          "8일 FOMC 결과 및 미국 AI·반도체주 주가 추이"
         ],
         "citation_ids": [
           "stocks_kr-0",
-          "stocks_kr-1",
-          "stocks_kr-4"
+          "stocks_kr-2",
+          "stocks_kr-7"
         ]
       },
       "stocks_us": {
         "direction": "하락 우세",
         "confidence": "보통",
-        "horizon": "단기 (1~2주)",
-        "summary": "뉴욕증시는 오픈AI 악재와 주요 AI 종목 조정으로 나스닥을 중심으로 급락세를 기록했습니다. 미국 11월 비농업 고용이 6.0천 명 감소하고 실업률이 4.0%를 기록한 가운데 FOMC 점도표 공개를 앞두고 시장 경계감이 지속되고 있습니다.",
+        "horizon": "단기",
+        "summary": "엔비디아 내부통제 악재와 테슬라 합병 무산 등으로 반도체 및 주요 지수가 하락 마감했습니다. 반면 애플, 메타, 알파벳 등 일부 빅테크 종목은 차별화된 강세를 보였습니다.",
         "bull_cases": [
-          "일부 반도체 종목의 저가 매수세 유입 및 반등 시도",
-          "11월 비농업 고용 감소(-6.0천 명)에 따른 급격한 금리 인상 우려 완화"
+          "애플, 메타, 알파벳 등 일부 빅테크 종목의 디커플링 및 강세",
+          "AI 에이전트 및 클라우드 사업 모멘텀"
         ],
         "bear_cases": [
-          "오픈AI 관련 악재 및 엔비디아 등 주요 AI 기술주 조정",
-          "VIX 변동성 지수 상승(18.46pt) 및 야간 유동성 약화 경고"
+          "엔비디아 이사회 피소 및 분기보고서 미제출 등 내부 악재에 따른 반도체 투매",
+          "테슬라 급락 및 러셀2000 등 주요 지수 동반 하락"
         ],
         "watch": [
-          "12월 연방공개시장위원회(FOMC) 금리 결정 및 내년 점도표",
-          "브로드컴 등 주요 기술기업 실적 발표"
+          "연준 FOMC 금리 결정 및 미국 CPI·PCE 물가 지표",
+          "엔비디아 및 브로드컴 실적 발표 및 악재 해소 여부"
         ],
         "citation_ids": [
+          "stocks_us-0",
           "stocks_us-1",
-          "stocks_us-3",
           "stocks_us-4"
         ]
       },
       "bonds": {
-        "direction": "중립",
+        "direction": "상승 우세",
         "confidence": "보통",
-        "horizon": "단기 (1~2주)",
-        "summary": "미국 국채 10년물 금리가 5.08%를 기록한 가운데 연준의 금리 정책 전망을 두고 시장 의견이 분산되고 있습니다. 일반적으로 금리가 상승하면 고정금리 채권 가격은 하락하고 금리가 하락하면 채권 가격은 상승합니다.",
+        "horizon": "단기",
+        "summary": "미국 10년물 국채금리 하락으로 금리와 반대로 움직이는 고정금리 채권 가격이 상승 압력을 받아 국채선물이 강세 출발했습니다. 다만 고물가 지속 및 연준의 금리 정책 방향에 대한 불확실성은 유의해야 합니다.",
         "bull_cases": [
-          "미국 11월 비농업 고용 감소(-6.0천 명)로 인한 과도한 금리 인상 가능성 후퇴",
-          "내년 소비 둔화 가능성에 따른 금리 하향 안정 기대감"
+          "미국 10년물 국채금리 1.2bp 하락(5.004%)에 따른 고정금리 채권 가격 상승",
+          "단·중기채 및 우량 회사채 중심의 투자 매력 부각"
         ],
         "bear_cases": [
-          "미국 10년물 국채 금리 상승(5.08%) 및 내년 금리 5% 돌파 가능성 제기",
-          "미국 10월 근원 PCE 물가(전년동월비 3.261%) 수준에 따른 금리 하락 제한"
+          "미국 고물가 지속 및 연속 금리 인상 논쟁에 따른 불확실성",
+          "빅테크 자금 흡수에 따른 정부 국채 조달 비용 증가 우려"
         ],
         "watch": [
-          "12월 FOMC의 기준금리 결정 및 점도표 변화",
-          "미국 국채 10년물 및 2년물 금리 추이"
+          "미국 국채 10년물(5.01%) 및 2년물(4.79%) 금리 추이",
+          "연준 금리 결정 및 물가 지표 발표"
         ],
         "citation_ids": [
           "bonds-1",
-          "bonds-5",
+          "bonds-2",
           "bonds-6"
         ]
       }
@@ -85,56 +85,64 @@
     "stock_insights": {
       "KR": [
         {
-          "symbol": "000660",
-          "signal": "혼재",
-          "summary": "외국인 매도세 속에 동반 약세를 나타냈으나 온체인 주식선물 시장에서의 긍정적 흐름 등 반등 가능성이 상존합니다.",
-          "citation_ids": [
-            "sn-kr-000660-0",
-            "sn-kr-000660-2"
-          ]
-        },
-        {
-          "symbol": "005380",
-          "signal": "긍정 이슈",
-          "summary": "공공브랜드 대상 수상 소식과 함께 시장 조정 분위기 속에서도 강한 매수 관심이 유입되고 있습니다.",
-          "citation_ids": [
-            "sn-kr-005380-0",
-            "sn-kr-005380-2"
-          ]
-        },
-        {
           "symbol": "005930",
           "signal": "혼재",
-          "summary": "외국인 매도세 영향으로 주가 약세를 보였으나 급락장 속 저가 매수세와 반등 가능성에 대한 관찰이 이어지고 있습니다.",
+          "summary": "미국 반도체 약세 여파로 하락 출발했으나 달러 강세 수혜 및 FOMC 계기 반등 기대감이 상존합니다.",
           "citation_ids": [
-            "sn-kr-005930-0",
             "sn-kr-005930-1"
+          ]
+        },
+        {
+          "symbol": "000660",
+          "signal": "부정 이슈",
+          "summary": "미국 AI 및 반도체주 급락과 D램 업황 정점 우려 보도 속에서 약세를 나타냈습니다.",
+          "citation_ids": [
+            "sn-kr-000660-0",
+            "sn-kr-000660-1"
           ]
         },
         {
           "symbol": "035420",
           "signal": "혼재",
-          "summary": "장애학생 AI 교육 세미나 개최 및 사이버 보안 시장 확대 수혜 기대가 있으나 최근 주가는 상승분을 일부 반납했습니다.",
+          "summary": "암호체계 관련 보도와 노조의 통합 교섭 요구 재심 청구 등 이슈가 전해졌습니다.",
           "citation_ids": [
-            "sn-kr-035420-0",
+            "sn-kr-035420-1",
             "sn-kr-035420-2"
           ]
         },
         {
-          "symbol": "034020",
-          "signal": "긍정 이슈",
-          "summary": "원전 관련 소송 승소 소식이 전해진 가운데 주가 상승세 및 개인 순매수 상위를 기록했습니다.",
+          "symbol": "373220",
+          "signal": "혼재",
+          "summary": "테슬라 폭락 여파로 부담을 안았으나 글로벌 공장 가동 재개 및 정상화 전망이 공존합니다.",
           "citation_ids": [
-            "sn-kr-034020-0",
-            "sn-kr-034020-2"
+            "sn-kr-373220-0",
+            "sn-kr-373220-1"
+          ]
+        },
+        {
+          "symbol": "005380",
+          "signal": "긍정 이슈",
+          "summary": "달러 강세 및 원화 약세 국면 지속 시 수혜를 받을 주요 종목으로 거론되었습니다.",
+          "citation_ids": [
+            "sn-kr-005380-0",
+            "sn-kr-005380-2"
           ]
         }
       ],
       "US": [
         {
+          "symbol": "AAPL",
+          "signal": "긍정 이슈",
+          "summary": "AI 에이전트 전용 앱스토어 검토 소식과 기술주 약세장 속 디커플링 강세로 주목받았습니다.",
+          "citation_ids": [
+            "sn-us-AAPL-0",
+            "sn-us-AAPL-1"
+          ]
+        },
+        {
           "symbol": "AVGO",
           "signal": "혼재",
-          "summary": "FOMC 점도표 공개와 다가오는 실적 발표를 앞두고 AI 투자심리 회복 여부의 분수령으로 주목받고 있습니다.",
+          "summary": "반도체 전반의 급락 속에서 실적 발표 및 FOMC 관망세가 형성되었습니다.",
           "citation_ids": [
             "sn-us-AVGO-1",
             "sn-us-AVGO-2"
@@ -143,37 +151,28 @@
         {
           "symbol": "NVDA",
           "signal": "부정 이슈",
-          "summary": "10-Q 제출 지연 및 CEO의 의회 출석 이슈 등이 불거지며 주가가 7.8% 하락하는 등 악재가 반영되었습니다.",
+          "summary": "내부통제 악재, 이사회 피소, 분기보고서 미제출 등 악재가 겹치며 큰 폭의 하락을 기록했습니다.",
           "citation_ids": [
             "sn-us-NVDA-0",
             "sn-us-NVDA-1"
           ]
         },
         {
-          "symbol": "AMZN",
-          "signal": "혼재",
-          "summary": "블랙프라이데이 판매 호조 및 오픈소스 모델 관련 긍정적 평가가 있으나 창업자의 지분 매도 후 주가 하락 소식이 보도되었습니다.",
+          "symbol": "AMD",
+          "signal": "부정 이슈",
+          "summary": "중국 수출 규제 심사 및 사업 리스크 부각으로 인하여 주가 약세를 보였습니다.",
           "citation_ids": [
-            "sn-us-AMZN-0",
-            "sn-us-AMZN-2"
+            "sn-us-AMD-0",
+            "sn-us-AMD-1"
           ]
         },
         {
-          "symbol": "MSFT",
-          "signal": "혼재",
-          "summary": "신규 파트너십 선정 등 데이터·AI 사업 확장 소식에도 불구하고 오픈AI 관련 수익성 논란이 부담 요소로 작용하고 있습니다.",
+          "symbol": "GOOGL",
+          "signal": "긍정 이슈",
+          "summary": "드론 배송 서비스 확대 및 AI·클라우드 모멘텀에 힘입어 약세장 속에서 반등했습니다.",
           "citation_ids": [
-            "sn-us-MSFT-0",
-            "sn-us-MSFT-2"
-          ]
-        },
-        {
-          "symbol": "TSLA",
-          "signal": "혼재",
-          "summary": "스페이스X와의 합병설로 주가 동반 강세를 나타냈으나 과세 이슈와 관련한 주주 불만 소식이 함께 다뤄졌습니다.",
-          "citation_ids": [
-            "sn-us-TSLA-0",
-            "sn-us-TSLA-1"
+            "sn-us-GOOGL-0",
+            "sn-us-GOOGL-1"
           ]
         }
       ]
@@ -185,9 +184,9 @@
       "name": "코스피",
       "unit": "pt",
       "change_unit": "pct",
-      "value": 5177.17,
-      "change": -1.228,
-      "as_of": "2026-12-07",
+      "value": 5228.65,
+      "change": -0.246,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
       "history": [
@@ -260,8 +259,8 @@
           "value": 5241.55
         },
         {
-          "date": "2026-12-07",
-          "value": 5177.17
+          "date": "2026-12-08",
+          "value": 5228.65
         }
       ],
       "data_status": "date_check",
@@ -274,9 +273,9 @@
       "name": "코스닥",
       "unit": "pt",
       "change_unit": "pct",
-      "value": 705.44,
-      "change": -0.836,
-      "as_of": "2026-12-07",
+      "value": 700.85,
+      "change": -1.482,
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5EKQ11",
       "history": [
@@ -349,8 +348,8 @@
           "value": 711.39
         },
         {
-          "date": "2026-12-07",
-          "value": 705.44
+          "date": "2026-12-08",
+          "value": 700.85
         }
       ],
       "data_status": "date_check",
@@ -442,10 +441,10 @@
           "value": 7405.98
         }
       ],
-      "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "data_status": "delayed",
+      "lag_business_days": 2,
       "price_type": "daily_observation",
-      "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
+      "freshness_note": "예상 관측일보다 약 2평일 이전 자료입니다. 원본 기준일을 확인하세요."
     },
     {
       "id": "NASDAQCOM",
@@ -532,7 +531,7 @@
         }
       ],
       "data_status": "current_or_provider_lag",
-      "lag_business_days": 0,
+      "lag_business_days": 1,
       "price_type": "daily_observation",
       "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
     },
@@ -541,16 +540,12 @@
       "name": "미국 국채 10년",
       "unit": "%",
       "change_unit": "pp",
-      "value": 5.08,
-      "change": 0.01,
-      "as_of": "2026-12-03",
+      "value": 5.01,
+      "change": -0.07,
+      "as_of": "2026-12-04",
       "source": "FRED / Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 4.86
-        },
         {
           "date": "2026-11-09",
           "value": 4.88
@@ -618,6 +613,10 @@
         {
           "date": "2026-12-03",
           "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
         }
       ],
       "data_status": "current_or_provider_lag",
@@ -630,16 +629,12 @@
       "name": "미국 국채 2년",
       "unit": "%",
       "change_unit": "pp",
-      "value": 4.86,
-      "change": 0.0,
-      "as_of": "2026-12-03",
+      "value": 4.79,
+      "change": -0.07,
+      "as_of": "2026-12-04",
       "source": "FRED / Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/DGS2",
       "history": [
-        {
-          "date": "2026-11-06",
-          "value": 4.51
-        },
         {
           "date": "2026-11-09",
           "value": 4.56
@@ -707,6 +702,10 @@
         {
           "date": "2026-12-03",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
         }
       ],
       "data_status": "current_or_provider_lag",
@@ -735,16 +734,12 @@
       "name": "VIX 변동성 지수",
       "unit": "pt",
       "change_unit": "pct",
-      "value": 18.46,
-      "change": 0.435,
-      "as_of": "2026-12-03",
+      "value": 21.67,
+      "change": 17.389,
+      "as_of": "2026-12-04",
       "source": "FRED / Federal Reserve Bank of St. Louis",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
       "history": [
-        {
-          "date": "2026-11-10",
-          "value": 19.46
-        },
         {
           "date": "2026-11-11",
           "value": 17.49
@@ -812,6 +807,10 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
         }
       ],
       "data_status": "current_or_provider_lag",
@@ -822,13 +821,14 @@
   ],
   "market_quality": {
     "current": [
-      "SP500",
       "NASDAQCOM",
       "DGS10",
       "DGS2",
       "VIXCLS"
     ],
-    "delayed": [],
+    "delayed": [
+      "SP500"
+    ],
     "missing": [
       "DEXKOUS"
     ],
@@ -964,7 +964,7 @@
           "measurement": "level",
           "value": 4.0,
           "previous_value": 4.0,
-          "as_of": "2026-12-06",
+          "as_of": "2026-12-07",
           "status": "ok",
           "source": "FRED / Federal Reserve Bank of St. Louis",
           "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -977,247 +977,247 @@
   "news": {
     "stocks_kr": [
       {
-        "title": "코스피 지난주 6.63% 상승…외국인 4.5조 샀지만 금요일 다시 매도",
-        "publisher": "한국공공정책신문",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE96b2h0QXMzbWVkS3dKWFpjbVZjUUJNMHJIbHN6a0RRNzlSS1dHTDZ2bmVVQnliMzFiT1NoZXBMdUhQS0U?oc=5",
-        "published_at": "2026-12-07T01:05:36+00:00",
-        "summary": "코스피 지난주 6.63% 상승…외국인 4.5조 샀지만 금요일 다시 매도 &nbsp;&nbsp; 한국공공정책신문",
+        "title": "[서울데이터랩]코스피, 외국인 순매도에 1% 넘게 하락 출발…반도체 약세에 시총 상위주 혼조",
+        "publisher": "www.twig24.com",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wcVVYd0dNRVNxNk1xMTNlWk84TUtzUWhwNzFOQWNJaGZmc0NIQ3hfcjVjMU1VdFFLbXNIeldQZGpRWkNhWm5iMExYa3NmZ3B3SDh3Z3pyMG9fYm1NLUQ2cnhMSQ?oc=5",
+        "published_at": "2026-12-08T00:28:00+00:00",
+        "summary": "[서울데이터랩]코스피, 외국인 순매도에 1% 넘게 하락 출발…반도체 약세에 시총 상위주 혼조 &nbsp;&nbsp; www.twig24.com",
         "id": "stocks_kr-0"
       },
       {
-        "title": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복",
-        "publisher": "블록미디어",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mWFZ6UDJwaUtIZEJLMGhwblkwMUNMbVdPNW00REhxWHV3d08zbmpVd1N6T2p5SUlrQmhRcXc1SGUwRDZETDZRa3pocVM1UjkzZ2sxY19nc1Q?oc=5",
-        "published_at": "2026-12-07T00:12:19+00:00",
-        "summary": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복 &nbsp;&nbsp; 블록미디어",
+        "title": "코스피, 반도체 잔치 끝났나…삼성전자·SK하이닉스 매도 공습 > 뉴스",
+        "publisher": "지데일리",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rcW43d1hhYXMyQUxWRXBwS2hTRWw0X3JIdWhSQ1lVc1Y4Ty1fUmc2aXhnVWsyQlppbEpTOEc3NVprbkt1ZTlrZ1ZNRnlfQ1pENEdEdWlQckpCS2QxbzU2Rm5jajg2dFZWcFJfUA?oc=5",
+        "published_at": "2026-12-08T00:16:00+00:00",
+        "summary": "코스피, 반도체 잔치 끝났나…삼성전자·SK하이닉스 매도 공습 > 뉴스 &nbsp;&nbsp; 지데일리",
         "id": "stocks_kr-1"
       },
       {
-        "title": "[개장시황] 코스피, 반도체株 반등에 5300선 회복…코스닥도 2%대↑",
-        "publisher": "아주경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9meEo1enBiM29VdkpjMnJGWkY0OUVsLVpPTFdMdVlvQTVGbVp2VGVFSTR0U2lUTjRLcmVXdXU4eUxmYjVZWEFaaHhNamQ1b0E5OHU5SVowNm1Sd9IBWEFVX3lxTFBVTVktVVY2eElIZl9mZUtGTkhabTBCQkk2MjJlMjFpYUMzSGt4STBLbXJBVWctSzhmdHcxOUNxcENJaWlXTVE5bVB6LTZnTXJSRXNMaWtVUzg?oc=5",
-        "published_at": "2026-12-07T00:10:06+00:00",
-        "summary": "[개장시황] 코스피, 반도체株 반등에 5300선 회복…코스닥도 2%대↑ &nbsp;&nbsp; 아주경제",
+        "title": "[개장시황] 코스피, 美 AI주 약세에 하락 출발…삼전·하이닉스 동반 하락",
+        "publisher": "블록미디어",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02RnV6Mnc4MG9JaWN5VUV5SV9zTTloVVJkdDdfclI1MG9oNWRRTmZlV0FCYWIxQVI4eDNMUE9HMGpEQ2VkY3FtNjlQWC1iOHVOVGt0cXhvSkM?oc=5",
+        "published_at": "2026-12-08T00:10:54+00:00",
+        "summary": "[개장시황] 코스피, 美 AI주 약세에 하락 출발…삼전·하이닉스 동반 하락 &nbsp;&nbsp; 블록미디어",
         "id": "stocks_kr-2"
       },
       {
-        "title": "코스피, 반등 지속 시험대…美 기준금리, 소비자물가 발표되는 ‘수퍼 목요일’이 관건",
-        "publisher": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnYzRW1Rdmh5aXNfdkRBejdjSlEwR3lLdUZseWxmemVFaEthRGczVE5peWNlekRmOXVpUHZOcHBBOFR4S2NRXzhuUFYyYjUycnR1Z0o0RFBzV0YzR0dkRVhIWkNjSEVOTkJOMm5pNzR5VjkzOTE3bzIwbm5CcWN5a1luYTM1aTRr0gGcAUFVX3lxTE8xRDlNRExKNVVjc1dGOTdRcDdEVU5LS1QwT05Ic2NVa3h0NWVUQnVQMWhDTC1QeVhzWXNzS2xCTDlaVlBvOXYtaExqY29KTE10ODl1VEdLb2dIamljNjFCSktpVW1PTi1OUnBabkNobl9RRGI0bTEwbjFhUGhyTWVqWGM4b2VaQlFxSl85Z3d3VzRybksyaFV4UVJoSg?oc=5",
-        "published_at": "2026-12-06T23:43:00+00:00",
-        "summary": "코스피, 반등 지속 시험대…美 기준금리, 소비자물가 발표되는 ‘수퍼 목요일’이 관건 &nbsp;&nbsp; Chosunbiz",
+        "title": "달러 강세 2027년 하반기까지… 삼성전자·현대차·SK하이닉스 수혜 받나",
+        "publisher": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUGpHaVBJWGxnVG1XZ2tkZTV5aHpvbUQza2hpVnhyc2FWLXFobjd5Slhva1VuZXBQSk13YUs5ZkxMWk5TUkFTRWdnai03U2ppUUItal9sRklGYW9EVVlZVUI5VFl3NmVlNVZzM1RvMHJ5aVVjM05V0gF3QVVfeXFMTWdQakdpUElYbGdUbVdna2RlNXloem9tRDNraGlWeHJzYVYtcWhuN3lKWG9rVW5lcFBKTXdhSzlmTExaTlNSQVNFZ2dqLTdTamlRQi1qX2xGSUZhb0RVWVlVQjlUWXc2ZWU1VnMzVG8wcnlpVWMzTlU?oc=5",
+        "published_at": "2026-12-07T23:30:51+00:00",
+        "summary": "달러 강세 2027년 하반기까지… 삼성전자·현대차·SK하이닉스 수혜 받나 &nbsp;&nbsp; 핀포인트뉴스",
         "id": "stocks_kr-3"
       },
       {
-        "title": "오픈AI 매출 둔화에 코스피 5% 급락…삼성전자·SK하이닉스 반등 가능성 충분",
-        "publisher": "핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jX0REby1ZRGxnZ2VNSmZHZ1NYbG00MXhmQ1p1STJ5S2FxMEF6bjllY29nT0tzNXZNNTJLOGZXOFBDdm8za2RLRHNFQzhvd25hNWgtVjk3R3VET2xLblp3WnpiUHZtZVJzdjJIQ3BOV1J2eknSAXdBVV95cUxQU0toQU5SeEM0di01eTFxM2NuZ2UzNTJOUzNmWkY4QThSMnMyN3c5b3hobV92WnJlZDd0YnpwR1VoYjdGWTluWGVQdW5NbWpscFktWXpqNlF4U1lmV05yaDVMck4tS0Vyajc5Y2taM2YwcndXN05Zaw?oc=5",
-        "published_at": "2026-12-06T23:40:27+00:00",
-        "summary": "오픈AI 매출 둔화에 코스피 5% 급락…삼성전자·SK하이닉스 반등 가능성 충분 &nbsp;&nbsp; 핀포인트뉴스",
+        "title": "[오늘 증시 전망] 코스피 5,200선 지켰지만 뉴욕 기술주 하락…8일 FOMC 앞두고 외국인 수급 주목",
+        "publisher": "업코리아",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wTi1vdElrdDJyamhRaGMwNGJYc3hUeVd5cXdoZ05HaVpybTFkSkljTWxvdXRPbzJYaG5qNUhBanlxSW92NGJUVERycjJlSEtHMno5dVI4c0R3ZThrc290N1BrMFJaUHQ4UXhKUnR3?oc=5",
+        "published_at": "2026-12-07T23:14:56+00:00",
+        "summary": "[오늘 증시 전망] 코스피 5,200선 지켰지만 뉴욕 기술주 하락…8일 FOMC 앞두고 외국인 수급 주목 &nbsp;&nbsp; 업코리아",
         "id": "stocks_kr-4"
       },
       {
-        "title": "코스피 5000선 회복에도 공매도 잔고 22조원…AI 수익성 논란과 증시 변동성",
-        "publisher": "시사프리즘",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRkxScmR1cHJLdVdFQzlockVmUXdLTkdxRm55UGNBcVVCOEhXM1pMdEFjX19sWURTUUhwTVRzTG1na0Q3U2kyLW1xUzJYcnFNOEV2ZFZhbndnT0NXSWFCV1FRVXNYX1Fm?oc=5",
-        "published_at": "2026-12-06T23:38:00+00:00",
-        "summary": "코스피 5000선 회복에도 공매도 잔고 22조원…AI 수익성 논란과 증시 변동성 &nbsp;&nbsp; 시사프리즘",
+        "title": "테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담",
+        "publisher": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nMS1aZDdrMGlJVnplcTBTOGd2UDQyMkN3NkYyMmZqbmo2LVdjaVpkc3hnSGJ4a0VtTHJpQkZQLUZUcHB5bm5TckFlVm9wT1RCUUJRYzNCMUg1bW1hVWdMZFBsX2lDNURvVm9ZbGdNN3NXZWPSAXdBVV95cUxOakVNMzd3U3hGOTRXNDRwd1RNWERlWFotM3piT2RhVmlRaXgydTlnYlhBRXJPOGt3WlYyUUlPREh4bW5CcWt2UUJ6ckRrRlk2blBXcGV0ejFtYTA0a0JMOEpSS2pyVHhIbUo0SjBhOG1fRFZaLXg1bw?oc=5",
+        "published_at": "2026-12-07T23:09:41+00:00",
+        "summary": "테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담 &nbsp;&nbsp; 핀포인트뉴스",
         "id": "stocks_kr-5"
       },
       {
-        "title": "신한투자증권 \"AI 자금 조달 우려 줄고 전력 수요는 확대\"… LS·대한전선에 매수 몰리나",
-        "publisher": "핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aNVlndVZSUmw2NUplZGhqSzBYd2JQcl9tWjNQVTZSYnF5UjFBR2Z3VTBpd00wd0duR01PSElfbmVfc0h2WFBKNHd1TWNtUzdEZ3ZNR21ha2VBMUNlcG5yVVh5S3pDeFNVYUJ0bzVjUjE5S2s?oc=5",
-        "published_at": "2026-12-06T23:18:32+00:00",
-        "summary": "신한투자증권 \"AI 자금 조달 우려 줄고 전력 수요는 확대\"… LS·대한전선에 매수 몰리나 &nbsp;&nbsp; 핀포인트뉴스",
+        "title": "12/8(화), 오늘의 투자전략",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BYUlKbkpzVnMwNTdpM2JqaThieVRPNTA1cmlMOFpFdDUxX3p6ckRwY3lwTFBBN3hCVHdydklOM3FSM2FnbzFxV1FlSTFCdUJxcWRJWVBBX19vMmR4Ykl0dGJIV3hQMW10TnFRWDhQMjVfTGI0SVdiVDd3eGw4QQ?oc=5",
+        "published_at": "2026-12-07T23:06:00+00:00",
+        "summary": "12/8(화), 오늘의 투자전략 &nbsp;&nbsp; 네이버 프리미엄콘텐츠",
         "id": "stocks_kr-6"
       },
       {
-        "title": "[박정식의 국내 주식시황] 엔비디아, 오픈AI 악재로 일부 조정 후 재차 반등 가능성 존재",
-        "publisher": "뉴스퀘스트",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vYUhjajlFNzBSRzQ0Q255VE9ZRVRzTUxTLVFEUFVnS29zS1llN0pCWUJ2QzJRUUZkNzhXa0d4eTc5VElQMzZIZ1daeG81aEdRYzNlelZUbFZabFZPWHNFZTVtRWlJblRCeWYwRXRUTQ?oc=5",
-        "published_at": "2026-12-06T23:15:54+00:00",
-        "summary": "[박정식의 국내 주식시황] 엔비디아, 오픈AI 악재로 일부 조정 후 재차 반등 가능성 존재 &nbsp;&nbsp; 뉴스퀘스트",
+        "title": "모건스탠리 “FOMC가 연말 증시 반등 계기”…삼성전자·SK하이닉스에 볕 드나",
+        "publisher": "핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6U1JZQ0JGMVlfTE1SLW90UEhnRkxMSkUwdHRlYURDeDlXRU1LakFpd2N3UGRHaXBoZlNCNGZodjF3aV9iNUxIVmZieFRGZ2ZaOG9XeFU1Tkt1aWZVZXNBSWJPcVNpMkJGbHJKemRQc0o3Yk1fbUJz0gF3QVVfeXFMUHpTUllDQkYxWV9MTVItb3RQSGdGTExKRTB0dGVhREN4OVdFTUtqQWl3Y3dQZEdpcGhmU0I0Zmh2MXdpX2I1TEhWZmJ4VEZnZlo4b1d4VTVOS3VpZlVlc0FJYk9xU2kyQkZsckp6ZFBzSjdiTV9tQnM?oc=5",
+        "published_at": "2026-12-07T23:03:17+00:00",
+        "summary": "모건스탠리 “FOMC가 연말 증시 반등 계기”…삼성전자·SK하이닉스에 볕 드나 &nbsp;&nbsp; 핀포인트뉴스",
         "id": "stocks_kr-7"
       },
       {
-        "title": "“코스피 반등 끝나지 않았다”…추세 전환 조건은",
-        "publisher": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnE2UjVxMlo2Y2lmdHJGY0xfbjRkVEZMTW4ydEx2RXZ4M0FwbzlwVS1saE1ieTh4X1YtMEM2Z3luUWo2ajdXUlpRelJ2Mnp6eHlwaWJ1QV9SeldPUzRkbEQ2ODcxc2xHNWFJOUFTbHlhV2hfZzFEVHNPdkZrV1lEUQ?oc=5",
-        "published_at": "2026-12-06T23:12:50+00:00",
-        "summary": "“코스피 반등 끝나지 않았다”…추세 전환 조건은 &nbsp;&nbsp; 이데일리",
+        "title": "개미는 미국으로…'빈집' 터는 외국인",
+        "publisher": "데일리안",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN0MtRG5SalVUMEtGVnFaYTkzU0s4T0Frb0Q5dXNHazM4U09wakp0NVE4Smo5Zk05X3YwVjRDMFJsbGF2Rmo1Y01nX093eUFPX3NCRk1WSnk4b19zZDVZM3dwbVNUX3Qya0JnYnpDa3V6SGRCeXhJYkFWOGs2MGlIdjNiQkRuVmVjMlNaRXM4Y1VfcWg5Y2pBdm50eHo0M0tEV3UwNnhEeUxqMFlkTENHWlVNQzRHbWVaUUh0VWJveE1HNjY3d1JnRG1nQzUyTUdPYVdsakFRSUVSZ0ZsbEIxY0x0eHVDeWZsdTVfTjBVZHFrY3ZkR0RueGhZN1dlQQ?oc=5",
+        "published_at": "2026-12-07T22:01:00+00:00",
+        "summary": "개미는 미국으로…'빈집' 터는 외국인 &nbsp;&nbsp; 데일리안",
         "id": "stocks_kr-8"
       },
       {
-        "title": "올해 상장 제약·바이오주 93% 공모가 하회…평균 49% 급락",
-        "publisher": "Dosya Haber",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBucUZQbXpvV19VbkMyb1dqRUEzR093cTAyYkZjVEpYMGdCODlTd1llc19XRUZuNkJYcE05V2xFSVRkSDFPemdSZmk5VzFYTXU3cEZRLWJ5Z3dMTVI5aVQ0WW9rVjRBdjFH?oc=5",
-        "published_at": "2026-12-06T21:36:00+00:00",
-        "summary": "올해 상장 제약·바이오주 93% 공모가 하회…평균 49% 급락 &nbsp;&nbsp; Dosya Haber",
+        "title": "AI가 끌고 금리가 흔든다…2027년 내 돈 어디에 둘까[2027 대전망]",
+        "publisher": "한경매거진",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIM0tUTTBqVzRTVmRUME9sTzYzN0RxLTNKRWxfWG5aV0xkOFROa1RCNDBHNUQtV2dzeThlMHVUaHdRa2JIOWpXNTBBaTVGWlB6QWF4VENvU1pKb1A2UjhCSGRZYUdxY0J1M19nSA?oc=5",
+        "published_at": "2026-12-07T21:00:00+00:00",
+        "summary": "AI가 끌고 금리가 흔든다…2027년 내 돈 어디에 둘까[2027 대전망] &nbsp;&nbsp; 한경매거진",
         "id": "stocks_kr-9"
       }
     ],
     "stocks_us": [
       {
-        "title": "[뉴욕 마켓 브리핑](7일)",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UThIWVNVUFMxaGE2V3o3eDRBalVJOXN6WTU2cFFXcmthdzFNUFpfVlgxUHVsRVktZmdxWWlqenh5Y0lLWFRvaE5WNEk0TV9ZYldyelFFSUp6WnlwUWdPZHJVRVlYYWducmsxeFJJcWfSAXRBVV95cUxPcTB0bEV6eVZaNkxDT1NHN2l4R2NrZ0dYMDVVb2tfaW44VFR3c3luZDA1TXAxOV8xV3VvRXFMZGZaSDMwMmFSWGVqY2F0dWxVdVVlaXN4X0ZmNDd4UklpLWdOZXFjRXNqM2NjNWY5QW1WX21fVA?oc=5",
-        "published_at": "2026-12-07T00:17:28+00:00",
-        "summary": "[뉴욕 마켓 브리핑](7일) &nbsp;&nbsp; 연합인포맥스",
+        "title": "[뉴욕 증시] 테슬라 합병 무산·엔비디아 급락 … 3대 지수 하락 마감",
+        "publisher": "한양경제",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSnkwQVB0SUlrTGlTam9lT25XMzFzbEV6RzZqVi00bVVENFRqN3RDVTB1RzYzRENuUndRSkFMRHJmUEh2dmNwdWFaU0hRMHNmRDNEWXFwazAydGNiMmZ0azYxc200Z2JtWkJGclhKakdTdw?oc=5",
+        "published_at": "2026-12-08T01:02:33+00:00",
+        "summary": "[뉴욕 증시] 테슬라 합병 무산·엔비디아 급락 … 3대 지수 하락 마감 &nbsp;&nbsp; 한양경제",
         "id": "stocks_us-0"
       },
       {
-        "title": "[마켓 프리뷰] 美 기술주 급락에도 반도체株 반등 시도…코스피 변동성 주목",
-        "publisher": "아주경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMUhWakpTbmE0alZwQTk4Ym05WTNWSXJQQXNZN1VzWVlnNjF3aC15NDVXMlhuSTdfTzhITW12c2JGZ0VtUHM1cmhJQWpCTkNUZFM4WmVyN0tLd9IBWEFVX3lxTE5GVUhRMWZ4by03MEE0bEljM2owM25rb3UtT3g4cmRPWnB6THYwazI5clc0M3F5QmdDWjhJNEtTODdPeDlFbUR4QUlnX2dFRkFLVEFFTXpBS1A?oc=5",
-        "published_at": "2026-12-06T23:42:27+00:00",
-        "summary": "[마켓 프리뷰] 美 기술주 급락에도 반도체株 반등 시도…코스피 변동성 주목 &nbsp;&nbsp; 아주경제",
+        "title": "엔비디아·테슬라 빠질 때 웃은 애플·메타·MS…빅테크 디커플링 이유",
+        "publisher": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82cmlQV3ByNWx1MnFsQ25mYlhvXzVoT25aeEppZVpnTkc3ZHZJSDRZN0tUMG1sOTlFTU1BWG1wS24zWHhDZGhGajJsVGNhZ3FyVDJfdFlBMFI4bmxqV2lGZ19KbDNTdGFz?oc=5",
+        "published_at": "2026-12-08T00:45:22+00:00",
+        "summary": "엔비디아·테슬라 빠질 때 웃은 애플·메타·MS…빅테크 디커플링 이유 &nbsp;&nbsp; CBC뉴스",
         "id": "stocks_us-1"
       },
       {
-        "title": "[서학개미 레이더] 나스닥 23시간 거래 개막…야간 유동성은 ‘얇다’ 경고",
+        "title": "[서학개미 레이더] 연초 9.8% 오른 러셀2000, 하루 1.7% 털렸다",
         "publisher": "코인리더스",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1SeDRkc0dfSVF0UUhINV9oaE8yWHhGN3I5WWt5YXl2LTdiLTRzRWVfbGU3QzdianBWUTlxNXUyYV8yT09zS05EVDV3?oc=5",
-        "published_at": "2026-12-06T22:04:17+00:00",
-        "summary": "[서학개미 레이더] 나스닥 23시간 거래 개막…야간 유동성은 ‘얇다’ 경고 &nbsp;&nbsp; 코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsRnFMcy1wbzVTQnNISy1zc3RPbzIycTMzTHhYbWVhNEpTUVdrWmlzdkE1TjRpN3VKdXJFbmFnV1dtTnRxR0pCU0l3?oc=5",
+        "published_at": "2026-12-08T00:22:28+00:00",
+        "summary": "[서학개미 레이더] 연초 9.8% 오른 러셀2000, 하루 1.7% 털렸다 &nbsp;&nbsp; 코인리더스",
         "id": "stocks_us-2"
       },
       {
-        "title": "AI 강해도 약해도 문제…산타랠리 달린 '운명의 한 주' [빈난새의 빈틈없이마켓]",
-        "publisher": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82bE96c25pUzFBbmxjdjk3MFdpeWpfRE1ZYWlyYlduTWhqSkh3WXJJVm9DYlVnSFJXeno5T3A5bEx0eDNPaUxZajN4UjdxZzNFcXpEUTNRNElCZw?oc=5",
-        "published_at": "2026-12-06T21:00:21+00:00",
-        "summary": "AI 강해도 약해도 문제…산타랠리 달린 '운명의 한 주' [빈난새의 빈틈없이마켓] &nbsp;&nbsp; 한국경제",
+        "title": "[뉴욕 마켓 브리핑](8일)",
+        "publisher": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRWhvNUgyVUlqX1lwMER5cktHaXZZMHctQ1c5SGQ3MDNld0NHT0hsbGlFNEZVbjlMOFl5UE04NTlxbkVfQUZuRG1UUkVObmJ1aEFFbjBKWC1tSGd3cWhZZWdjM24wRm0tcTJ1NlpQbDDSAXRBVV95cUxNeTlVMlFpMHE5QmdGOEFsUC1HUy1RWF9CaW12a1BfTTF6V1RQbUZsX08xclFMYmpmbUZ3OTF0ZTBkcjY3R0VkWk05ZndIZm5nNkNod3dnUERRWTZhOFZScnNoX2RNYlhXTFAtOW1rWkhXWWpxRA?oc=5",
+        "published_at": "2026-12-08T00:18:44+00:00",
+        "summary": "[뉴욕 마켓 브리핑](8일) &nbsp;&nbsp; 연합인포맥스",
         "id": "stocks_us-3"
       },
       {
-        "title": "AI 악재에 뉴욕증시 급락…코스피 반등세도 시험대 : 금융",
-        "publisher": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RRVhCTkdjd2gzSlFqcl83QjJNaWd0M2dSd3ljMGpxSURTcHY2VjczZHZsMHZqRHRWd0wteWExMXRLbnpoTnZybnFvVQ?oc=5",
-        "published_at": "2026-12-05T21:50:00+00:00",
-        "summary": "AI 악재에 뉴욕증시 급락…코스피 반등세도 시험대 : 금융 &nbsp;&nbsp; 재경일보",
+        "title": "[뉴욕증시] 테슬라·엔비디아 급락…나스닥 1.49% 하락",
+        "publisher": "자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Fd2JiY2Z5dmhySXA3ZVZVMG1DTnNkUE01WldhRUhaU21zQlVER3k4em9QQ2dtUGE3SUE5aFZKd01uVnRMdkRFbEt4WEFzaHVxTDUxekV5b1RJRHlXWUlvVGVKdDN3QkE?oc=5",
+        "published_at": "2026-12-08T00:16:17+00:00",
+        "summary": "[뉴욕증시] 테슬라·엔비디아 급락…나스닥 1.49% 하락 &nbsp;&nbsp; 자본시장뉴스",
         "id": "stocks_us-4"
       },
       {
-        "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
-        "publisher": "매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIS2tTeFFkaGJKeWVYbkk5cldFdG1sLWVwdzVSeFQ1enZSRGhJXzZhazJ4MEs1T2J4ZURPVWpScnFwN2x1d0RPNlBuLUF3c1hXREE?oc=5",
-        "published_at": "2026-12-05T21:00:01+00:00",
-        "summary": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는 &nbsp;&nbsp; 매일경제 마켓",
+        "title": "美 반도체·테슬라 급락…코스피 약세 출발 전망",
+        "publisher": "경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uQWRzWGJsaUVRS05RdnQ5M1hzTC1Wb2VFVmJkaTJqQ2FsanNjcng5WEIzb1pGUzNkZjZlMEFCQ3drYi1MaHhQd2pyUng0THJSVE5ra0dyei1ydw?oc=5",
+        "published_at": "2026-12-07T23:42:00+00:00",
+        "summary": "美 반도체·테슬라 급락…코스피 약세 출발 전망 &nbsp;&nbsp; 경북매일",
         "id": "stocks_us-5"
       },
       {
-        "title": "포커스온경제",
-        "publisher": "포커스온경제",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OS0RhdHJ1SExxZlQ3YWVXUS1Pa1cyMVNCd0dlNnRiUm1zQ3dpWW5sOEJZc255WndEUXpLaFZHY3BXTkg3RXZ6aDZfb3hxOGRJVmJKQnFvQkdKd2g2M3c4NA?oc=5",
-        "published_at": "2026-12-05T20:03:00+00:00",
-        "summary": "포커스온경제 &nbsp;&nbsp; 포커스온경제",
+        "title": "[모닝 경제 브리핑] 엔비디아 내부통제 악재·테슬라 합병 무산에 뉴욕증시 하락… 반도체 투매 속 빅테크는 강세",
+        "publisher": "프리진경제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1odkJhMHF2ck9sTXZGQzE5U0lBclE0cDBTdTRzNnM0TnNGWWJSNktBNWVjc1lBSlhPalN4VFl5OTNrNHE2UTB6LVNQckhjWGJwMTlzV1ZRWGgtR2JreU5LMVNxNnFFQmhJemtvQw?oc=5",
+        "published_at": "2026-12-07T23:36:53+00:00",
+        "summary": "[모닝 경제 브리핑] 엔비디아 내부통제 악재·테슬라 합병 무산에 뉴욕증시 하락… 반도체 투매 속 빅테크는 강세 &nbsp;&nbsp; 프리진경제",
         "id": "stocks_us-6"
       },
       {
-        "title": "글로벌 금융시장, AI 불안·금리 인상 이중고",
-        "publisher": "더페어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnUWhvVTViQTZ2NXc5V0FMLTFZYUlLUGRVWVg1Rm5DWjNDREdsTUtSWXp4Y2lOb2FpeXkwU3piOEYxRXdGR3MwQXQyR2pST1pHeVNWNUdfLTQxcUtUa1VnWS05cUJ5T244NDVFR3hxRVPSAXRBVV95cUxNVWNEOW53U0RSUnBxeERPb0JmeEI2dHF6aC1nS0ZkejFEdW91cXdIcGtXTGdneW44Q00tTGpoVmZWMWtBTGVaV21DYUxLQklNanUxZUVrcHg4dTZYWEVRU2V6WTkzSHg0UXhSRGVwYTJiQUNfXw?oc=5",
-        "published_at": "2026-12-05T16:18:35+00:00",
-        "summary": "글로벌 금융시장, AI 불안·금리 인상 이중고 &nbsp;&nbsp; 더페어",
+        "title": "테슬라·엔비디아 급락…월가 큰손들이 조용히 사들인 빅테크 종목은",
+        "publisher": "위키트리",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwOFpadlVvbFdiSFkzVllnNF9pQzNqVGVucEFBSXo3NkxGTGltbEV6NnNCRjVEcEM1QmE3NFMtcXV4dDFtN3FiVHNFcFlJdVRqQ0pQZEZR?oc=5",
+        "published_at": "2026-12-07T23:32:00+00:00",
+        "summary": "테슬라·엔비디아 급락…월가 큰손들이 조용히 사들인 빅테크 종목은 &nbsp;&nbsp; 위키트리",
         "id": "stocks_us-7"
       },
       {
-        "title": "\"글로벌 연기금, 미국 자산 비중 축소…AI 거품·재정적자 우려\" FT",
-        "publisher": "이코노미블록",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14WEp2TW05aW54dW9lcGRCUktpQ0ktY1k2LWxqdDNwOU1NVGRONzBMZGJvb2NUZTdFX2dCek9sZTYzMlRJd3haQ3pyem11V01r?oc=5",
-        "published_at": "2026-12-05T07:21:00+00:00",
-        "summary": "\"글로벌 연기금, 미국 자산 비중 축소…AI 거품·재정적자 우려\" FT &nbsp;&nbsp; 이코노미블록",
+        "title": "[오늘 증시 전망] 코스피 5,200선 지켰지만 뉴욕 기술주 하락…8일 FOMC 앞두고 외국인 수급 주목",
+        "publisher": "업코리아",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wTi1vdElrdDJyamhRaGMwNGJYc3hUeVd5cXdoZ05HaVpybTFkSkljTWxvdXRPbzJYaG5qNUhBanlxSW92NGJUVERycjJlSEtHMno5dVI4c0R3ZThrc290N1BrMFJaUHQ4UXhKUnR3?oc=5",
+        "published_at": "2026-12-07T23:14:56+00:00",
+        "summary": "[오늘 증시 전망] 코스피 5,200선 지켰지만 뉴욕 기술주 하락…8일 FOMC 앞두고 외국인 수급 주목 &nbsp;&nbsp; 업코리아",
         "id": "stocks_us-8"
       },
       {
-        "title": "뉴욕증시,유가상승과 국채금리하락속 혼조",
-        "publisher": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CMFYzc1ZwY2lnZHJGWmlGRkphcG8tWUF3TjA4amVGNEFpbXl5LTdRbTBxem9Jb1V1VDdod1Job2pNVE5KQ1dLbEJ4d3J3UGxlVV9hbzdUZ2xDd1Mtek1uU25pamY0d2lY?oc=5",
-        "published_at": "2026-12-05T06:35:43+00:00",
-        "summary": "뉴욕증시,유가상승과 국채금리하락속 혼조 &nbsp;&nbsp; TradingView",
+        "title": "엔비디아·테슬라 '쇼크'...미국증시, 나스닥·S&P500 '뚝'",
+        "publisher": "초이스경제",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SWlJXcV9KTEE1NVdMcG9hV01vSllCYnVkNWlVb2hXdUVTMUZrNHZpLXB2djV2NG1FbmhXbThTVjdEdWpIbVBudFA2UlZKVmdpMHpFVGNhaFNBb2xfMjFjdHFUSW9YNVF1VmxDc0RDbmpvVmvSAXNBVV95cUxNUlpSV3FfSkxBNTVXTHBvYVdNb0pZQmJ1ZDVpVW9oV3VFUzFGazR2aS1wdnY1djRtRW5oV204U1Y3RHVqSG1QbnRQNlJWSlZnaTB6RVRjYWhTQW9sXzIxY3RxVElvWDVRdVZsQ3NEQ25qb1Zr?oc=5",
+        "published_at": "2026-12-07T23:08:41+00:00",
+        "summary": "엔비디아·테슬라 '쇼크'...미국증시, 나스닥·S&P500 '뚝' &nbsp;&nbsp; 초이스경제",
         "id": "stocks_us-9"
       }
     ],
     "bonds": [
       {
-        "title": "연말인데 분위기 뭐야…국고시장 찬바람 속에도 크레디트 훈풍",
-        "publisher": "KB Think",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95S09Vcms2YTJObndzSGRfX01pcnlsYzdiMlBobERuMm53VWg2WnRyVVZGVnNFRFZVNENtUHotTHVfYWNBVlBvUS1CLWloUGdobDZMeXc2WXppeE01cmh0bzlwdVp4UVI1QVpCSF8yZTF4UQ?oc=5",
-        "published_at": "2026-12-07T00:33:28+00:00",
-        "summary": "연말인데 분위기 뭐야…국고시장 찬바람 속에도 크레디트 훈풍 &nbsp;&nbsp; KB Think",
+        "title": "[인터뷰] 김동주 한투운용 본부장 \"단·중기채 주목…우량 회사채에 기회\"",
+        "publisher": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjQXhGSnhtWnhIU2xQM3VNZXlSQ20tMkN0eFVibXY5czBtWGhZT0V0dTdUd3UyY3BUWDBwcGJybnZQcGhyX1JtdE03QVFLeUZ4c01pSG55cEotRjDSAWBBVV95cUxNbjdENlVoRXVDcEpralp2M0IyLVpJQjdUdUtNRjM2RGFMcWJLWm5jVWE2bTRsLUZTWnViNndpbXc0c1A1cEVoSVp1aGlKeTJjS1JzQU9mdlgyZ3c2cWs1Q2I?oc=5",
+        "published_at": "2026-12-08T00:44:22+00:00",
+        "summary": "[인터뷰] 김동주 한투운용 본부장 \"단·중기채 주목…우량 회사채에 기회\" &nbsp;&nbsp; 연합뉴스",
         "id": "bonds-0"
       },
       {
-        "title": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건",
-        "publisher": "굿모닝경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdlhJMzVWZE1LRHBTajRzeUpvclZldGQ4NEplekpoZlhuMFlQOTB4d1RwNEJsYnRQNnRKVU4wVEh3VndsMFhHVHRXZ3ZLUzRObFJQR1JQYVVuSlVVNW9tczRBVHVwZXZJMEhFcA?oc=5",
-        "published_at": "2026-12-07T00:08:23+00:00",
-        "summary": "[뉴욕증시 금주전망] 12월 FOMC에 쏠린 눈…금리 인상보다 내년 점도표가 관건 &nbsp;&nbsp; 굿모닝경제",
+        "title": "미국 경제, 고물가 속 고용시장 혼조…연준 연속 금리 인상 논쟁",
+        "publisher": "아시아투데이",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95T3I2c2JCV19zejJTYmNnVy1UM0tjQXdjUTNDTzk1SjVCdHdueHJZRVZJUzJTendlY05sRUZLNV9OVDg3b2wxZmNLT0duSjE4RTVRMXJpZWFKOXRwNzYtSzdZd0J0Mk1KSFpUYWtR?oc=5",
+        "published_at": "2026-12-08T00:40:31+00:00",
+        "summary": "미국 경제, 고물가 속 고용시장 혼조…연준 연속 금리 인상 논쟁 &nbsp;&nbsp; 아시아투데이",
         "id": "bonds-1"
       },
       {
-        "title": "[애널픽] 연말 증시 분수령 될 'FOMC'...금리 안정시 '코스닥' 주목",
-        "publisher": "뷰어스",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOcUFlQm5ucVlKNmkzTEJaREl5TG0waXRONm9MREx0SHF3cFF3Z19iZ0NObmhEQkJNY0VkaDlqaUtHREdwbzlqWHUxeEMzMFhPaDRfRTdmTGs?oc=5",
-        "published_at": "2026-12-07T00:02:07+00:00",
-        "summary": "[애널픽] 연말 증시 분수령 될 'FOMC'...금리 안정시 '코스닥' 주목 &nbsp;&nbsp; 뷰어스",
+        "title": "국채선물 강세 출발…美 금리 연동 속 증시 등 주시",
+        "publisher": "KB Think",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zX2NzUGxZOFhQWnVsblNNQTFjaDhhT1lfbWdQTE1qMURXWm5UMzZmb2NrWjdlMmZMdzl5dzlLM1pXOUY1XzM0Tjdhel91X3N4LXBYWTVWVXpQaDRpQk8xUDYtSy1DNkYwczVlZnhvUVBpZw?oc=5",
+        "published_at": "2026-12-08T00:09:08+00:00",
+        "summary": "국채선물 강세 출발…美 금리 연동 속 증시 등 주시 &nbsp;&nbsp; KB Think",
         "id": "bonds-2"
       },
       {
-        "title": "12월은 25bp 인상 무게…내년 소비 둔화가 증시 방향 가른다",
-        "publisher": "핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ldkVRNklrb3l5b2s4emlBNVlSSnpSVDFYZnd2d3I4Z2lWak1nZDh5SVE5eVo5N0l0NEk4SnVpTlB5V1U1VXNjM1pJWE9Bd1YwQ1lub3QtUmRhcFRlZmNfUnBOLURRajlVWFBpd2VHR3BjdlHSAXdBVV95cUxPSHFPMldmcVpKWHBoRVhJemlqUkRpMkFGYUNnUVk5X3E3cTBwNkFnVEFvdHdvWjEtRV9JdUt0cmhHT0kwZTB3RjBaNDhjT2RlRHpjbTFSRW14SW1RSGpUcXR4TmRZc3pfX1Rqb2xxUGlRWHlwZzRzUQ?oc=5",
-        "published_at": "2026-12-06T23:59:35+00:00",
-        "summary": "12월은 25bp 인상 무게…내년 소비 둔화가 증시 방향 가른다 &nbsp;&nbsp; 핀포인트뉴스",
+        "title": "美 금리 인상 확률 94%...채권 투자 어떻게 해야 될까",
+        "publisher": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalJHOTBVWjZqaTRabl9jMTFsVC1RV2M1S2l5WWhHamFhWTUwekR2Q0N1Z25oSzB5OGNYTnhacTJUbFhISXpfQnlORnNsdzBIalpJVG41MDFXXzdmdEItOTVqTW9INnlNckRySEE4UEROSWhsTC1pN1RYUXB3QTdEcFZuMEgwcUxr0gGcAUFVX3lxTFBPSzZ5LXpIZlFMOXVQTk1wUC1iUTFTMmQwSXhHV0l3NUhuVC0tdUJiTkxIcmRpRkRPckZOUU55WkxHUG5nd0Z1X19Ma2JqYzNYQzAtaFJDRjdaWXl6aUxsYzN0azRWSHBaLVZhWnczdVV6RG83Y2hTVGtrY0lSc1dtT0p0a2pKcHBXblR5MDRra19VdGJuSUxwbFhtcg?oc=5",
+        "published_at": "2026-12-07T23:56:00+00:00",
+        "summary": "美 금리 인상 확률 94%...채권 투자 어떻게 해야 될까 &nbsp;&nbsp; Chosunbiz",
         "id": "bonds-3"
       },
       {
-        "title": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
-        "publisher": "블록미디어",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQSkkwUzQ1ZXZ4ZlY3ZTVTNlNhOGdaVDI2ZDBPYkg3SlJZM0dZblZzc0cxWmJLd2ZDVmYzZ2VjbU1NQWVxTjlMU2J4bHZVVkdXdkM4UTd3ek4?oc=5",
-        "published_at": "2026-12-06T23:58:06+00:00",
-        "summary": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려 &nbsp;&nbsp; 블록미디어",
+        "title": "삼전닉스만 바라봤는데…증권가가 주목한 '다음 타자' [분석+]",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uM2ptSktVR25NRURjUkdWZG9CREdlZ0lrWS0wS01Lb1JyQnlLZktNWWxkV1VUUFdzal8zLU54ZFo4b1kyWnFuUGNpaEtuQ2RVNGpnenA0TW1PZw?oc=5",
+        "published_at": "2026-12-07T23:54:51+00:00",
+        "summary": "삼전닉스만 바라봤는데…증권가가 주목한 '다음 타자' [분석+] &nbsp;&nbsp; 한국경제",
         "id": "bonds-4"
       },
       {
-        "title": "내년 美 기준금리 전망 2023년 이후 최대 격차…5% 돌파 vs 4% 하회",
-        "publisher": "서울경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaWpscFRKU3NjREFVNXRYYjJ2d1lkXzh4dk1kTDhHOUF0UF9nUF9MWDA2QmtudHN3MGNjSDdYYXRxRGdLRWtOM0I0SXlnbzdPekN3SGlJbmlLX09LbEFSMUxRRnM?oc=5",
-        "published_at": "2026-12-06T23:53:50+00:00",
-        "summary": "내년 美 기준금리 전망 2023년 이후 최대 격차…5% 돌파 vs 4% 하회 &nbsp;&nbsp; 서울경제TV",
+        "title": "빅테크가 돈 빨아들이자 국채시장도 비상…BIS “각국 정부 조달 비용 우려”",
+        "publisher": "블록미디어",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4UWFmaUp1cTYtSm5Cd1pNZkl2YlBUcUZQRF90TXVjcFBmUnNoSWZ5SW4wYTlDbVpzZXIxUC1QZFNGdWo1NVRHVGExNVJfSWdqSmlnRVdKRkg?oc=5",
+        "published_at": "2026-12-07T23:05:52+00:00",
+        "summary": "빅테크가 돈 빨아들이자 국채시장도 비상…BIS “각국 정부 조달 비용 우려” &nbsp;&nbsp; 블록미디어",
         "id": "bonds-5"
       },
       {
-        "title": "증권사 \"美 고용 감소에 12월 빅스텝 우려 완화…점도표 주목\"",
-        "publisher": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10aEY1S19maG1BZldQMmtLckxfTlViTVo1NFR1UFE2dmxadVoweEh1LURtNVhueFc1enVCZWphR2drcmZGX0t4ZnVDSGN4bE9RSGtmMUh1RE1IV1XSAWBBVV95cUxPY0Y3U00ydk9uZXJFSEE1UlhEQWZDOFJkM0NnTXlDSlJyMGNCZzc1V2s4QzdkS3hqcjQ5akpJVkJDMGxqQ3JuaFcwY2pXNC0wNGZWVnQ2YTViQlJlX0tudVU?oc=5",
-        "published_at": "2026-12-06T23:52:29+00:00",
-        "summary": "증권사 \"美 고용 감소에 12월 빅스텝 우려 완화…점도표 주목\" &nbsp;&nbsp; 연합뉴스",
+        "title": "美 10년물 국채금리, 7일 1.2bp 내려 5.004%",
+        "publisher": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02MnBxcTFJSlJ2MjJNOVh1OXZJT0NRTS1RLTltcXdDWXVZNjBIWUlZb3JNM1hqUUhkTkJMOVdOU2FQVkVzTEpSeHRhclhQZ0tnVGg2WEY2YVNweWhI0gFcQVVfeXFMTTYycHFxMUlKUnYyMk05WHU5dklPQ1FNLVEtOW1xd0NZdVk2MEhZSVlvck0zWGpRSGROQkw5V05TYVBWRXNMSlJ4dGFyWFBnS2dUaDZYRjZhU3B5aEg?oc=5",
+        "published_at": "2026-12-07T22:48:41+00:00",
+        "summary": "美 10년물 국채금리, 7일 1.2bp 내려 5.004% &nbsp;&nbsp; 토큰포스트",
         "id": "bonds-6"
       },
       {
-        "title": "美 국채시장, 내년 금리 전망 극단적 양분…4% 아래부터 5% 넘어",
-        "publisher": "글로벌이코노믹",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVmllTXZvMG8zN3BXTkVpQThzaWFBQ1lQZ2dNdVFyNDdFOVlhdnd0bkk5WXU0cnJzUk9QcWZCbnQwakVLUEN6N2RrdVlacGY1aHU0a3d5SUdMRTVjbmtZeGVZSjJhNzlXUE1NTWdNejdxY2pvT2ZhWldiam1lTVJFVzJR?oc=5",
-        "published_at": "2026-12-06T23:51:40+00:00",
-        "summary": "美 국채시장, 내년 금리 전망 극단적 양분…4% 아래부터 5% 넘어 &nbsp;&nbsp; 글로벌이코노믹",
+        "title": "오늘(12월 8일) 금 가격: 금값 상승세가 꺾였습니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnOHRCb254YmZyT01VSDRRZE5QOEtMRnB3bDNzLWM4WlVscHBEVTB4bWZhOFBOazR5UTlxdE4zbm9lSEIwR3BjSmtXeXNpUXIxZXRTRzZMVFRPUTZtcGt3X2tIN3l4YnVZMXFDWURCMDQ5OVM1YkJ2VHFn?oc=5",
+        "published_at": "2026-12-07T22:25:25+00:00",
+        "summary": "오늘(12월 8일) 금 가격: 금값 상승세가 꺾였습니다. &nbsp;&nbsp; Vietnam.vn",
         "id": "bonds-7"
       },
       {
-        "title": "미국 국채금리 3.5%와 5.7% 사이…LG에너지솔루션·신한지주 투자 셈법 달라지나",
-        "publisher": "핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z2RSMExNT0pVTU84WWpZWXF1TTlaMlNBbHBXb01GTG9WcnBwVjlyNllWMUNIVHZGY3I2RXUwbVVTVXF5UG5DSlBEcXZNaGlmdGd0MXJHT1pkZ3M2aHQxeW9JTU5Ta2ZtU3BvaVA5bWhmcDE0YkRZ0gF3QVVfeXFMTndnZFIwTE1PSlVNTzhZallZcXVNOVoyU0FscFdvTUZMb1ZycHBWOXI2WVYxQ0hUdkZjcjZFdTBtVVNVcXlQbkNKUERxdk1oaWZ0Z3QxckdPWmRnczZodDF5b0lNTlNrZm1TcG9pUDltaGZwMTRiRFk?oc=5",
-        "published_at": "2026-12-06T23:42:24+00:00",
-        "summary": "미국 국채금리 3.5%와 5.7% 사이…LG에너지솔루션·신한지주 투자 셈법 달라지나 &nbsp;&nbsp; 핀포인트뉴스",
+        "title": "[채권/외환] 미 국채 수익률·달러 동반 하락…FOMC·물가지표 앞두고 관망",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VU3JrNUJNSWJDR1VYVkF5YVVvTlF1dEZwU2ZlaFZrdTdfaHMwVHAyMEtjSUdrM3RUT19lMmFDOTc5YUItN0VDMkMybEFwRWtoYnZCd2taeDdBSnBP?oc=5",
+        "published_at": "2026-12-07T22:25:00+00:00",
+        "summary": "[채권/외환] 미 국채 수익률·달러 동반 하락…FOMC·물가지표 앞두고 관망 &nbsp;&nbsp; 뉴스핌",
         "id": "bonds-8"
       },
       {
-        "title": "12월 FOMC, 금리 0.25%p 인상 유력",
-        "publisher": "스트레이트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZ3daYUxRbF9vV1Y2dEhkeHN6NmFtSE9wMWNUZVdwSDgwcUd4cGFfdGRzbXpKOGlsWjlIMVN2akVaNXRZeDZVQ0N6RUNMdHhXOHdBVGVxN0Jjd0JtbGk0dXpkbzJsYTFFa2hCeXZzVnI4S0RoQ2M00gF3QVVfeXFMTktnd1phTFFsX29XVjZ0SGR4c3o2YW1IT3AxY1RlV3BIODBxR3hwYV90ZHNteko4aWxaOUgxU3ZqRVo1dFl4NlVDQ3pFQ0x0eFc4d0FUZXE3QmN3Qm1saTR1emRvMmxhMUVraEJ5dnNWcjhLRGhDYzQ?oc=5",
-        "published_at": "2026-12-06T23:39:01+00:00",
-        "summary": "12월 FOMC, 금리 0.25%p 인상 유력 &nbsp;&nbsp; 스트레이트뉴스",
+        "title": "[뉴욕 마켓 브리핑](8일)",
+        "publisher": "KB Think",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tdG9DbkVyXzdrTVhMUnB0YVFBaGRZRWFQd0UwZ0M0YzZKYnN4YklhYmsyaXNWYXd3Ukk3Yy1EcFJ3WW8zWEx1LVRQRGpOcGRnRTd5WTBXT082eThZMTZPSElEWGdaSU5jWEV0YmlTeE55dw?oc=5",
+        "published_at": "2026-12-07T22:18:43+00:00",
+        "summary": "[뉴욕 마켓 브리핑](8일) &nbsp;&nbsp; KB Think",
         "id": "bonds-9"
       }
     ]
@@ -1226,110 +1226,74 @@
     "KR": {
       "items": [
         {
-          "symbol": "000660",
-          "name": "SK하이닉스",
-          "article_count": 8,
-          "publisher_count": 8,
-          "articles": [
-            {
-              "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
-              "publisher": "산경투데이",
-              "published_at": "2026-12-07T01:04:01+00:00",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5",
-              "id": "sn-kr-000660-0"
-            },
-            {
-              "title": "[KDF 시황] 코스피, 5340대 강세 출발 후 하락 전환… 삼성전자·SK하이닉스 약세",
-              "publisher": "한국면세뉴스",
-              "published_at": "2026-12-07T01:00:01+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWHdIS0JDcVJwYmtPWEZKaXU4VXdEeGktQm9wRllzeXc0dlNuS1JnQkEtZUkzUmlGYWhDSWUwMXVNcmdhR1FYUGJKOFg3WVYtT0JtRmt3MU4xQllRQ3lQMzM0YzAxaWNMYXc?oc=5",
-              "id": "sn-kr-000660-1"
-            },
-            {
-              "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 2.44% 웃돈",
-              "publisher": "토큰포스트",
-              "published_at": "2026-12-06T23:30:13+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05OGtDZ1NBcHZYVE9BRlBGalgzRTJNV0ZCTWY2X1d0eXh0UzRSRk4xV1hJQllCNkRxYlc5RkE4clpFMWVmUTNhUnBoaE52cTI3NzFoalRWRUvSAV5BVV95cUxONUxIUE1JOW9SXzJRUVlkUG9hNXczdW1TanZBTmpqM3NjM1hJc0o4ZHlKMERxdHpzMXNuSGhTZWN6UU53Mjk4YXhQS1FqWWVMSnVheTNLUnA3VV84eXVB?oc=5",
-              "id": "sn-kr-000660-2"
-            },
-            {
-              "title": "[경제, 알고 보면] 성과급 1억원 받으면 통장엔 얼마…삼성전자·SK하이닉스 '수억원 성과급'의 실수령 계산법",
-              "publisher": "폴리뉴스 Polinews",
-              "published_at": "2026-12-06T22:55:13+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STFlKU29hNXlzWXFPVTQ1dVJqNlpnYlJIaWVUNUZpY0dWX3ZYR0JPWnlBRHZVaHRGZEU0V2dIWmJLVGNZTmhIOV9pTmZtWU94U0w1ZE9Id0JxaXhJdzNoUUpnNjl2Y2xkY05zc2dB?oc=5",
-              "id": "sn-kr-000660-3"
-            }
-          ]
-        },
-        {
-          "symbol": "005380",
-          "name": "현대차",
-          "article_count": 8,
-          "publisher_count": 8,
-          "articles": [
-            {
-              "title": "현대차그룹, ‘수소 스토리’ 공모전으로 대한민국 공공브랜드 대상",
-              "publisher": "인더뉴스",
-              "published_at": "2026-12-07T00:58:08+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13d3dhMGlPeVFhS2p2d2J6R3dyOEI5NTFRVVNINkZfWWtYc1V4bzNwRXd5LXZsTXNkYzRoUS1EUGdyRUstek44QWZKUG40c1g3NFBUSlhHQ2xtYktidjFIenZGTVQ?oc=5",
-              "id": "sn-kr-005380-0"
-            },
-            {
-              "title": "현대차증권, 삼성전자 연계 달러 ELB에 209억 발행 완료",
-              "publisher": "한스경제",
-              "published_at": "2026-12-07T00:30:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WU4xQV9pR1lZNVBBUnltSk80VS15VE1waGp6V0lvandjQ2RnZUQ5a2tmdE9keDNtOGhia2d3aXIyLWhvT0VWVkFsdjd6NmRBRHVZaUp2LU5vUm1XTUVDYVVZWjBwWjFDRVdZ0gFvQVVfeXFMT25qWTE2bXJ4TE5kSlZ1V3VXM1UyM1h5VU5XUVluWEh0S1VLVFNTV1A0SkFMVHJ1VDFIXzdZaHhzUEhLY2o5TjNVdDBKMEZMZXQxeGY1WjhBR2hta1haY1htcjEwS0FyMER6TFFVUjc4?oc=5",
-              "id": "sn-kr-005380-1"
-            },
-            {
-              "title": "\"급락장이 기회\"… 초고수들 현대차·삼성전기 담고, 코스피 인버스 차익실현",
-              "publisher": "한국경제",
-              "published_at": "2026-12-06T23:56:29+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kc3dDSXVzWnBsVXhjWEZKbm1kbVhRMGhRaklSQmtJRjdFNklJNkZRNGVwS3BzX3ZVeFMxcU91N2c3ZVlCOHFsRm9aMTR6a3hhSVdPN0VmYzlpUQ?oc=5",
-              "id": "sn-kr-005380-2"
-            },
-            {
-              "title": "현대차 정몽구 재단, ‘2026 홈커밍데이’ 성료…글로벌 인재 네트워크 강화",
-              "publisher": "인포스탁데일리",
-              "published_at": "2026-12-06T23:42:43+00:00",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtdjdWZHd1WFJzUWk4VDgyNUdvNEUtM1NpdXRNTzFWTUlQcS0xYkNTU3pkSGRvZnMzQzRaaEwzZmtzZmRJQ2V6LWg1WEZldDZUc1BtMWU0RWtzdUhTMU5GQURsUWUzbnJsRmNtamw5TFpvMmYzd3c?oc=5",
-              "id": "sn-kr-005380-3"
-            }
-          ]
-        },
-        {
           "symbol": "005930",
           "name": "삼성전자",
           "article_count": 8,
           "publisher_count": 8,
           "articles": [
             {
-              "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세",
-              "publisher": "산경투데이",
-              "published_at": "2026-12-07T01:04:01+00:00",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5",
+              "title": "모데커스, 삼성전자 인수 협상 보도에 49% 급등",
+              "publisher": "데일리바이트",
+              "published_at": "2026-12-08T00:34:08+00:00",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORXNTTlhDdjZIN2FhbGp6X3hKQVlZQmdLVHBmZ1UxZ1NpTFJIdWZGVWZwRmhVNGFLUU1SVGtSd0pJWjRxelFyakV0WkVkMlUtV1llNWc5MkpraHBqX05tUmJGTS05UGxoMWFvQzNBY09FUk56cmVxcEpHeG42Y1hVTm91UXJoNjdwOTlPZFRhTzRXV3hxSlE?oc=5",
               "id": "sn-kr-005930-0"
             },
             {
-              "title": "[KDF 시황] 코스피, 5340대 강세 출발 후 하락 전환… 삼성전자·SK하이닉스 약세",
-              "publisher": "한국면세뉴스",
-              "published_at": "2026-12-07T01:00:01+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWHdIS0JDcVJwYmtPWEZKaXU4VXdEeGktQm9wRllzeXc0dlNuS1JnQkEtZUkzUmlGYWhDSWUwMXVNcmdhR1FYUGJKOFg3WVYtT0JtRmt3MU4xQllRQ3lQMzM0YzAxaWNMYXc?oc=5",
+              "title": "美 반도체주 급락 여파…삼성전자·SK하이닉스 프리마켓서 동 약세",
+              "publisher": "직썰",
+              "published_at": "2026-12-07T23:19:52+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZQzU2WXRrNGRySXRZcXhfZGdybUJYdGZmWG5BMzZGdUQ3bDBieE00TjAwb3U1NWpNMnZBSDlCTllyTHdCMEE1dU0yQzRCeE9aamRjcTU2NkdEMm1Kdlhzc1ZlREJhUzdN0gFsQVVfeXFMUHVIUUVFZENUT0VhamZQZ3d5eFpfdEpNQ2VSalpqWkZzODdzNlBRXzR3SDlwY2hSVG9PMlhPRDNYTnBhLWFSNE5EVHNBMzc2RF80OTl4WkJrQ0l3VjBnRnlsWlY1d05RZGRaZl9h?oc=5",
               "id": "sn-kr-005930-1"
             },
             {
-              "title": "[삼성전자 소각의 셈법]㊤ 소각할수록 커지는 오너 측 지분…보험사는 '1주 차이' 줄타기",
-              "publisher": "블로터",
-              "published_at": "2026-12-07T00:38:56+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SeHJ1Q1JTWW5VWnZyRWZaZjJrV1ZnNFcwcmpaTm43UXJFSFp0djlTS1N5SnRoY2I0YWYyUWs1dWJ4dl9MX1pvNmlsd2FhYWtHSjltT242cTBRd3l3WHYzb1h0Snh1bG940gFsQVVfeXFMT1ZFZXRvNkxoUjNrVFZ3T1h6bkFTeF9qOTE1WEplU3RxaG5YYXNVNFI2MjQzVFRWVTZvbzAyUVIwemlJb09BSDVBM3hIOVg1RUxEY2ZCei1HTzUtSzBwV0l0VE56bXJNelBiVjB1?oc=5",
+              "title": "삼성전자, 무기한 선물 직전 종가보다 1.35% 낮아",
+              "publisher": "토큰포스트",
+              "published_at": "2026-12-07T23:09:57+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxUTV0b016Q3dERW9aNHdPUkM2WW5WVmQ5SzlsWE9tV1hRdkJaYllGUURNSzNxM1d2Mm1KN1lFd1JyMUJVQmVWemhQUG9TLTZ2c1I2bTlB0gFbQVVfeXFMUHFsR25NTlJOTEFMblNFaFdqVktNclo3UEgyUGVhWlhwY19qbXYtRzg0OUlRZXJWdW9qZWRhZk5ES0hwUkdGV0FEcTFUekhJUTZ0UWFuSE1td0d4aw?oc=5",
               "id": "sn-kr-005930-2"
             },
             {
-              "title": "SK하이닉스·삼성전자 6%대 급락…AI 수익성 우려에 코스피 5% 휘청",
-              "publisher": "데이터투자",
-              "published_at": "2026-12-06T23:08:06+00:00",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MNFpjem5TNXQwc0U1U0RLNTBSdThkeXk4aGdGbjI1T0pPLWNWUi04ODd3a1ZWb1JKRk1xbktmaHJUYmNpV1UtVjdjVENCcHhpWDVXREp3R0dPQ3REeGY5Zzl0aHVDejhQdjB1azNyOF9oUQ?oc=5",
+              "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유",
+              "publisher": "YTN",
+              "published_at": "2026-12-07T21:49:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZXpVR0FtLUw4Zi1sb2xHMXRZcy1LTnktbjZEOE9PYW0zWUdFV0xfaHh4Rm1ZNmV0NjNvTnFiYVhaVlFpZ0I2dEt2U0Exd1NyN2NpclBGb3BScDhRYXc?oc=5",
               "id": "sn-kr-005930-3"
+            }
+          ]
+        },
+        {
+          "symbol": "000660",
+          "name": "SK하이닉스",
+          "article_count": 8,
+          "publisher_count": 7,
+          "articles": [
+            {
+              "title": "삼성전자·SK하이닉스 3%대 급락 출발 뒤 낙폭 줄여 : 금융",
+              "publisher": "재경일보",
+              "published_at": "2026-12-08T00:51:26+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05eExGWE0zR0tTLXVLdjRqY29mNEhXZVcyVXRiaUZ5QWM4eG1jdVFHR1pIZ09xZVlENnBUQk1ZZGZpZmJFU3RNQzdLYw?oc=5",
+              "id": "sn-kr-000660-0"
+            },
+            {
+              "title": "번스타인, 마이크론·삼성전자·SK하이닉스 보수적 분석...D램 12개월 내 정점",
+              "publisher": "증권일보",
+              "published_at": "2026-12-07T23:31:05+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YSjlUa1NDQ01SR09Uc01YNEJjRFdkMmo2QkpoMjltUWExQV9hQzFVRnk0bWZOVDNxN0xDZ2ZMYS1hem9CSG5jbFhiQU4zOXNkSXk3QTlhb29YMnR6cEhMNQ?oc=5",
+              "id": "sn-kr-000660-1"
+            },
+            {
+              "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 2.64% 할인",
+              "publisher": "토큰포스트",
+              "published_at": "2026-12-07T23:30:14+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DcmllVVhmbURWdEZwSDlJN3RRcnVpU0F5MTRHY3pJQVNEVE12T19GTm00QmZCWEZqa09WeW5VWEhRN3d6LUhQQ0VmbDZ4M253OWVFN1dnLTjSAV5BVV95cUxPNF9tZVllakJBLV9HNVEtLS04MkhvZkxlQWNFa2VBVGw3aHVZVGtMeGR5OFRsZHAxbjF1b3RDVWo4SFRac2hfa3RXSlBnNi1mWmIwNWN1OS1PbDVkc2FR?oc=5",
+              "id": "sn-kr-000660-2"
+            },
+            {
+              "title": "코스피 야간선물 1.10% 하락…삼성전자·SK하이닉스 추가 하락 부담",
+              "publisher": "톱스타뉴스",
+              "published_at": "2026-12-07T22:06:07+00:00",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IdlJLNzU4Wmh5UDg1d3FiamRQWENZendDWl9sdmRHQmpJcTFKTHF1b3RGaU5UdUdUc0ZXdEQ4WG9QZWdPbURUNjM4WVZoOFA3UmxOR1BkeDZsM1NxclpadjN4dVRBZ05hQVNEUnM0ck42QQ?oc=5",
+              "id": "sn-kr-000660-3"
             }
           ]
         },
@@ -1337,76 +1301,112 @@
           "symbol": "035420",
           "name": "NAVER",
           "article_count": 8,
-          "publisher_count": 8,
+          "publisher_count": 7,
           "articles": [
             {
-              "title": "네이버·국립특수교육원, 장애학생 AI 교육 세미나",
-              "publisher": "뉴스핌",
-              "published_at": "2026-12-07T00:28:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16NnhVdU53c3dmX2FlMXhKUVNHd2ZJemd4eGdrMWp0bG1YNDd0ODF4QlByY1lSUnI3TnIzaFBPWGRZQVJCbk5jcXBydWJNWnA3R3BmTTczR2ItUTVr?oc=5",
+              "title": "큐리언트, 유증 축소에 추가 수혈…법차손 관리 ‘총력’ : 네이버 블로그",
+              "publisher": "Naver Blog",
+              "published_at": "2026-12-07T22:26:13+00:00",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU1KRURteHhEd2lFdzM0Mk5aVTd6WDQxdXI2RnhMRjhjd29Tdl82MWRPX2ZFM29QTUJMTzluTWVEQy12aHNkX1h4S2d1YVZGeS01bXMwWFFvOGd4aVpqc0hKQlhBT28yN2h5R3dpZVdTYk15bk1MMWEzQjFLT3kwcjNKT3pQaUk3UjNUeDU2RQ?oc=5",
               "id": "sn-kr-035420-0"
             },
             {
-              "title": "AI가 바꾸는 사이버 보안 시장…네이버·삼성SDS·LG CNS 매수 몰린다",
-              "publisher": "핀포인트뉴스",
-              "published_at": "2026-12-07T00:02:05+00:00",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMVG1sUy1mSkpxU1Q4SnU4QzZXbnlXVklKZENBY1lkUnFiejJXZ2xkb0lWQ2QzVm8zaGhDbUptSXJOVVJTTXh0UzVJOVc2XzFuU2RqYmdBeDJmQkktVG9oOHZERkNYblQ5SUhZYjhCT18wZkHSAXdBVV95cUxNVl9rZzB3enZyV1hrejR4RVZYVHhqeHlpeWg2blV3bUpIWWR2aGFVSllMNGo2ek9vVHRLV05La3BkeVk1aFdzNjQ3eGZEb25ZNlc4VFhkLUtxOE1EbmNMNWJsOEc1NGlyektjckhsZWFPNEoxYTNhZw?oc=5",
+              "title": "[글로벌 이슈K] 美 빅테크가 퇴출한 암호체계…네이버·삼성 등 곳곳서 사용",
+              "publisher": "뉴스핌",
+              "published_at": "2026-12-07T21:05:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMV0RUb0tfWE1Xd2ZkMzdFSmhMcFlPeWoyc19fQmZqQUFLLXA2WklsZkI5Y2tpc28tWldYY0RxeGFXVE9OQldEMHhkZWFDZXppXzkwQ25jZVN4cGV0?oc=5",
               "id": "sn-kr-035420-1"
             },
             {
-              "title": "NAVER 주가 4.36% 하락…최근 상승분 반납, 16만원선 지킬까",
-              "publisher": "CBC뉴스",
-              "published_at": "2026-12-06T07:45:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44czNVa0l3WWprRUxjd1FYVG1ycmhzc2ZXeHRjNjFmUG5mZzBwWkpJbVNlM2VCOVBlZHlxNXBDLU5ZLUFSQ0tLb2VaT3NSaDh3bEdXM0daNDhPNFhnbVVyZEZILWZjZXpJ?oc=5",
+              "title": "네이버 노조, ‘통합 교섭 요구’ 기각되자 중노위에 재심 청구",
+              "publisher": "Chosunbiz",
+              "published_at": "2026-12-07T06:18:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ1MyTHdhUTF4VlI2NUwyWVVoUTUxR01KNHhXTXdFQnBqWHNlYUJxNTBlanlmS09RWHYzUnBndDdCSUpCLU1pZG90anpJcXhBczNOd2Z2MTYtdWN0QlBpVm5McTRhaGFfNGg2czlGb2JsbG9MYUo3LTRMZ3FUYjF1U0Vn0gGWAUFVX3lxTE9zOXZIRnFSOVFtNEtGcnhNcWNwRlBpQW5vdmZzLTJWeEdneFEwZHk2MUJqXy1hb0E1MDR0RlJ6SFpyb0dodzVjYUVkWEhuTDlzdjlhQjV0NXdlYUl5M0V2aTZkZHdTaGVuejAxSDV3dnZTVFFkQ0dtYWxodGtNa0g0Q3UxSXpURVBtWkczVkxQVVFUVHg2QQ?oc=5",
               "id": "sn-kr-035420-2"
             },
             {
-              "title": "젬백스, 공매도 줄고 외국인 돌아왔다…주가 바닥 다지나 : 네이버 블로그",
-              "publisher": "Naver Blog",
-              "published_at": "2026-12-04T07:37:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMUtENXZZZUppLUV4UXRhNjBnWGxPLXVNMnJ2aVViVmdaTjM1UEg5Qzg3SUVoaW9SenZ4ZHc2SFozb1FaNG5hQ2tpOGdWT2tUVW1MeVVPempwbGNOekQtYmd2V0hzZHVuOUp3QTdpcmgzMm5Sd1Rva1R4ZkVlU2FkVnhwbmN0WUtoSkt5aEczaw?oc=5",
+              "title": "두나무와 네이버의 결합, 공정위 결론은 언제쯤…장외주가도 하락",
+              "publisher": "프리스탁뉴스",
+              "published_at": "2026-12-07T05:25:54+00:00",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiWV9WMWlHWEotaElxTEFSMWVyRmhJUzlCdS1uQmxwZzBhUzVvaUx4alppdi12TXV1OVFPSjV3ZzQ4QXctOUxzMlNmaDRUbVI2R1lhZUh3OWt2VElHUW5wX21jQ1JySDJlMm4yc0N0UQ?oc=5",
               "id": "sn-kr-035420-3"
             }
           ]
         },
         {
-          "symbol": "034020",
-          "name": "두산에너빌리티",
+          "symbol": "373220",
+          "name": "LG에너지솔루션",
+          "article_count": 8,
+          "publisher_count": 7,
+          "articles": [
+            {
+              "title": "LG에너지솔루션, 글로벌 공장 13곳 가동 재개…9일 정상화 전망",
+              "publisher": "산경투데이",
+              "published_at": "2026-12-08T00:52:03+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdWVPbDMtRUdBQUlVNS03b0g2dDNiZWZ1cExBSGhycFllS1lHV0xUYWZxVzdoWUI3Y3VfajlVV2hoMm9JQ3h6R2lXYTFIQkVmNHZYWnRaMFQzWXBJMWdlajFFbE5DUlR1cUJtNi1HaWvSAXRBVV95cUxNaEl2aWctSXRyS2ZVSWhfVkpDSzhSWXg3anpnaDh3T2JFQ2VBb2o3cnRqU1hGd1ZIZzlEQzdocnQzclRVemZ1bEx3eWtzRW5VaVpOOXQwRU9hVnlkckhBWC1sOWNXNzVSeGxCcGRkeUlqaTRGWQ?oc=5",
+              "id": "sn-kr-373220-0"
+            },
+            {
+              "title": "테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담",
+              "publisher": "핀포인트뉴스",
+              "published_at": "2026-12-07T23:09:41+00:00",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nMS1aZDdrMGlJVnplcTBTOGd2UDQyMkN3NkYyMmZqbmo2LVdjaVpkc3hnSGJ4a0VtTHJpQkZQLUZUcHB5bm5TckFlVm9wT1RCUUJRYzNCMUg1bW1hVWdMZFBsX2lDNURvVm9ZbGdNN3NXZWPSAXdBVV95cUxOakVNMzd3U3hGOTRXNDRwd1RNWERlWFotM3piT2RhVmlRaXgydTlnYlhBRXJPOGt3WlYyUUlPREh4bW5CcWt2UUJ6ckRrRlk2blBXcGV0ejFtYTA0a0JMOEpSS2pyVHhIbUo0SjBhOG1fRFZaLXg1bw?oc=5",
+              "id": "sn-kr-373220-1"
+            },
+            {
+              "title": "[주요 공시 5선] LG에너지솔루션 생산중단·아가방컴퍼니 413억 자사주 소각",
+              "publisher": "뉴스티앤티",
+              "published_at": "2026-12-07T09:20:05+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fd0JrXzdLc1NweTUtYms1RWNQZzZRd2FMd0F1d0ZsMm1mMXExQ1kybU5RcGMtQnVCZmZVVVhubktkYml5M1EzY1VQeTlTd0FwbVhRRm1zNGJJUTFJYXJaMVk5Qy1paUFNYVE?oc=5",
+              "id": "sn-kr-373220-2"
+            },
+            {
+              "title": "LG에너지솔루션 해킹에 공장 멈추자 LG화학 '비상' : 김동춘 실적과 자금조달에 불똥 튈까 촉각",
+              "publisher": "허프포스트코리아",
+              "published_at": "2026-12-07T08:29:09+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xbWJ6N3lfVGpaNmktcmc4ZmJ4RU5YSVg1QXpJOFhOd19tb3FOMzlFX1UyWHc1WVItbHZVdXhoeGtOckpWY0VldXNlTVlfV0R2SDJGLXZxSQ?oc=5",
+              "id": "sn-kr-373220-3"
+            }
+          ]
+        },
+        {
+          "symbol": "005380",
+          "name": "현대차",
           "article_count": 8,
           "publisher_count": 6,
           "articles": [
             {
-              "title": "두산에너빌리티 주가 상승 중",
-              "publisher": "아시아뉴스통신",
-              "published_at": "2026-12-07T00:29:36+00:00",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KUHJJdkx2SUNUa3dRZG9razRJeFdEekZ3RlJJU0hzNUplTWJjd3dFY3Q4U2pfWEVnWnlSQ0Y1ZlBqd0Rqc2RFM0ZiR3NTSFNiNGxpN2xYZjZJQXhuRWRsVnJhUkxQV2Y1N3FYTUlaaFppaVFa?oc=5",
-              "id": "sn-kr-034020-0"
+              "title": "달러 강세 2027년 하반기까지… 삼성전자·현대차·SK하이닉스 수혜 받나",
+              "publisher": "핀포인트뉴스",
+              "published_at": "2026-12-07T23:30:51+00:00",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nUGpHaVBJWGxnVG1XZ2tkZTV5aHpvbUQza2hpVnhyc2FWLXFobjd5Slhva1VuZXBQSk13YUs5ZkxMWk5TUkFTRWdnai03U2ppUUItal9sRklGYW9EVVlZVUI5VFl3NmVlNVZzM1RvMHJ5aVVjM05V0gF3QVVfeXFMTWdQakdpUElYbGdUbVdna2RlNXloem9tRDNraGlWeHJzYVYtcWhuN3lKWG9rVW5lcFBKTXdhSzlmTExaTlNSQVNFZ2dqLTdTamlRQi1qX2xGSUZhb0RVWVlVQjlUWXc2ZWU1VnMzVG8wcnlpVWMzTlU?oc=5",
+              "id": "sn-kr-005380-0"
             },
             {
-              "title": "기관 '삼성전자'·외인 '삼성전자'·개인 '두산에너빌리티' 1위 [주간 코스피 순매수- 2026년 11월30일~12월4일]",
-              "publisher": "한국금융신문",
-              "published_at": "2026-12-06T03:00:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xeTA5eDZwdTBsNTlEV2hlbjhSSkRsQUFmelRwT1JKWWV4RTdCZmZuQ0R2NzBUSWtNeHZCMEVZWllQVUlwMDgxbXFPRlROeWdpVk9fdWJHSVFfTXpOeVBPMFpVWkNVZXU2bXgyWTBnaEZNYjV3LVMwb2VHY1Q?oc=5",
-              "id": "sn-kr-034020-1"
+              "title": "[개장 전 시그널] 현대차 무기한 선물 0.9% 하락…오늘 시초가 방향은",
+              "publisher": "블록미디어",
+              "published_at": "2026-12-07T22:59:01+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16dUJxZHBtNFZDVEtLRzZES0pNV2I5RGw1RmNUYnRSVHJ4eHJWLVFvRkJWRXVkeDh0RG1IMnZQY1hBN2dsLUIzUHA5R0t1dDFRaFFGRkNkWEE?oc=5",
+              "id": "sn-kr-005380-1"
             },
             {
-              "title": "두산에너빌리티, '원전 부실 용접' 330억대 공제금 청구소송서 또 승소",
-              "publisher": "이투데이",
-              "published_at": "2026-12-06T01:44:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80ZVd0RWdsVWgtbGNBcmpvVzBVRHZFLU8zM0p2aFlDdTNGdnJNWjNXR0NzbEtHTEF3NU9mbEVxTkp6NFpVXzh1dTJzTkxiUVZ6WE5xbA?oc=5",
-              "id": "sn-kr-034020-2"
+              "title": "원화 약세 다시 증시 흔든다…현대차·기아·한화에어로스페이스 주목",
+              "publisher": "핀포인트뉴스",
+              "published_at": "2026-12-07T06:50:31+00:00",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yXzBjSzd1LXg2R3VMeFZwR3JVeEszOVRUREMxaWRfcHlmQWtVdUdFLWtRZk84d1BfVTExVksyM1M0OHFrdnF3OHBTajNLaFp3TUFkT2hWMXROQ0lBRWJZdTRhX2ZON0xHcklMeGN5QlB0QVJOZWRV0gF3QVVfeXFMTXJfMGNLN3UteDZHdUx4VnBHclV4SzM5VFREQzFpZF9weWZBa1V1R0Uta1FmTzh3UF9VMTFWSzIzUzQ4cWt2cXc4cFNqM0toWndNQWRPaFYxdE5DSUFFYll1NGFfZk43TEdySUx4Y3lCUHRBUk5lZFU?oc=5",
+              "id": "sn-kr-005380-2"
             },
             {
-              "title": "국내 원전주 약세…두산에너빌리티·한전기술 등 새주 향방은?",
-              "publisher": "CBC뉴스",
-              "published_at": "2026-12-05T15:11:30+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcERYV2twS01PdWhSMy02WHg3dHNsanlpVS1mUndnYkYzMENCQ1dKZzN4ZTl2RWhhNEFVV25IaHlrb3lMbldGX2hWbEVoSVp3QURWSHJlTi1tNVhUblFjbzRiLTNDeUU?oc=5",
-              "id": "sn-kr-034020-3"
+              "title": "[마감분석] 현대차, 0.56% 내린 26만8000원 하락 마감 : 기업주식정보",
+              "publisher": "재경일보",
+              "published_at": "2026-12-07T06:46:42+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wMUNjMXRHYzgwV1JGa2IxRHgzVVBhbG05V3dndERpUmZJSDdiTUotb2JmbDFReXBOczJWVkRicFRURENYd0lXN2Z1cw?oc=5",
+              "id": "sn-kr-005380-3"
             }
           ]
         }
       ],
-      "as_of": "2026-12-07T10:08:59.742802+09:00",
+      "as_of": "2026-12-08T10:12:43.847584+09:00",
       "status": "ok",
       "method": "최근 72시간 기사 수·서로 다른 발행처 수; 지정된 후보 9개 내 비교",
       "candidate_count": 9,
@@ -1415,37 +1415,73 @@
     "US": {
       "items": [
         {
+          "symbol": "AAPL",
+          "name": "애플",
+          "article_count": 8,
+          "publisher_count": 8,
+          "articles": [
+            {
+              "title": "애플, AI 에이전트 전용 앱스토어 검토중",
+              "publisher": "스타트업레시피",
+              "published_at": "2026-12-08T01:00:46+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05NUtjVVc2X005ZzEyaGM1bkRHbm44eGlUeXY2empvYm5wbktYZlVNLWNPM2tubHBOMDFQOGxzaDFZS2FHUlNUU3EycmxVRTVkdTB0SE12YVo3Qm5MYXc?oc=5",
+              "id": "sn-us-AAPL-0"
+            },
+            {
+              "title": "엔비디아·테슬라 빠질 때 웃은 애플·메타·MS…빅테크 디커플링 이유",
+              "publisher": "CBC뉴스",
+              "published_at": "2026-12-08T00:45:22+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82cmlQV3ByNWx1MnFsQ25mYlhvXzVoT25aeEppZVpnTkc3ZHZJSDRZN0tUMG1sOTlFTU1BWG1wS24zWHhDZGhGajJsVGNhZ3FyVDJfdFlBMFI4bmxqV2lGZ19KbDNTdGFz?oc=5",
+              "id": "sn-us-AAPL-1"
+            },
+            {
+              "title": "도우인시스, 애플 참전으로 폴더블 성장 수혜…적정주가 2만5600원-리서치알음",
+              "publisher": "녹색경제신문",
+              "published_at": "2026-12-08T00:40:49+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JM253Tl9MOW9GSWRaRkNUbi10YXd5amVsSmRhTExlQUxjNExiSnZPckREUDZMcVlLRHJOOFJyZDZqa255YW5hbE5EbGp1dUVLdFNrSGdBaXppVFM2ZGdXY3p1YTZVNHJM?oc=5",
+              "id": "sn-us-AAPL-2"
+            },
+            {
+              "title": "도우인시스, 애플發 폴더블폰 시장 확대…UTG 독점 공급 경쟁력 부각 [리서치알음]",
+              "publisher": "에너지경제신문",
+              "published_at": "2026-12-08T00:20:14+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sejdPb05Hb0lPZC12bURGNlVSdEk1UVRVYVQ5dzdZU1o2alRvOEJneHBpVVJMWWhiRWRVUzZXOGtMbC1BU0ttZ0psdlQyd3hFTFlLY0xvUWtXTlE?oc=5",
+              "id": "sn-us-AAPL-3"
+            }
+          ]
+        },
+        {
           "symbol": "AVGO",
           "name": "브로드컴",
           "article_count": 8,
           "publisher_count": 8,
           "articles": [
             {
-              "title": "[주간뉴욕전망] 점도표·브로드컴 대기…산타랠리 신중론 우세",
-              "publisher": "자본시장뉴스",
-              "published_at": "2026-12-06T22:58:13+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tRU1BNWtYdFFBQVhfWjVGYktoRHBSN0xxbG02NmpIbUJ6eXkzSTdtUDhLYmdnc2pJekR3SXBqSVJxQnpNYy1zQUxzOE05V3hTTkZ3akV1enRKOWlQZTJjYmdic1lWUEE?oc=5",
+              "title": "증시 운명 가를 미 금리결정-엔비디아 분기보고서-브로드컴 실적 발표",
+              "publisher": "베이비타임즈",
+              "published_at": "2026-12-08T00:38:52+00:00",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ockVqNGcydXoyTUJWWHpzbHFwclBhSkZLd3NYQVlJWmIyejNFOWtiSWVaRzdpeEhmb3VTYnpTTVZuelR6NEZ3ckRWWmhDOTNtWXVZa29jOG5udnRqTzc1R25Iby1nQmNWdkxCUA?oc=5",
               "id": "sn-us-AVGO-0"
             },
             {
-              "title": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '주목'",
-              "publisher": "서울파이낸스",
-              "published_at": "2026-12-06T21:52:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
+              "title": "[미국증시] 엔비디아 분기보고서·FOMC 한날…브로드컴 실적도 겹쳐",
+              "publisher": "자본시장뉴스",
+              "published_at": "2026-12-08T00:33:05+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oeldoXzhIM3F0V281a2Jxa0N4Z0FuWGVEQnlaWjRKcXJ1N3VEY2VqZ1ZNdV9TblluX2ZzcVVYaEo2RUtHVG5ERVJuYjl5a2tVczQ2Qk04SzFmUlRxcVg1R3djRTAyZk0?oc=5",
               "id": "sn-us-AVGO-1"
             },
             {
-              "title": "연준 내년엔 금리 몇번 올리나…브로드컴, AI 투자심리 살릴까[이번주 美 증시는]",
-              "publisher": "머니투데이",
-              "published_at": "2026-12-06T20:35:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNmNzlPdjNscmlhTlJwbk1YU2ZITTkyREVpZjhMNm1NT3p3c2NMZ0tycDVzY2tkX2NhYUZoaThiMU4xUHhWQWNMU0o3RU1LbHVDVHJOdUxEWFRJUWNVbUR4cFJsYU9D0gFuQVVfeXFMTXVUdUhrZ1BCaGZPN2t4MzIxUUFkQktpWXF1MnhMODI3ejRFSmFoX0pCRjdwRVhBYi1vbXZGSlpvWFJtYnRlZ0pCd05paW1JMjBBSGtGRm5hM2kydFpOQVlHZ0xpTmI1RUFvZ0FlbFE?oc=5",
+              "title": "미국증시 마감 직전..반도체ETF·엔비디아·브로드컴·마이크론 '급락'",
+              "publisher": "초이스경제",
+              "published_at": "2026-12-07T21:28:15+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16Z29iWmo2YzBJdGtWc1BFM2dEbHQtRUlXVnBENGNudENxaldsb0t5V2Z0dFNKWEluSTNTbkdMQ1JkRWRhbWdpZUNxYU5TQUJhaVlsd3dOajl6Z2lNZUZxZXZzRDE2N0wzSVd1aXIwRVHSAXNBVV95cUxPM2VnQ0VEa1ZoZVhGdGlsMThTYTBySGFHX1ZaQkd0MGZGc3RrNFhndjJaVkk2Tk5ETFFZVW4zWjdRTHdlLXRUR0p0T18ydkZLRkZLUzRBOXd3eF9iQ2F4MjhrRVFSenpHbGpJU3BhVmZLUzVF?oc=5",
               "id": "sn-us-AVGO-2"
             },
             {
-              "title": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-06T17:29:56+00:00",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmsyOEUxWUQ0SWJtaVFtOWNGTUt6MHRFQmJLUlpRTEtzYXBlajk0LUNxbXowN3Z2bmtueEJOWkhySkpabnVVUEVjR3FWY0NhNHZaTFF2RzAzUzZZVEtab21ocUpKdFF5ejhHQUtJQVZhQkdLNEhreHR3YmhwSWlvYzhaN1pNUVozUUM3dVFBMUd4MjkyZVhqaEZiSUZtWTdraXRrWlk0akk1ekhkZFdXd0loeU1aTmpkYndjUnBwNjZOcHBkQkpJ?oc=5",
+              "title": "[더페어 돋보기] FOMC·브로드컴 실적·네 마녀의 날 동시 도래, 이번주 국내 증시 주요 변수와 체크포인트",
+              "publisher": "더페어",
+              "published_at": "2026-12-07T15:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wZFQ5Z2hzczFzTFNJSDVMY0lPVkZaWHFqOUpUc2tYYWxMR0txbVdtWjNhWUY4LW9hMW80eTZ0TXRpX3BvNEY5UUFfTWdVRFJqM3FtOHBqWndrV194SFNaUnZQQm93RWNDTlpYYzhFTFrSAXRBVV95cUxNY0FfTDRRZXA0V0VJaFM1bVRZelBqVnVNUEZ0ZmduamhLSFk2ckdjdEREVUR1OGJ1eUI1T09YWFduLWZGRWJVTE1YV2ZsSDhQQ3hTVU9rTUpxanFZZ2txMTJRdENiUTZGTDhaQzlaSVpmdWotTA?oc=5",
               "id": "sn-us-AVGO-3"
             }
           ]
@@ -1457,145 +1493,109 @@
           "publisher_count": 8,
           "articles": [
             {
-              "title": "2026년 12월 7일 미국 AI 관련주, 엔비디아 10-Q 지연에 7.8% 하락",
-              "publisher": "AI 매터스",
-              "published_at": "2026-12-07T00:36:09+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CZlloM09nYUZRWnlISUJjMzQtRmxacURhdmJzTE9rd2NhNGVDdUVJMGNQaGx1dzFtd0Z6cnNHSUFFUGlvZmZPbWlRd3puU0dHc1EzMA?oc=5",
+              "title": "엔비디아, 월요일 주가 6% 가까이 하락한 이유는?",
+              "publisher": "Benzinga",
+              "published_at": "2026-12-08T01:02:22+00:00",
+              "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUGtyV0d1bHRQRW5aazQ4ckJ4RWUxaHUwNk45QmpsMEtWYVpIRWNhOFdaNkt1MWdOSG9LU2NaQnJTYzJTOGF1Z2RuMXFDams2MGE2ei1tSmhWemt0LXRpS2NXSms1ZzRpaEUtZGVfeU5maUJmSDVWMG80SWNJTVBrQ2hORlQxYWtfRm9aNzRSeTFGX0ZCMllHNnlnYkRZOVh1LUVFYTg3U3ZWaWFWSXFYancyOGRTVHdEVkFmMFotOXFOdy1mUmYtdE83VVptRzVfeG5Sb2VZb2VHbFJOWlhGcEs2N1puTHJnNndFOVIwaW0zVFVBbGJfWnBsQjQtOV9HNFgxZms2RTJ0WWpxZW5Idk10Zy1uU3V6YmM0M3lyNi1heEpjalhEVXN5QTR5QTNzTFRjSFJn?oc=5",
               "id": "sn-us-NVDA-0"
             },
             {
-              "title": "젠슨 황, 엔비디아 스캔들 심화에 의회 출석",
-              "publisher": "데일리바이트(DAILY BYTE)",
-              "published_at": "2026-12-06T23:52:29+00:00",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2NVSjBWemFKQWxsMnJ5SDZUSHB5MzJNcC01anA2M2dYcHROLUstQ2paMU94RVpvdm5JY21zd3FQZXlkZjBhWm9Zenl6NnFDSWpVdjJWVmpSV25xMEhqMnlkbjdrVVpUUVlXT1BBdU14bWFvNFdUOGhUekhPbk92TWhLd0xkS0x5OUJrdExxRXpaQ2c?oc=5",
+              "title": "“이틀 만에 주가 13% 날아갔다”…분기보고서도 못 낸 엔비디아, 이사회마저 피소",
+              "publisher": "헤럴드경제",
+              "published_at": "2026-12-08T00:34:45+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iak1lbUVyZHgzc1hONTdyWjBmYXNrSnVNSndlUnc0Ui1ZdEU2U1FmNnpiTHhmMHFnanljUWpSNVV3ZHpmMXZXaDFINUE1TlZOYUkyX0lB?oc=5",
               "id": "sn-us-NVDA-1"
             },
             {
-              "title": "지난주 화제의 주식: 엔비디아, 앤트로픽, 세일즈포스, 알파벳 및 스트래티지",
-              "publisher": "Benzinga",
-              "published_at": "2026-12-06T23:47:15+00:00",
-              "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQUFdJU0x1WXpvejJ4MFhrZzQ3M0VyRGlqTlRTdTJBUjNpVy1YZ2dmWDhWX0Z0TjBIY3BEMGJjQTQteU9vOGNCTmFVQUZ0bFc5OGdKd0NUOEJjdEdjdGlfYk5Wci1ZQm10TUVXQTlkZEdwc3R4QkRwX1I2dWEyQXNMTlZTekhIZnlRSXRYalJxVzVWZlRLeXNBNmNOOTVPU0tqSUR5MTVMTEtMeEdGSXFHZzVPNEwzbHZQSlhBbk5BaXR0TVNnSDFIaDcyOV82SVlzT0phcFVxWjB5M1BkN05ydFVLb2hyVUFjWjF4NHRUMUJfYzVMVnF6MDc4WTBvTG9YeThWLWdRakYzUUZYNVJ6RWxTejNSVGE3SUViN0pqSk9hdVF3bnRISk1FeVNaSC1ZYTNnUjVhWTg5U3VMTXhUamFrdmphSy1EbGtmOXpISjVUOVhvdmZR?oc=5",
+              "title": "2026년 12월 8일 미국 AI 관련주, 엔비디아 이사회 CEO 조사에 5.7% 하락",
+              "publisher": "AI 매터스",
+              "published_at": "2026-12-08T00:29:45+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Hb29lbm15eWpPeGRtb3pqZ0FLdHpXTU4wVE4tZkNnQ0hXeUZJMVRzbFJIbVFkd2ZqYzBTbUl3ejZLWGhTSmJfYTNSQ3pqR2RvTVdGVg?oc=5",
               "id": "sn-us-NVDA-2"
             },
             {
-              "title": "노후자금마저 엔비디아에…AI 주가 폭락하면 어쩌나",
-              "publisher": "포춘코리아",
-              "published_at": "2026-12-06T23:45:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZDBfUU1QWkptdGdDak1nQVI1YnpIWXFsSV9tM0hNZUlpQjRuSjQwTE54UG5rZ3BvLVdrWVlldEU0bWVXUnl4TWNvbmpxTFc1TVo5dnZtbXd2MmdvTGY5cnByQ3FDVkFqYlc5QU5wdmbSAXZBVV95cUxPdGlvOE1seVZ6b200X2VjZUxldDNvZC1fOERZbTFMeHBEU096cW5pdTRZNmEwUlg2WS1ocks2dXQ5NHdmbjRhWF9xUm1KR2xiUE9va0loTk5TdHZQR09qNHhORktxOThQSW91ejdSa05heGJLNFFR?oc=5",
+              "title": "젠슨 황, 엔비디아 다시 나간다는 전망 커져 |",
+              "publisher": "연합인포맥스",
+              "published_at": "2026-12-08T00:28:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yMndyQVR3U0dKUzl6c1JBNWkzQWEwdHlaMkJHNnFSUWZBeWxrUHVWaDdRUG9LNWZQSjZ4QTdSZWEtVnNieXUydTRWMWxway1pWTRIbHpkWkZLZjRublhqQVdYZmNobV9NeDVXUl9meHJqNnVu?oc=5",
               "id": "sn-us-NVDA-3"
             }
           ]
         },
         {
-          "symbol": "AMZN",
-          "name": "아마존",
+          "symbol": "AMD",
+          "name": "AMD",
           "article_count": 8,
           "publisher_count": 7,
           "articles": [
             {
-              "title": "에이피알, 美 블랙프라이데이 얼타뷰티·아마존 '상위권 선점'…\"사업 포트폴리오 확장까지\"",
-              "publisher": "프라임경제",
-              "published_at": "2026-12-06T22:38:07+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcHdJNkR3a2xBeXU3STR5Z3pnWWlQRUtiVHdPRW1yRVVqY3p6ZGdzR0xiZjNTQ29HdlpaWFNUMW5TaDcwaVR0ZW94Qy1OM3hJMjJQaUpMaUR4X1NrdlFLUUNVV2Y2anpFd3BINw?oc=5",
-              "id": "sn-us-AMZN-0"
+              "title": "중국 매출 22% AMD, “데이터센터 GPU 영향은 제한적” : 기업·산업",
+              "publisher": "재경일보",
+              "published_at": "2026-12-08T00:52:30+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xaWFDLWlJMGo4WFlvV0thc2d2UTE4YlZCZUpwa0NQUUZpX015aGVGS2dzZ2Z0a3NpbWxOUDlrdE9QdjdRTnJsOUhGYw?oc=5",
+              "id": "sn-us-AMD-0"
             },
             {
-              "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-06T15:29:25+00:00",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdV9ySnZtQVluMVVYdFIycnkwRWFhNm9CbDI3YVcyaGY0WjNZdlhUckM4YXpQQXhpbjJJbXhraENXa3Q5U2lVQ0RhRi00dENIOGdfTlY3VUJWT0ZHNVY0a3hZaEhOVXE5akdFR0RBMWgwZ3hIRnQ2M0dfSThnUkxuakI2VFRJS2JSaXg5eEJveGh5NThPeERBTXBLNjFwX2xkQVJYSl9nanJCNk9aNndOZTZEU0NDNlk2NGZGSS1rOUlqaEJF?oc=5",
-              "id": "sn-us-AMZN-1"
+              "title": "[美특징주]AMD, 中 사업 리스크 부각에 약세…월가 “엔비디아와는 달라”",
+              "publisher": "이데일리",
+              "published_at": "2026-12-07T20:22:52+00:00",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEJ5QTZOaWt5VFlYLWkzN2pvZ1EyU1FiRTNnUVZ5aUVEb3EzUUM3bVc4UXhDcmJjRmJQdTg4NWpqTzlBQ1N6MUdzOFctNnNGbGphdjF2ajFiZFVXMFh5YUZqWS1IX0owQmZDNDdyWjE5MXczaTV6amVUb2NXOHE4Mg?oc=5",
+              "id": "sn-us-AMD-1"
             },
             {
-              "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-06T14:31:09+00:00",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmw0aC1hVlpUZnFVaG1hbkM3Zzc4UEUwUUI0c2xmLTBFdU0yS2VGcVFGZFo5SFhqY0I0RW1Ec1pjVGJmbFlQaGhqdks4WkI1QlhWOWplNmdDdzR3QWYxRHBMczl0Ti1ZMXBJSGZWcWhuR214MnR5aEowdFpBLVh6cGJIYnQtQXUzLTRpQWkyelRCTGFJc2k3YlZScnFpcGJwWU16Rko3VEVfZUQ5eXZ4bkdXYWR3b18waVRXdEhR?oc=5",
-              "id": "sn-us-AMZN-2"
-            },
-            {
-              "title": "[르포] AI가 로봇 동선 짜고, 택배 상자 크기까지 결정… 아마존 로보틱스 물류센터 가보니",
-              "publisher": "Chosunbiz",
-              "published_at": "2026-12-05T22:03:15+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmFKTnNlRmZpY1dnSjR2eWt5UVVFYWhYN3RTUndYWVRlMmJvaHZqQjUyNUpWd2hyRWZ1Z0JRdW04OThyOVJxdDZON05MRzdxVW41SDctQ29hcjI4amotSy12R0MtbFNmSkpBcDM2djA4YVJQSUVraVlvcmtQSUxlczNn0gGWAUFVX3lxTE9ZUndPdTBiSTVnZ1UtZkM5Y0VaX3VSWG4yS0YzUHlUQ3haUjNnRGpHYk44am1VOXJJVXAtbUd0SlE1UzFubnFpN1BBbURkT3FaVi1XZG53NjVGME9mVDgxMXl0YzI0UF9EUTQwMmdYWV80WW1jR20xeWVnRFN2T25fVFNmQ2Z0TFhMbUlMSFQxNzVVODRvdw?oc=5",
-              "id": "sn-us-AMZN-3"
-            }
-          ]
-        },
-        {
-          "symbol": "MSFT",
-          "name": "마이크로소프트",
-          "article_count": 8,
-          "publisher_count": 7,
-          "articles": [
-            {
-              "title": "오브젠, 마이크로소프트 매니지드 파트너 선정…데이터·AI 사업 확대",
-              "publisher": "뉴스핌",
-              "published_at": "2026-12-06T23:33:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYQWI5TU9UazIyRWl2bnF0Z05VMWJIbDFuR3dtQVNWeURHN0Q3S0tPSEpPOFgzdHAtWnp0SkNzQXZ3MjQ1eHoyLS1oZW93MkVNbnc3LUxxYmtreUVC?oc=5",
-              "id": "sn-us-MSFT-0"
-            },
-            {
-              "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-06T17:29:56+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczZDNWxYM2hlZ3Q3eVFlWU1rNm9PMTVwZnpNNmpaX0NodHBfYmFoZlB2WmJ6SFNOM3FNdGI0WjA4ekJGa3cwWEtiZ2tMd2Npa2NzNDZGbDZqX0xiNjk3dE9UMWZnVjdwMFZURUJMSGhfWWgzZkhlSUotZW5ua284REtmNnA0Z3QyTWhob0pjdEtWdkgwWlRoWlFKS2dVd2pZaWRnVGFzUFVGeTZ3dERkUm05MVV0dmdpb1JmSXJHd1JnZw?oc=5",
-              "id": "sn-us-MSFT-1"
-            },
-            {
-              "title": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-06T12:38:54+00:00",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSjY4cXpoTUM1azdNTVNsVEFseE1VWUFNelRpLUJrZjgxWUlQdzRCdnRtdjFGQVJIYTFzU2VreHFUWDd2S0JYOTkxanlvNE5HZTM3em03WUM3TUFlWmNnWGxxMkhLMlVQMmNrbE1zSHZWX25faTFZcWpxRWpDTm0wS0NkOEk3ZG5DZG5oMkJLWm1EM1NkRG0welpqdUVFaWNDVEtBQVRkLU9zcS1BUVpWYnY3Zkd4Ri1mQWZ1SVpacFluZS1i?oc=5",
-              "id": "sn-us-MSFT-2"
-            },
-            {
-              "title": "OpenAI의 매출에 대한 우려가 마이크로소프트(MSFT) 투자 논리에 변화를 가져올 수도 있다",
+              "title": "AMD 주가, AI 수요에 대한 의구심과 중국 수출 규제 심사에 직면",
               "publisher": "Simply Wall St",
-              "published_at": "2026-12-06T09:09:39+00:00",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkpWbnVDUHk1Rm12ZldsS3FDTFNOZ08zMF9qMzJHU3NWTmtTRkY5eXF2QTBHVXd5T0U4dGtVSFdRUFFLa0ZSOFptMlJSTzNGUkhFa1ZieTRlSUZFQ3RSYzl3TkRIdlhQbUQzMVYwWGFYY2x0eElhcXVsdlctWEVPR0I4enpnWjI5aHRvMEpjaEvSAZYBQVVfeXFMTnJ2eWVxYVcxb2RaY3M0Y0hkNzhGVjkzVXo1aFpUN0dQV2dHVHpUd0Y3dU8wRHpPT2xuVmN2Q29ZOFZwYnduVTZfWjdYeEZxUjQ1Z3ExYUJILXNfWGI1WUxEcmw5VUFyaTBlTDM0MlUyVEhwbHlDYmU4cnE2WVNWMUpxb2pObzFpS0ZJaUZPcE4yZFMtbWt3?oc=5",
-              "id": "sn-us-MSFT-3"
+              "published_at": "2026-12-07T20:13:09+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXhUMkhmQUdMd1VtWkttWTI2cW81eENqbXI2dGUxMmQzaDZPUVl1c1FIS1ZvMk9hdjlIMTExcVhhSkhVaThQUlBwRFI0YnhiYktmQVVaWk5EVUZsQUJPWGl2bWJMRTRzUENCcTM0VzhPX1FKNExTeGdQdHhFcUZZTlAyOFJGSnBSWlhNTktqUHhEOXhzSF9QSnpMZHBJeGItbW9aa0NHZULSAa4BQVVfeXFMUHJKcjZQMm1EMGRvbmEwRUVvN0tmMk9qTVdfUHNnZjRDYks5eXdaTXFZOVh3eE4yaXpJX1M1MkMyVzZ5SWhEOHRKNGVfRUw0bk93LUlPX2lXbGVvTDVwSDlfWUpKV3FPWkxIeFB3ZXRRcnNldDhaU3pVbW4wQl9MeEpJYjhzS1FjU0N0c1Qzc2RFS2RoZWQ3TExnZTZwYWowR3ZTSF9Md1dSckUzZ3VR?oc=5",
+              "id": "sn-us-AMD-2"
+            },
+            {
+              "title": "AMD Sinks 5% as Chip Selloff Deepens and Analyst Calls It “Overbought”",
+              "publisher": "TIKR.com",
+              "published_at": "2026-12-07T15:27:28+00:00",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONF9XQVMzWFpxY1JnSDJET2NjcnpDZkE5QWc0YkxYRXJPNFBfUEVvaHo4cm9Hc1FWZVM4VnluVXFQTmt6YzAzN18zTUxVczh5QmM5QnJJUzZEVWNGVEY0MHlVNUhyaU1sNmE0MUVNQlNLQ3BQbi0yUmhvTzZPaDhIZkc3TXlVamRMZnF1M2Z6YTVKZnFid05oTU5FZjY?oc=5",
+              "id": "sn-us-AMD-3"
             }
           ]
         },
         {
-          "symbol": "TSLA",
-          "name": "테슬라",
+          "symbol": "GOOGL",
+          "name": "알파벳(구글)",
           "article_count": 8,
           "publisher_count": 7,
           "articles": [
             {
-              "title": "“안 팔았는데 세금 내라고?”…테슬라 주주들이 뿔난 이유 [잇슈 머니]",
-              "publisher": "KBS 뉴스",
-              "published_at": "2026-12-06T21:59:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2NmRJdHlRbWNvT0R6aDY4WjFib3FPWGM3Znk4T1dpQWRrQWRyRlJpVS1jSGxWZHJXdnNBZzZ2bUhuajhvLWhMdFZmTUNwQ19NM2RiZ1NteFRNV2ZZV2hjRHNsTjFVZw?oc=5",
-              "id": "sn-us-TSLA-0"
+              "title": "도어대시 5%대 급등…알파벳 드론 자회사와 배달 협력 확대",
+              "publisher": "연합인포맥스",
+              "published_at": "2026-12-07T23:18:57+00:00",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LUGFoRUtyTXZtazdsNVB6UzQ4dTJUWWlhTDdKTy1JSkJsVmVYZ1hoOTFFU1hzbWtOZDVaSVl4a002RGxMdUZKYTB1TDRYMWRIZy1VaXJubzVqR09iWHVfSjBocHh1MEFZTnFCb3lWWjA2amNn0gF0QVVfeXFMTUtQYWhFS3JNdm1rN2w1UHpTNDh1MlRZaWFMN0pPLUlKQmxWZVhnWGg5MUVTWHNta05kNVpJWXhrTTZEbEx1RkphMHVMNFgxZEhnLVVpcm5vNWpHT2JYdV9KMGhweHUwQVlOcUJveVZaMDZqY2c?oc=5",
+              "id": "sn-us-GOOGL-0"
             },
             {
-              "title": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
-              "publisher": "아시아경제",
-              "published_at": "2026-12-06T10:52:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWjRyTFUtMDlkVVVzOG9ZTEhHXzNTNzMxLUlKN21aSTg5cHViZVFxYkFsaEh5ZE5mTWNkZGUxU1NlU0pnZm9fcGYtUHBIVnotZFFtQlJ2RjJaZ25fNXZVSQ?oc=5",
-              "id": "sn-us-TSLA-1"
+              "title": "구글·알파벳, 기술주 급락장 속 반등…AI·클라우드 사업 주목",
+              "publisher": "제민일보",
+              "published_at": "2026-12-07T22:50:16+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vdnU0ZnVrQThYa2NvTlEwODY4cVFIUmxKT3JUYkNPbzlkN0VIUDhNa291aERGdnVsLXNuZ202SHZkRkt2RTJUMU5lcl9NdkxRZFFOUWJIRGphNVlSNk5MNnlPNVJTQQ?oc=5",
+              "id": "sn-us-GOOGL-1"
             },
             {
-              "title": "스페이스X·테슬라 담은 KB ETF…순자산 487억 넘어",
-              "publisher": "자본시장뉴스",
-              "published_at": "2026-12-06T09:20:32+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10TllHY00tOHZ3am40WGgxUklkUm8tUi1xQWdWR3B3QnVYNk1FcmcxS2pVSU1lQmtTTXJ4WjhHOGhKNENKOWw2WXpDSElsYlYxU19pcW9vWkpHOWhYNmRYZlA5aUt0QW8?oc=5",
-              "id": "sn-us-TSLA-2"
+              "title": "도어대시, 장중 주가 5% 상승…구글 드론배송 美 10개 대도시권 확대",
+              "publisher": "글로벌이코노믹",
+              "published_at": "2026-12-07T18:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWxfdjByYWVnQl9JWGlsS2NqX3VPaS1Zck4yZTZiTkNnV1Y5Z3lQTHdnOFBiY1JVZnVPQWR6T0Z3WXVZa0dlWWVDRVdxRG11cVV4c3F3Z2lURE1wcTJUdE93YVRLXy1sX3p3ZmpwbkFPU3A3cDlfTGpqSGFOVHdzRUVB?oc=5",
+              "id": "sn-us-GOOGL-2"
             },
             {
-              "title": "[서학개미 레이더] 테슬라 중국 FSD ‘부분 승인’…10개 트림에 묶였다",
-              "publisher": "코인리더스",
-              "published_at": "2026-12-06T08:03:56+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SajFvWng5dVRYeTRDNDhIQTVzRlNoMDZhVHAzWXZISTE1b0E2TTQyZnNRa0xBSDdUZzdzLVVPQlo5U2NaTXZQOGh3?oc=5",
-              "id": "sn-us-TSLA-3"
+              "title": "구글 주가 전망: 금요일 하락 후 292달러 저항선 시험대 오른 매수세",
+              "publisher": "Traders Union",
+              "published_at": "2026-12-07T17:08:49+00:00",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUThFaU1rblN4RFZyQTJtNnIwZlYxaUgxejFreXZmTTdXemkxY0ZadEJHdm9xNzdLWWNLdFp6QXE0b1lWQWNlNVJ6WVA5OXF6ZnBnRTBiU182VDFoLUVCTVFjOG1jckZPSzk2MEZ6blVCd0wzc011c3FnRkNrbURGVVFOQnFQdFdGSy1WRXNnOWZoUQ?oc=5",
+              "id": "sn-us-GOOGL-3"
             }
           ]
         }
       ],
-      "as_of": "2026-12-07T10:08:59.742802+09:00",
+      "as_of": "2026-12-08T10:12:43.847584+09:00",
       "status": "ok",
       "method": "최근 72시간 기사 수·서로 다른 발행처 수; 지정된 후보 9개 내 비교",
       "candidate_count": 9,
@@ -1615,8 +1615,7 @@
     }
   },
   "errors": [
-    "FRED DEXKOUS: ValueError",
-    "Pro 재검토 실패(gemini-3.5-flash): ServerError (HTTP 503): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "FRED DEXKOUS: ValueError"
   ],
   "forecast_archive_version": 1,
   "forecast_history": [
@@ -2823,11 +2822,54 @@
           "eligible_for_direction_check": false
         }
       }
+    },
+    {
+      "forecast_date_kst": "2026-12-08",
+      "captured_at": "2026-12-08T10:13:19.213244+09:00",
+      "ai_model": "gemini-3.6-flash → gemini-3.5-flash",
+      "review_status": "completed",
+      "evaluation_horizon_trading_sessions": 5,
+      "horizon_note": "기록 기준 5거래일(약 1주)은 향후 비교를 위한 운영상 정의이며 원문 분석 기간은 별도 보존함",
+      "forecasts": {
+        "stocks_kr": {
+          "direction": "하락 우세",
+          "confidence": "보통",
+          "original_horizon": "단기",
+          "benchmark_id": "KOSPI",
+          "benchmark_as_of": "2026-12-08",
+          "benchmark_value": 5228.65,
+          "benchmark_source": "Yahoo Finance",
+          "baseline_status": "date_or_status_check",
+          "eligible_for_direction_check": false
+        },
+        "stocks_us": {
+          "direction": "하락 우세",
+          "confidence": "보통",
+          "original_horizon": "단기",
+          "benchmark_id": "NASDAQCOM",
+          "benchmark_as_of": "2026-12-04",
+          "benchmark_value": 24186.78,
+          "benchmark_source": "FRED / Federal Reserve Bank of St. Louis",
+          "baseline_status": "recent_observation",
+          "eligible_for_direction_check": true
+        },
+        "bonds": {
+          "direction": "상승 우세",
+          "confidence": "보통",
+          "original_horizon": "단기",
+          "benchmark_id": null,
+          "benchmark_as_of": null,
+          "benchmark_value": null,
+          "benchmark_source": null,
+          "baseline_status": "not_scored",
+          "eligible_for_direction_check": false
+        }
+      }
     }
   ],
   "forecast_archive_summary": {
-    "saved_days": 28,
-    "latest_saved_date": "2026-12-07",
+    "saved_days": 29,
+    "latest_saved_date": "2026-12-08",
     "current_run_archived": true,
     "note": "AI 예측 시점의 최초 기록을 유지합니다. 실제 결과·적중률은 forecast_accuracy_summary에 별도로 계산합니다."
   },
@@ -2969,18 +3011,32 @@
         "hits": 1,
         "accuracy_pct": 33.3,
         "pending": 1,
-        "excluded": 24
+        "excluded": 25
       },
       "US": {
         "scored": 4,
         "hits": 3,
         "accuracy_pct": 75.0,
         "pending": 2,
-        "excluded": 22
+        "excluded": 23
       }
     },
     "recent": [
       {
+        "forecast_date_kst": "2026-12-08",
+        "topic": "stocks_us",
+        "status": "excluded",
+        "reason": "예측 시점의 직전 확정 종가와 날짜가 일치하지 않음(장중 또는 지연 자료)",
+        "evaluation": null
+      },
+      {
+        "forecast_date_kst": "2026-12-08",
+        "topic": "stocks_kr",
+        "status": "excluded",
+        "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
+        "evaluation": null
+      },
+      {
         "forecast_date_kst": "2026-12-07",
         "topic": "stocks_us",
         "status": "pending",
@@ -3045,20 +3101,6 @@
       },
       {
         "forecast_date_kst": "2026-12-03",
-        "topic": "stocks_kr",
-        "status": "excluded",
-        "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
-        "evaluation": null
-      },
-      {
-        "forecast_date_kst": "2026-12-02",
-        "topic": "stocks_us",
-        "status": "excluded",
-        "reason": "예측 시점의 직전 확정 종가와 날짜가 일치하지 않음(장중 또는 지연 자료)",
-        "evaluation": null
-      },
-      {
-        "forecast_date_kst": "2026-12-02",
         "topic": "stocks_kr",
         "status": "excluded",
         "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
