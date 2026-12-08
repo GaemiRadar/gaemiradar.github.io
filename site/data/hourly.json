@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-08T13:14:56.401093+09:00",
+  "data_updated_at": "2026-12-08T14:18:20.786745+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-07",
-      "fetched_at": "2026-12-08T13:14:56.401093+09:00",
+      "fetched_at": "2026-12-08T14:18:20.786745+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-07",
-      "fetched_at": "2026-12-08T13:14:56.401093+09:00",
+      "fetched_at": "2026-12-08T14:18:20.786745+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "[더밸류 브리핑] 오늘의 증권사 소식...대신증권·유진투자증권· 한양증권",
+        "publisher": "더밸류뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tZU82TWtRZUpfMHQ1Zm5ZNTZyejYxeWd2VHRCR3ZBUnZNZ1M2YjlkRk56ZDJITlctSlpPckRMb2xwNXRndnFOcjd5ZkRpM1BQaWVHcQ?oc=5",
+        "published_at": "2026-12-08T05:00:27+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
         "title": "[오전시황] 코스피, 낙폭 축소해 5200선 회복…지주·철강·금융株 강세",
         "publisher": "한국경제",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZC1pMElSNUVjRS1mbUN4YUlVRUhUaFdWd2pQZ1BuWnlYNjNGbURnWGtTdmVaRWJmMVJ2Y09uU2g3Y0M3RWFNZWpicHRhblF5b3pjTE5DLXUydw?oc=5",
         "published_at": "2026-12-08T02:37:51+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-1"
       },
       {
         "title": "반도체 악재 속 지주사 방어…FOMC 앞두고 짙어진 관망세",
         "publisher": "네이버페이 머니스토리",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qa1ZEZ2JnNE1FRHZ3UUdoNWJKcE44ejBmXzEyVnJGcUY2bUFzUEVjTXg2aDlwMmdnV2hCSE1hUExHXzNvb0VhNFEwTzBRMjRxcW5OS0pjR09nUQ?oc=5",
         "published_at": "2026-12-08T02:01:45+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-2"
       },
       {
         "title": "[오늘증시] 美 기술주 급락에 코스피 5100선…FOMC 앞두고 긴장감",
         "publisher": "오늘경제",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHMXBlY1FHWnFPVjZCYUFHeGhGdXlEX0UyUThqNDNmbmFRTGsyZlJQdXZVMF9jdUJVQUQ5TWVVR25IZGI5a05VM05TV0lseml1bVBWeGpxOWNvV25OMHA2eDNIYUxPSEM3Z2hYZ0d2NzVCSjA?oc=5",
         "published_at": "2026-12-08T01:54:43+00:00",
-        "id": "stocks_kr-2"
+        "id": "stocks_kr-3"
       },
       {
         "title": "코스피 5200선 밑으로 밀렸지만… 지주사·금융주는 ‘빨간불’",
         "publisher": "세계일보",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoUEZkWk5UcDJWVVR5TUFOaktFeW9XaDl3ekc0Zmd5OEpIMklVVWhkeWh0eEZpQmw4QWt0MlROdU14NVg0WGxEV2gzTEM3YWY00gFUQVVfeXFMTWI4N3FHNUx3TU1NWEZuOGRvVHpaTUpOVXplSlg2dTlNSXk3dk8zMC1sekFiYlhnNGdBa0lnTXllTkxURnpPM0YwU2czUF9aQktNU1pK?oc=5",
         "published_at": "2026-12-08T01:39:58+00:00",
-        "id": "stocks_kr-3"
+        "id": "stocks_kr-4"
       },
       {
         "title": "[오늘의 경제 5대 뉴스] 코스피 하락, 강남 빌딩 불패 신화 ‘균열’",
         "publisher": "용인신문",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HMWhsOU9rQkUwMXdjMW9kZ1o2Wm92a1J4RTBDbk1CZUVzMFNSbm9JTGQ0SUNuTURLUmhQZlYzdnc2dndWWWtDRENrUjk3cHZRTEpzOFNmaVpsQWEwOE9KZmw5NW4?oc=5",
         "published_at": "2026-12-08T01:34:14+00:00",
-        "id": "stocks_kr-4"
+        "id": "stocks_kr-5"
       },
       {
         "title": "[증시 오늘(8일) 주요 특징주] 연말 관망세속 AI·방산·전력기기 등 개별 모멘텀 종목 차별화",
         "publisher": "더페어",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wZU0wWmdsek1TQUYyNmZ0S2RLd3d4RjU3a241WXB3X3ZZRUZsTEN4ZFNocUI5Zl91LUFRc0ZtOEthOUZzWm5OcE9FQmZULXdLcWpacFFLbWI1cXJXaURTUm81aVpzVFE4ZnhaQUNHOHfSAXRBVV95cUxOckhWcUZFdUhmSExVT0JFejRoSGppeUc4ZVV1bEt5VS0yRGpEeEw5Z2VlVDJfSW4xaGNtbmxsclc5Q09lY09rdzVHX3QwWXctZG83cUxzWC13YnJubGgtNl9fRDVCWWIzclI1a3RrZWZIN2d1RA?oc=5",
         "published_at": "2026-12-08T01:24:52+00:00",
-        "id": "stocks_kr-5"
+        "id": "stocks_kr-6"
       },
       {
         "title": "[장중수급포착] 제주반도체, 외국인 9일 연속 순매수행진... 주가 +2.13%",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jdVR1Vllocjg0ZnFhZlFpYjZFbzhtRnpzanJEb1oyOXd0X1Y4NjIyRHBkT0FXdXFtTDNmcU40VHZmYlN4aWloNk5Hbld5SG9hN3Q2VFNtZjVyTHRp?oc=5",
         "published_at": "2026-12-08T01:15:00+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "출렁이는 증시에도 산타랠리 기대감…“연말 코스피 4.2% 더 오른다”",
-        "publisher": "데일리안",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRUt2X3NqVG4yZ3hEV0lqQ2tVVlg3RVp0RXU1LUdHNWw5MEVKVl9VUDNHbktpTXpwWmt5d3pQZHVGd1pkQV9qbHhqTGl1QzhFT2xUaFJyYw?oc=5",
-        "published_at": "2026-12-08T01:11:00+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -164,10 +164,10 @@
         "id": "bonds-1"
       },
       {
-        "title": "[증시타임] 테슬라·스페이스X, 합병 협상 종료",
-        "publisher": "SBS Biz",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fS0w3Q09uWjAxckRIX3RNSkxlTXVERllpS3dMZW9aOFdleFBEcTJySGFiRFBkTlZTS1UyNFp4eU9VN21YUDVhTUd6R2JPbFgyRTVxdmlucXTSAVhBVV95cUxOX0tMN0NPblowMXJESF90TUpMZU11REZZaUt3TGVvWjhXZXhQRHEyckhhYkRQZE5WU0tVMjRaeHlPVTdtWFA1YU1HekdiT2xYMkU1cXZpbnF0?oc=5",
-        "published_at": "2026-12-08T02:11:00+00:00",
+        "title": "비트코인, 9~11월 25% 하락…AI 관련주도 약세",
+        "publisher": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SzdDaGY0LV9XX2p5ZTh3M2d6d0Nka18zNnljbDEzNHVJcnVUVy1scEJmN0F2cFkzcEN4OFBqbXhxSV9VaUlkanYybnpGSlB2YVBSTk5rVUxkNEI2cVZKZ9IBZkFVX3lxTE5lSjNFcmJaZnJkRFFqc1lxSndDdEx2SkkzOW5kNm1hZmtqNzNhbTJheGEwS2w2dVF1TXRfSzFiUWhJbzNBejgtQ05fYnk5ZHQtME5EaGtQR0NPaDc4QXVYS05GNkNyQQ?oc=5",
+        "published_at": "2026-12-08T02:30:13+00:00",
         "id": "bonds-2"
       },
       {
