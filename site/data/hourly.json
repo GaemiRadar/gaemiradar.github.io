@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-09T00:13:41.543499+09:00",
+  "data_updated_at": "2026-12-09T01:16:21.820359+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-07",
-      "fetched_at": "2026-12-09T00:13:41.543499+09:00",
+      "fetched_at": "2026-12-09T01:16:21.820359+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-07",
-      "fetched_at": "2026-12-09T00:13:41.543499+09:00",
+      "fetched_at": "2026-12-09T01:16:21.820359+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -150,59 +150,59 @@
     ],
     "bonds": [
       {
+        "title": "美 금리 인상 확실… “채권 투자, 단기채 위주로 해야”",
+        "publisher": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQem1sWk5PQ1BuVS1mZU4tdkNOM3QxYkk5RnZja25IRHBpRWhjVWVrRFhLNklzUkRWVFp1dDhCeHBjZklZY01YRmpSakNYbmw1c09BTURFMVozb0Z4cFh3Zmhib3Q4dEF3ejYzMDlPQTlnLUVVeG9CSG5kN2ZBZWNBNmZ1UXhuVGRY0gGcAUFVX3lxTE4tWkN2ZjMxM2VNcTE3X2Uwd1NwNVVHY2tFSXE2bElOcDFtUXRqTjQyeHJKRkU1UFBtbmVNV1FDeThTdE9XUURDVElWeThxSjFFN25pa0FaUDNTdEMwc3BkX2F0RFJUWElPNHZGTUdEdWx5VGNYNnJ3NDZVcFVYUFdNd0hSbXE2cW92WlJIR0k0TzFOUmZ6dWtIejVjaw?oc=5",
+        "published_at": "2026-12-08T15:35:00+00:00",
+        "id": "bonds-0"
+      },
+      {
         "title": "오늘 캐나다 증시: 금리 상승세가 장기화될 것이라는 우려 속에 TSX 선물 지수 소폭 하락",
         "publisher": "Simply Wall St",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXJHbkV5cC14Y0hyS2tXWnc3YVJod0psam5ncDFmQ2dmU1RlalZHSVN1WXBnZFFLclZXdmljeVZTN215d0R6NldZdE1NU1JZSWtmTG9qQi11aXhxdmZWQmNYbHNDdjh1WGwyYm8yaFJ1NWxMMTJ2VzdzR0xUMDJqd2JSX2pLVXFBQ3NTRW9VeTlqZ1XSAZgBQVVfeXFMT0FPajdMQUZQbkVJbTNvaWZOZ2diNlJMWlNYSENraHhoV1JDRFdIZXliOWxkYXljRlY4enM2dDg1SFZsOGJmcmY1Qjh5czNJYWlUd1VhNE9iNFdYeVctdkpqSUhKUExRMVZRcFd4ZnVxeVZqRVpKYjU1OGxWMnNYa0M1UUVmOWdPMmFzZU9EdFNzVE9YeTd0OVM?oc=5",
         "published_at": "2026-12-08T13:12:44+00:00",
-        "id": "bonds-0"
+        "id": "bonds-1"
       },
       {
         "title": "연준 금리 결정 앞두고 인도·미국 국채 금리 차 주목",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDVkZxN19Gc0Q3Zl91ckt1eGVENmxNal9oSEo1di1Jam82cFdmdUtENzBTWHlQRXJLRy1hNkpJZ25TdkpSdlRib0dZQ0ZLZkhNVEZWT19zOC1qYUdPMElHVXNtS3NWZ00yOGRVMS1NSDl0TzFCWXI0?oc=5",
         "published_at": "2026-12-08T11:20:00+00:00",
-        "id": "bonds-1"
+        "id": "bonds-2"
       },
       {
         "title": "RBC 블루베이, 美 10년물 5%대서 듀레이션 확대",
         "publisher": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZV0tWbGs4TERaa0R1M0QzZ0tRN3MtX2NLaHhIWXk0NHI4YjY1RlV1TTBlSXE0ZkQ1aEZFWEI2Yy1EaHBIQlVucjJ4MHFGWVQwSF9KbTNXNNIBXEFVX3lxTE95VDFpYUF4a09xN2xIY0hFS3ZyTTBNMmpnd0JPSWpHaFdiTVhiRnJ1MFJIaXZzYU1jR1ZkT2F3UHVnTTZFVWVhckktYVdhNjB6Umg1MXdLMFJiaThH?oc=5",
         "published_at": "2026-12-08T10:42:54+00:00",
-        "id": "bonds-2"
+        "id": "bonds-3"
       },
       {
-        "title": "RBA 금리 동결·기술주 불안에 글로벌 국채 강세…연준 회의 주목",
+        "title": "미 국채 수익률, 10년물 입찰·연준 결정 앞두고 소폭 상승",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JU18yQ0paRXRvdkVtNDZTa29NUzVma0p1SGlYZkplNHVaa3BnZVcxRC1BanJHaGRxRjRhWk0xXzRBZXd1U1c2UXoySnBpcFdvMU5KNTNzRTY5RDRyMHRaOUFCYlIya1k?oc=5",
         "published_at": "2026-12-08T09:54:00+00:00",
-        "id": "bonds-3"
+        "id": "bonds-4"
       },
       {
         "title": "[KTB 컨퍼런스] \"보험사, 초장기채 강제수요에서 실수요로…가격 결정도 변화\"",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByWW81cFA1YzBIWU9wMEJyRDFqSzlsV1gzYXc5RDNzZjZ1eWVISEd4N1dNc0tJd2VGRFg1X3JoNlA0TV9wUV9mVjFOaWdTVzBqOGlPaVo1Zl9kaTlERXJRSDlndHVyRXRhemNKdHcxUkfSAXRBVV95cUxPTXBvN2RrT2dPMnJQX3c5d2hEZVRjMWNMcEVHdE1MQUhlTUJDb2oxOEI1SjEtSUlRazFHOFozVUlvaUtCRDNhTHN5X0FyTUdCN29XVVpRWTVHNWVmaEdsOGxYWm84T2xOZklwdnMxWEd5X3VQeA?oc=5",
         "published_at": "2026-12-08T09:32:35+00:00",
-        "id": "bonds-4"
+        "id": "bonds-5"
       },
       {
         "title": "12월 8일 오전 국제 금융 및 통화 시장의 동향입니다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFpFb19KcW5RWlpCcUN0WVA3WWtCTG1Ya0pubGFRY2VkSGJwNXhNRTh1ZnFmSFJNaGtCOVUzbktCa3djU2dYVmtyZU9qcXZjQ3M2aUlXUkpWQzdubi1KeTNqMThUa0hOa1BLa0RON3c4eWhYdFVwMjdUQkZDU3haNXpvYWIxcDhXeFE?oc=5",
         "published_at": "2026-12-08T08:40:12+00:00",
-        "id": "bonds-5"
+        "id": "bonds-6"
       },
       {
         "title": "[채권마감] 3년물 일주일만 3.6%대 진입, 미 기술주 하락+RBA 동결",
         "publisher": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4RmxSenZNdEpZWDY5Wk55SlhlTHB6S0lkbWMtaElzcVM1czFJTkh5b0VFU3dURko4SG1QeHVlTFFVakFYVUVrcTNUel9nMWVKUEZUeA?oc=5",
         "published_at": "2026-12-08T08:25:00+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "국고채 금리 하락…외국인 매수·내년 발행계획 주목 : 금융",
-        "publisher": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10cWpnQndGWEtUWmhJUjFNaVNxQzNERzNBU2lxM05PVm9BSHg2cW5RNWI3YUpzT1F1Z3EycmlSS05vejZkZGQ0UUNtbw?oc=5",
-        "published_at": "2026-12-08T08:14:25+00:00",
         "id": "bonds-7"
       }
     ]
