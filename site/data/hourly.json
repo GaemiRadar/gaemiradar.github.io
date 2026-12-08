@@ -1,16 +1,16 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-09T05:13:40.506253+09:00",
+  "data_updated_at": "2026-12-09T06:01:37.970563+09:00",
   "market": [
     {
       "id": "UST2Y",
       "name": "미국 국채 2년",
-      "value": 4.79,
+      "value": 4.83,
       "unit": "%",
-      "change": 0.0,
+      "change": 0.04,
       "change_unit": "pp",
-      "as_of": "2026-12-07",
-      "fetched_at": "2026-12-09T05:13:40.506253+09:00",
+      "as_of": "2026-12-08",
+      "fetched_at": "2026-12-09T06:01:37.970563+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -23,8 +23,8 @@
       "unit": "%",
       "change": 0.0,
       "change_unit": "pp",
-      "as_of": "2026-12-07",
-      "fetched_at": "2026-12-09T05:13:40.506253+09:00",
+      "as_of": "2026-12-08",
+      "fetched_at": "2026-12-09T06:01:37.970563+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -92,117 +92,117 @@
     ],
     "stocks_us": [
       {
+        "title": "뉴욕증시, AI주 저가 매수에 반등…다우 0.26%↑",
+        "publisher": "경북매일",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdFU0VWNJdG04blduVnJsN0xBOTdrSkk1MzQwLWREVE5XTEt4N2JoaUxuRVlrQ2VlaHNaaWhJSXhLcDhPVE1lVERPUVAyV1lxVmhlMFByOW9zZw?oc=5",
+        "published_at": "2026-12-08T19:37:00+00:00",
+        "id": "stocks_us-0"
+      },
+      {
         "title": "씨티그룹 주가, 오늘 하락한 이유는?",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FQm43OXI0VkxaN2VMd0VBd2sycUx2RDRxWHBTQW9ueGZzd2pVWlFtNlF3eHZhaGdVa1JyLXotV2tpanJPd2xSd1B0QlZuLVY2QWo3amtYV2h0VnY0WC1iRTFxSms2RUxSX1ZHcnVmNFVzQldFUjBz?oc=5",
         "published_at": "2026-12-08T19:36:00+00:00",
-        "id": "stocks_us-0"
+        "id": "stocks_us-1"
       },
       {
         "title": "[12.9(수) 미장 0시] - 기술·커뮤니케이션 주도, 금리 5% 고착에 경기민감 이탈",
         "publisher": "주달",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Pc3dEMzVsZWNQelJRNWhlZExzaThfcWlETGZoMGtRMnhxQTBpaW82TWVFcmVtSVBxNmJaV080R29NTHNsd2NBNktyZ2NETGtJWFBLWnZacVMxTTFEckt1R1k5SjBLTVkyeDdBYTNrZGJnNmtlMGZDbw?oc=5",
         "published_at": "2026-12-08T15:00:47+00:00",
-        "id": "stocks_us-1"
+        "id": "stocks_us-2"
       },
       {
         "title": "뉴욕증시, 3대 지수 상승…테슬라 장 초반 3% 가까이 하락",
         "publisher": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lSzRfZHl1bG0wa3V3RWZ5RnJNb01RaTZJTXZvalFsdFBlV2VJNFVxZW1SdGo1TnJPRWpYTXgtVFZrQkhhZWFnRWpIaFlUbFhNYk5teWV30gFbQVVfeXFMTzdXRTlWMVd2OFZraDY4UFR4b0FZWmdVZnhwY21tU2lvQWljQjFuM2Q3RFhtYWhQczRBUXNNZDJnVkYyT1hHQV9XUkZ2cXFnLVdENzNEQmg2OUFnYw?oc=5",
         "published_at": "2026-12-08T14:47:36+00:00",
-        "id": "stocks_us-2"
+        "id": "stocks_us-3"
       },
       {
         "title": "미국증시, 빅테크 반등에도 테슬라 3.81% 하락",
         "publisher": "톱스타뉴스",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44ZC02YVpsejRGYWNLblA0b29wSE1pTXQ4LWhlWkJUTmF0LWxqZHp0akR6N2xPOURYWlFuT3dZQ0JHS0gtaGZmWUNfb254Mm1yZk1PQWZXNm5oOG1pdXpnTFBxdUZqdkhFcVNEUHQ0ZVp6dw?oc=5",
         "published_at": "2026-12-08T14:39:40+00:00",
-        "id": "stocks_us-3"
+        "id": "stocks_us-4"
       },
       {
         "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 등 반도체주 동반 반등",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUFlQX0J2amdjRkthdVdycEZvZ0xoUmV1TE1YNjZqeXp6MVNOYVVDR3d1ZG50RVdtSThpWkY1WTh1RkNLUXZDOVJuS1FkUHBHTGVUOUdVZUZSd0ZX?oc=5",
         "published_at": "2026-12-08T14:11:00+00:00",
-        "id": "stocks_us-4"
+        "id": "stocks_us-5"
       },
       {
         "title": "미국 증시 전망: 이틀 연속 하락 뒤 개장 전 반등, 반도체주가 주도",
         "publisher": "Traders Union",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUJxR1VBZWNjb0VMWmJuYmZqMWdPcHZYdHloXzBrVDhMM2ZiVFpoLUI1ZXNHWHpWZGcyaWNrQ0dRMjE5NjlPRmRYS3dMSnlyQ0I5NmxieUhHNWtzNkM0N3RHZGhqaEN2bGNybWNuSUo3Z0lOUk9uR245eXpWTUUydGt0SVY?oc=5",
         "published_at": "2026-12-08T13:56:38+00:00",
-        "id": "stocks_us-5"
+        "id": "stocks_us-6"
       },
       {
         "title": "뉴욕증시 개장 전 특징주...엔비디아·코어위브·컴캐스트↑ VS 테슬라·우버·코젠트바이오사이언스↓",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yV3JadF9kYnNzdHpIT091WUVNaWtKNTFIT0FNaU5RZUhGXzlVdWpvRi0wNlZOdWk4dUxwNU00bE9TSWVMNEdNb1hWbVdIYktULU95eFhUQ1l2cF9f?oc=5",
         "published_at": "2026-12-08T13:43:00+00:00",
-        "id": "stocks_us-6"
-      },
-      {
-        "title": "Bitget UEX 일일 리포트｜테슬라와 스페이스X 합병 협상 종료; 미국 증시, 23시간 거래 개시; 연준 금리 회의 임박 (2026년 12월 8일)",
-        "publisher": "深潮TechFlow",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVRxZkwwaExuVzdqNmhXVzdMS1lTUlVNQWY2M1A4dEtGdG1sdnJnbEVNbzJrOEdOLUpIUU9xTlRSaHFIdnpHWDRESGdWWi1uQk1DaktFUXV5cnNrSnJmNXVWaC1QM2NaTk9oRHVvc3FTM1ZmWmxZd2hrV2RlRUJKNHJVOFV0Y2ZPRXpsTEhyM2lKelh3ZUE?oc=5",
-        "published_at": "2026-12-08T11:09:48+00:00",
         "id": "stocks_us-7"
       }
     ],
     "bonds": [
       {
+        "title": "美 국채 10년물 입찰에 양호한 수요…낙찰 수익률 3개월만에 5% 하회",
+        "publisher": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbUxJSldYa0tHYjJ3M3hRNFZ1TkhoTXpHZVRTS2hQZlJMS1JsbExNZEpiZ1J1b04xRlJpTDJRaWJPRnFIaENZblJCNjlTWmZGc3NJV0FtaV9ITVRONVYtazlOZGNvVTZaeEc0X1hObmM?oc=5",
+        "published_at": "2026-12-08T20:21:48+00:00",
+        "id": "bonds-0"
+      },
+      {
         "title": "美 금리 인상 확실… \"채권 투자, 단기채 위주로 해야\"",
         "publisher": "조선일보",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzRJTnlhZnc1NXZLQTJZSnh0enZBMkxJeDBwSF84dFV5R2VQWXBiLVotT25XbndNdHlBRl9oaWRKSGRqWXJ0am5MZnV6SXBGR2JZOTBXUEtjZVFBbzFuYVlZQ1ZYRkRWdm5hbnZUQVctRlQ5WllfMzBqU0E2TVdOdA?oc=5",
         "published_at": "2026-12-08T15:35:00+00:00",
-        "id": "bonds-0"
+        "id": "bonds-1"
       },
       {
         "title": "오늘 캐나다 증시: 금리 상승세가 장기화될 것이라는 우려 속에 TSX 선물 지수 소폭 하락",
         "publisher": "Simply Wall St",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXJHbkV5cC14Y0hyS2tXWnc3YVJod0psam5ncDFmQ2dmU1RlalZHSVN1WXBnZFFLclZXdmljeVZTN215d0R6NldZdE1NU1JZSWtmTG9qQi11aXhxdmZWQmNYbHNDdjh1WGwyYm8yaFJ1NWxMMTJ2VzdzR0xUMDJqd2JSX2pLVXFBQ3NTRW9VeTlqZ1XSAZgBQVVfeXFMT0FPajdMQUZQbkVJbTNvaWZOZ2diNlJMWlNYSENraHhoV1JDRFdIZXliOWxkYXljRlY4enM2dDg1SFZsOGJmcmY1Qjh5czNJYWlUd1VhNE9iNFdYeVctdkpqSUhKUExRMVZRcFd4ZnVxeVZqRVpKYjU1OGxWMnNYa0M1UUVmOWdPMmFzZU9EdFNzVE9YeTd0OVM?oc=5",
         "published_at": "2026-12-08T13:12:44+00:00",
-        "id": "bonds-1"
+        "id": "bonds-2"
       },
       {
         "title": "연준 금리 결정 앞두고 인도·미국 국채 금리 차 주목",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDVkZxN19Gc0Q3Zl91ckt1eGVENmxNal9oSEo1di1Jam82cFdmdUtENzBTWHlQRXJLRy1hNkpJZ25TdkpSdlRib0dZQ0ZLZkhNVEZWT19zOC1qYUdPMElHVXNtS3NWZ00yOGRVMS1NSDl0TzFCWXI0?oc=5",
         "published_at": "2026-12-08T11:20:00+00:00",
-        "id": "bonds-2"
+        "id": "bonds-3"
       },
       {
         "title": "RBC 블루베이, 美 10년물 5%대서 듀레이션 확대",
         "publisher": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZV0tWbGs4TERaa0R1M0QzZ0tRN3MtX2NLaHhIWXk0NHI4YjY1RlV1TTBlSXE0ZkQ1aEZFWEI2Yy1EaHBIQlVucjJ4MHFGWVQwSF9KbTNXNNIBXEFVX3lxTE95VDFpYUF4a09xN2xIY0hFS3ZyTTBNMmpnd0JPSWpHaFdiTVhiRnJ1MFJIaXZzYU1jR1ZkT2F3UHVnTTZFVWVhckktYVdhNjB6Umg1MXdLMFJiaThH?oc=5",
         "published_at": "2026-12-08T10:42:54+00:00",
-        "id": "bonds-3"
+        "id": "bonds-4"
       },
       {
         "title": "미 국채 수익률, 10년물 입찰·연준 결정 앞두고 소폭 상승",
         "publisher": "Investing.com 한국어",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JU18yQ0paRXRvdkVtNDZTa29NUzVma0p1SGlYZkplNHVaa3BnZVcxRC1BanJHaGRxRjRhWk0xXzRBZXd1U1c2UXoySnBpcFdvMU5KNTNzRTY5RDRyMHRaOUFCYlIya1k?oc=5",
         "published_at": "2026-12-08T09:54:00+00:00",
-        "id": "bonds-4"
+        "id": "bonds-5"
       },
       {
         "title": "[KTB 컨퍼런스] \"보험사, 초장기채 강제수요에서 실수요로…가격 결정도 변화\"",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByWW81cFA1YzBIWU9wMEJyRDFqSzlsV1gzYXc5RDNzZjZ1eWVISEd4N1dNc0tJd2VGRFg1X3JoNlA0TV9wUV9mVjFOaWdTVzBqOGlPaVo1Zl9kaTlERXJRSDlndHVyRXRhemNKdHcxUkfSAXRBVV95cUxPTXBvN2RrT2dPMnJQX3c5d2hEZVRjMWNMcEVHdE1MQUhlTUJDb2oxOEI1SjEtSUlRazFHOFozVUlvaUtCRDNhTHN5X0FyTUdCN29XVVpRWTVHNWVmaEdsOGxYWm84T2xOZklwdnMxWEd5X3VQeA?oc=5",
         "published_at": "2026-12-08T09:32:35+00:00",
-        "id": "bonds-5"
+        "id": "bonds-6"
       },
       {
         "title": "12월 8일 오전 국제 금융 및 통화 시장의 동향입니다.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFpFb19KcW5RWlpCcUN0WVA3WWtCTG1Ya0pubGFRY2VkSGJwNXhNRTh1ZnFmSFJNaGtCOVUzbktCa3djU2dYVmtyZU9qcXZjQ3M2aUlXUkpWQzdubi1KeTNqMThUa0hOa1BLa0RON3c4eWhYdFVwMjdUQkZDU3haNXpvYWIxcDhXeFE?oc=5",
         "published_at": "2026-12-08T08:40:12+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "[채권마감] 3년물 일주일만 3.6%대 진입, 미 기술주 하락+RBA 동결",
-        "publisher": "이투데이",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4RmxSenZNdEpZWDY5Wk55SlhlTHB6S0lkbWMtaElzcVM1czFJTkh5b0VFU3dURko4SG1QeHVlTFFVakFYVUVrcTNUel9nMWVKUEZUeA?oc=5",
-        "published_at": "2026-12-08T08:25:00+00:00",
         "id": "bonds-7"
       }
     ]
