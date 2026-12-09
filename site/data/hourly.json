@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-09T16:55:10.958979+09:00",
+  "data_updated_at": "2026-12-09T18:59:28.023674+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.04,
       "change_unit": "pp",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-09T16:55:10.958979+09:00",
+      "fetched_at": "2026-12-09T18:59:28.023674+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.0,
       "change_unit": "pp",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-09T16:55:10.958979+09:00",
+      "fetched_at": "2026-12-09T18:59:28.023674+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
-        "title": "외인·기관 동반 매도에 코스피 1.27% 하락…반도체 대형주 약세",
-        "publisher": "대전일보",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pdTFhazQ1SHJ1NmtObkN6Yk9ZYTFhQ094UDVuM0xfWWwwUzdVNHhMem8zb0psV3NTVFB5N0Q3VXQtOWhOTzdzOWMzLTFjMHFxN2pnTVR4MlVsclBnMW5VbnZyRnpmQ1RLQmkwc2tXY9IBc0FVX3lxTE1hVXFrNVBNRXNMTDBZdk5ER2RELW5yZmRIeDZ0REtHRTBoWmtkS1RXcUlEMVlzZ3kyTWo2V05fU2tFNmZLUno3dEphUFgzNFhsRkcwbnNGWlI0U1pjYlVOV1dLMVpVUkoyX2c1TUIyWHdaZms?oc=5",
-        "published_at": "2026-12-09T07:31:00+00:00",
+        "title": "[클로징 벨] 코스피 1.27% 하락…반등 하루 만에 5,300선 반납",
+        "publisher": "https://www.standingout.kr/",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fQ0FTUWJfSUhRNFdDQm51NnluV0pjNFlGT1pGbjNyM0hibzNHRGlqUTVhbGZqVmlYT3FMSXVyZVZoWHplT1hYQVpsbUM0TFNZQ0lGV1NmUTlVY3lJeGxjNmhFeG4yOXJxbFk0?oc=5",
+        "published_at": "2026-12-09T09:28:51+00:00",
         "id": "stocks_kr-0"
+      },
+      {
+        "title": "[주식] 국내 첫 임신중지약 내년 시판…현대약품 상한가 직행",
+        "publisher": "히트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMLURlS0JHX3ZKY1FOQ3QySVBjRlI3a19XYXFiRU5xV0w3elVwZ014NnBxemVXLVJUMk5weUJCMThHMzVjVmItTWN2OTdySlhzY2lnQVNiUGtrUkRSYzMwanNCSjYxSGVONk04?oc=5",
+        "published_at": "2026-12-09T08:50:39+00:00",
+        "id": "stocks_kr-1"
+      },
+      {
+        "title": "[오프로]12월 09일 상한가 및 상승종목",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeF9SdlA5V3RSNU85MEN0RHhHTXkxNzRtZ3NRRVZDd3V2TUJWVXNubVgwd1FITlFDLXpYVThuXzkzbU5sdWN1aVlrVXo1ZHVYeU1HRWVnMFd3bVFwcHN0Q3pMT0s1ZkVyalVremlOQmpfUm9EVDhYdzVyRXNEUHJSZEI2V1A?oc=5",
+        "published_at": "2026-12-09T08:49:00+00:00",
+        "id": "stocks_kr-2"
+      },
+      {
+        "title": "[오늘의 주목주] '전기차 세액공제·로봇 기대' 현대모비스 주가 9%대 올라, 코스피 '외국인 매도'에 5260선 하락 마감",
+        "publisher": "비즈니스포스트",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOeGNZUndEemhRY3o5ZWpfTzBVMnkyYlNwQ2VKUC01WHJidTFjUUV5QmVrVjlXa21rX1p2N0dIQ2diQmh5X2JVQzdMZU1sZzZYbGxCZFo2T0x3dFB4cVBDTlVNZnRTejl4dFQybjR5SFNaYzQ?oc=5",
+        "published_at": "2026-12-09T07:58:17+00:00",
+        "id": "stocks_kr-3"
+      },
+      {
+        "title": "증시｜반도체 쏠림이 코스피 꺾었다",
+        "publisher": "OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saEVxSkgycms1OGtLMFFWNHhGN0ZfTmlybjlpeV84SVlkYmYydU50WHhGbVdycU13MGZNNWcyeDdNNTBHNlB1TmJpcjlXUjNIZzNaRzY2d1FLenBBdDBicE05NEVmSjhudHc?oc=5",
+        "published_at": "2026-12-09T07:53:20+00:00",
+        "id": "stocks_kr-4"
+      },
+      {
+        "title": "코스피, 1%대 하락…외국인·기관 ’팔자’",
+        "publisher": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56NC1td0hFMVlZZEtKbVFJcnk5dU52MjZBUXZmVjZGb2pCSldQMTFwYkk3alJzWVVZOGdHdWNHNnVaaTFqUnlNMFcyckwzMHhMbkZIS0ZlMWpjaTFlZmtBT19hdld2WHM?oc=5",
+        "published_at": "2026-12-09T07:50:00+00:00",
+        "id": "stocks_kr-5"
       },
       {
         "title": "[오늘증시] 코스피 1.27% 급락…FOMC 경계감에 외국인·기관 1조3000억 원 순매도",
         "publisher": "Queen 이코노미퀸",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SY2lUdHRvRUxqRnRyVG8tV3M2TjE3TmdHWHBFcTlLZ2VTUlRsTkM2Vk1HWE9NOVlJZWVfZkw4YnlCQ1FkaVZHSGVxYUtvT3RESkNQTmVOX3VET2V3cHBrTFZaQXJhS1I2?oc=5",
         "published_at": "2026-12-09T07:25:38+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-6"
       },
       {
         "title": "코스피, 반도체주 약세에 5260선 마감···외국인 9220억 순매도",
         "publisher": "스마트비즈",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtdDRzQjRyc29rbEN0TWMxWjFNSjNZdG5jdTVMdEd4b01yVHdha3NBSGdsMTlzSXpBYm90RWNtNE5GMmVjM2U1QWQyeC1PM0JURVdEbHNrUEg2WkthMVdHeDFrdEZ3STVrb2dtMA?oc=5",
         "published_at": "2026-12-09T07:11:51+00:00",
-        "id": "stocks_kr-2"
-      },
-      {
-        "title": "FOMC 긴축 경계와 반도체 급락에 코스피 1.27% 하락",
-        "publisher": "머니터링",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3FZUWh0dWcycFM1VGQ2OXFYZnpmZHVKdXVnQktVUFZNd1VqSzUtNl81TjF1NHB6b3ZUb2ItTzhDSVA1MWkxbzlwYW03SldNOFc3cVZETUpLZU5RT252ZTJTQnZlODdPYkJROWszRFpIMllzRHdmMVlTNEEzVWc0VjdKSWwwR0twX0piQmpXaDJ3TDM4M3VEX1dB?oc=5",
-        "published_at": "2026-12-09T07:06:44+00:00",
-        "id": "stocks_kr-3"
-      },
-      {
-        "title": "'FOMC 경계감' 외인 팔자…코스피 1%대↓ [MTN 마감시황]",
-        "publisher": "MTN 머니투데이방송",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LdXVGTkhkcC1ZRkVDczE5eGY0VnExSTE5ZHc3WWFBRC03bWRZZXBYYk9meURPaFdYdDJBd1lDbHBnam1sVF92RmRIYmhESWRvdjRneloySUc0d1NGQUY0?oc=5",
-        "published_at": "2026-12-09T07:03:28+00:00",
-        "id": "stocks_kr-4"
-      },
-      {
-        "title": "코스피, FOMC 경계감·반도체 삭풍에 하락…5260선 마감",
-        "publisher": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RUVJOS0ZKR3MxWk9JZ3VQTk1HWnM0VUd2dmpIZVp5WFphLXdRLVRvZnBjaE5hdm0zZU12ZjRJeldFM0VBa3hXclVwYlJ5bzVBdFFlNUpUT19yQQ?oc=5",
-        "published_at": "2026-12-09T06:41:47+00:00",
-        "id": "stocks_kr-5"
-      },
-      {
-        "title": "[특징주]현대모비스, 외국인·기관 순매수 1위에 9.13% 오름세…전기차 세액공제 훈풍",
-        "publisher": "남도일보",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BU0dySUVtVGNRTGNsbklXM3c3TUxLZ1VMZVUyQ0k5LTdQb19vMkVHNWxIdk5JRWczRThaOU1MUVJVTjNUSUpSMV9BLXlObXY2T1pJVzZVSHhQQTJONTl6Z0JXUnVXQkZ3X210d9IBcEFVX3lxTE43eUs2ODFmQ2QyME1zMHFFWnZJVmZHZkM1SmdCVzJ3WXpXcXc4MnZldGNnUjgzQWNhcVV1ZVlaS2FlR3pCMWo5Q2JyYUJNOGN2RUdwWVQ3TjlrZVBlTHRZYzcydHgxTDRHTDcyeFh5dnY?oc=5",
-        "published_at": "2026-12-09T06:34:43+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "[오후시황] 외국인 '팔자'에 코스피 약세…삼성바이오는 5%↑, 왜?",
-        "publisher": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jUHVxU2NuUm5aZzZhWHl2VWVIWXRQWDBzZDgwOEtSV3lSYWVZWnIya3VsOVZZRGNiWmw3czZlaW0yUnBLXzFQQUROS3NfMHQ4NnpjdFE2aFYyZw?oc=5",
-        "published_at": "2026-12-09T06:22:05+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -150,59 +150,59 @@
     ],
     "bonds": [
       {
+        "title": "유로존 국채 금리, 연준 결정 앞두고 4개월 최저치 부근",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aNmZ6ajdZSUpWWUxXS3VnVWlVQk9qTERheThSX1BEbzMxa01DajVaQjRCd0o2OHktQ05XVmNiT3Q1bDlBOE52ZTJsNGJmZ1R4TGRjREZhVVdiNmlXaks2UnhSbzd6SFk?oc=5",
+        "published_at": "2026-12-09T09:17:00+00:00",
+        "id": "bonds-0"
+      },
+      {
+        "title": "[채권마감] 20년 금리 7개월만 최저, 한은·재경부발 수급 호재",
+        "publisher": "이투데이",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ybTdfbDlZdWNzY3lZSHFXTUJqLXMxY293SEVERjc4VC11Y3FIWTVzNHZ5WVpPYURmZ2JTczBFU0xCMExOaXNSMFpZd3JTcUdDRUlESA?oc=5",
+        "published_at": "2026-12-09T08:31:00+00:00",
+        "id": "bonds-1"
+      },
+      {
+        "title": "한은 1조5천억 매입에 국고채 금리 일제히 하락",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wcHRBSmdNbnJ5LTBlNjRLVlBfLUtmUk8xdy1ZaE11QnJBRWRJWGZTUDhuMzFtOWRLUjNoZ21Rc0dxckw1T25yanZLOA?oc=5",
+        "published_at": "2026-12-09T08:30:02+00:00",
+        "id": "bonds-2"
+      },
+      {
+        "title": "한국은행 국고채 매입한 날, 장기물 금리 큰 폭 하락",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xTWFDNWZJdFk0SUNqaTVaR1VSWHEzZHg2dktiT2dZUEVobExVQlhWZkwtOEFIMjRqTVNkNnl5T0NUQmhSTVFGTnhGUQ?oc=5",
+        "published_at": "2026-12-09T08:14:59+00:00",
+        "id": "bonds-3"
+      },
+      {
         "title": "로젠버그, 美 10년물 금리 4% 전망",
         "publisher": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TR1JBeGFjMy1IdWVubG14NDZZMVFjR25GYzdyZWhvV25rRk9ERGRRS2xFaEMyb0NFY1NXQ0tuMmNjUDB5Q0N0V0ZhTHV3ZE1fcGdjRGFpc9IBXEFVX3lxTFBtNVl5MzZFcW4tWVZpUkhBLUZZaTNnZU8tMDd4dmVsVXFsX2FTcUpRSi1vbG44c0xIclY5VTc1R2ZTdnNseFU1Z2t2TUthbUdPX3hfelU1NzlSZ2w2?oc=5",
         "published_at": "2026-12-09T06:43:38+00:00",
-        "id": "bonds-0"
+        "id": "bonds-4"
       },
       {
         "title": "코스피 하락 속 국고채 금리 혼조…매파 FOMC 경계",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1SmxHaFhnTWxaUjFFbWI4SE16OTNmYzVXMG1MQlNTeUE1TWg2MllqSEZncVdYWkRwMk95UWJhLTlCNkFRcHB4M1JlSjg5SnlkbkVvLTNTYlcxUkQzblFrdFZjdmRYX19hcUlyY0lJdjQ?oc=5",
         "published_at": "2026-12-09T04:04:22+00:00",
-        "id": "bonds-1"
+        "id": "bonds-5"
       },
       {
         "title": "[글로벌 마켓 리포트 12월 9일]",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZRDZaNld1LTRDaXBIQy0wZ2EwQkNBVm5vNXkwS2Nva29yUE5vbDF6Slg5dEtTRUJyWWVrcnIwTlR5QXd6andWWThYb3ZSVlVJWF96M05tYmUxSHI5?oc=5",
         "published_at": "2026-12-09T01:30:00+00:00",
-        "id": "bonds-2"
+        "id": "bonds-6"
       },
       {
         "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVml4ZGIxdUQ3QUZ6SEt3clhlWmw1YTltVVlBeDE3RjJkcFkwVE9uU1h2YW43ZVRqdmdCWWFoeEdienNGV19IRS1EeWVmOS12LUJwYU5BNVpmMktTN3U0UXRRYkM5WldIbUh2U1YwU2M?oc=5",
         "published_at": "2026-12-09T01:01:22+00:00",
-        "id": "bonds-3"
-      },
-      {
-        "title": "[뉴욕마켓워치] 올해 마지막 FOMC 앞두고 탐색전…주식·달러↑채권 혼조",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnYl9yY185VXV5WDVJd2pPbTNpaWZ5OFNwaHdBMkRVNXY3dk1SZUtRMHdjTVJ0cDI1bjMtUlM2YTB4RmdiN3RaX0t4M0VtLWEzdXh1Y3h4bER1YW0wU1RWa0FXc1NRajMzbm1WRUVHZzk?oc=5",
-        "published_at": "2026-12-08T23:39:39+00:00",
-        "id": "bonds-4"
-      },
-      {
-        "title": "[뉴욕채권] '전강후약' 베어 플랫…美 생산성 급등 vs 증시 상승",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xY09ESmVKRlNYUFE2UEJNb3B1bHdFNWs1bUtVblhEdWV0ZDVHbFFGSmFSV0NZM3lOZWZlN0ZlMEUtS0tyMk4yMUFOdmFhTGtkWlFXT3BXdTEwV1NXa2NTSDdkcUdTSTYwOVB5TlpUWVc?oc=5",
-        "published_at": "2026-12-08T23:11:52+00:00",
-        "id": "bonds-5"
-      },
-      {
-        "title": "[채권/외환] 미 국채 금리 혼조·달러화 강세…연준 금리 결정에 촉각",
-        "publisher": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYUkwa0VxSUtOTWg2WC1Ub2pPRzAwbDVJdU81M3FiVC1abHppYkxsZ2lYU0F2M1hmSnJmaVc3cl83UHJ2THZ2Vm1jUEl4MlUtQm9XMF9kcjdqRVpE?oc=5",
-        "published_at": "2026-12-08T22:36:00+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목",
-        "publisher": "업코리아",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
-        "published_at": "2026-12-08T22:17:41+00:00",
         "id": "bonds-7"
       }
     ]
