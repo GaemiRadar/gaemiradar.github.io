@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-12T14:49:11.248750+09:00",
+  "data_updated_at": "2026-12-13T07:01:49.396373+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": -0.04,
       "change_unit": "pp",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-12T14:49:11.248750+09:00",
+      "fetched_at": "2026-12-13T07:01:49.396373+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": -0.05,
       "change_unit": "pp",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-12T14:49:11.248750+09:00",
+      "fetched_at": "2026-12-13T07:01:49.396373+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "[서학개미 레이더] 브로드컴 주가 8.7% 반등…코스피는 외인 2.7조에 털렸다",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHUzZ1UloyQUJRZlo0LVdZN3QtUVgycVhfTkRlakp6d2UyTnZWNG1aSjRURkJKVHc5aVBZQTFjMjVUdFBwT3UySTRn?oc=5",
+        "published_at": "2026-12-12T06:18:55+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
         "title": "코스피 5% 급락 검은 금요일, 삼성전자·SK하이닉스 주가 하락 원인 확인하세요 > 뉴스",
         "publisher": "진해신문",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qcDA0bVpYb0hjUFZoWFRTNlRPMjBiUFotSXhOZU5Jb1QzQS13N2RpTXM5QTdRTXFiZTdQX1JTU3dZbVZyQkxyVmtLWUl0bGxIY2dwYTZUM3hXQ1RYemxqdllNZG93X2p3cWNISnFKNGExdDVlRmI2bzF5dlM?oc=5",
         "published_at": "2026-12-11T16:41:00+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-1"
+      },
+      {
+        "title": "코스피, AI 자금난 우려에 5.36% 급락한 5064.32 마감",
+        "publisher": "이슈밸리",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZzNYUHhyRHhlRE9jLWdic2U0c2pLR2t0M0RaOVhZc3RVcWRiUkk3U0tYTWFzWFFRMDJxWjNvMHozVTRMdTdBVWcxTTlmM0ZxeGJNTTJyVDNmeUN2S2JwZTdYTWxpVDdCejBaOFpB?oc=5",
+        "published_at": "2026-12-11T13:31:24+00:00",
+        "id": "stocks_kr-2"
       },
       {
         "title": "[위클리오늘] 코스피 5.36% 급락 5064···외국인 2조6909억 순매도",
         "publisher": "위클리오늘",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SUzJaT0Rvc19BdHVQVDBNSGpCbWI2NlBDZS04MHNfX181OUlJTjlUODdpMlluVkNtVHYwdDFjczFTNG1BbEh2elRZZjdGdVdSeW9MNGhZS25keXZ4RU4tMlNDbFh6elVmTHFMU0JfWQ?oc=5",
         "published_at": "2026-12-11T08:46:39+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-3"
       },
       {
         "title": "[증시분석] 또 검은 금요일…코스피 5.36% 폭락, 5000선 지켜낼까",
         "publisher": "강릉뉴스",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84NnZ5ZUhlaGNMYm5oNkRvYnRUbzJRU004OVdleWtlb2NUNGRvWDY4T1VUN2JZTmlLcDVDOTB2cmtkaEN4LXpnQjlpb01rejFrcGw5U1hzRW9TakFLWk1IWVQ1SHV3R2RWODRXb0VqRQ?oc=5",
         "published_at": "2026-12-11T08:44:47+00:00",
-        "id": "stocks_kr-2"
+        "id": "stocks_kr-4"
       },
       {
         "title": "[오늘증시] 코스피, 외국인 2.7조 매도에 5%대 급락…AI 투자 우려에 5100선 붕괴",
         "publisher": "Queen 이코노미퀸",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scDQ0X1E0cDZpdUd0OVhPNC1vWlB1NzhyTWlTLVRJZG1JT0FJZEFFbU5tS2pTZ05pdlR1V1FWcGlHVVdUNHotSGR2d3o3UXQwZU9Yb2lMMVkzbVpYWVFRdDZrS3VsV0ds?oc=5",
         "published_at": "2026-12-11T08:27:32+00:00",
-        "id": "stocks_kr-3"
+        "id": "stocks_kr-5"
       },
       {
         "title": "\"코스피 5.36% 폭락하고 사이드카 터진 날, 홀로 20% 치솟은 섹터\" 미국 휴머노이드 양산 공급에 성공한 로봇 주도주",
         "publisher": "네이버 프리미엄콘텐츠",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmxpMkdmWnRIb0F0X3lXRnhSWXY1WVFQdVNkUDN6S2xTUnEzY2VUbW8zaFNGTUdERnQwOGxQaEROdUZ1Ym1ySnZid3Z6NjhwZzhPYThjcGNnTkp6cnhJMFhoYzhwSG5kNUstX3NlaFE1ZTZzVDliXzhEaDJqRUZidXQ2QmxvMFVtREE?oc=5",
         "published_at": "2026-12-11T08:25:00+00:00",
-        "id": "stocks_kr-4"
+        "id": "stocks_kr-6"
       },
       {
         "title": "[e마켓클로징] 코스피 5.36% 급락 5064···외국인 2.7兆 매도",
         "publisher": "시사저널e",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xa2kzRW5WR05YRTBUZ0ZmZUlBUUZ3SjBnSkluUTBvNHc3MHVmR0RUVTJla29MWUZqZldZcTA1UWlTZG1yNG8wMlo4dndXMHZRaF9aaFczVzRGTE5kdmJuVWhGdW00WUppUFg5S3ZId291UQ?oc=5",
         "published_at": "2026-12-11T07:55:49+00:00",
-        "id": "stocks_kr-5"
-      },
-      {
-        "title": "[증시 오늘] 코스피 5.36% 급락…5000선 턱걸이",
-        "publisher": "빅터뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRcHd0NDRrWlVJZWtzRnZlYWtwQzJ5Z3daNko4Z01qX0xpWTVWUUFfVE5TVmtwTEg0dXIwX1VmT19xYVJaWGhONkFIVjJKTFJSVHZLNVBDMHZTVF9yNlFzenBXLUJBSEU?oc=5",
-        "published_at": "2026-12-11T07:42:57+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "[증시 인사이트] 국내증시 동반 급락…코스피 장중 매도 사이드카",
-        "publisher": "SBS Biz",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM2hIdUxtY0JqWmlCaUN3MUlFZjBpVGhYY1hXZDBiMkpPbzgxWlFjUW5zYkN2YVlXRlA1Mnk2cWZBdXI1SjBQMGdhS0ZXbk5ZXzRN0gFYQVVfeXFMTVppMGtiekZtMlNzVEtrZzdWcWtsT1VkNUwxTHpXSVA1bS03dnNjR3lhRThJcU5vbThZczNhREFWMmZBYVJ0eUZnLW0wRk5JUmE2U3M0amZycA?oc=5",
-        "published_at": "2026-12-11T07:40:00+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -99,38 +99,38 @@
         "id": "stocks_us-0"
       },
       {
+        "title": "이재용 장녀 이원주, 삼성 아닌 구글 입사…美실리콘밸리서 근무",
+        "publisher": "SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nQXZ3OUVIR1pZWkE5amhDc1NwSnIyMUduSVJrYk9oSkVSbDIxdGY5NmlhSlJEZmRiSk5pQ3pZMnhhRlBZUUU5WWpiSEc4Q0JYS3dn0gFYQVVfeXFMT25QWXpROTJPSVJIdXc0LXZGZXJJTDZoRDZuQkhxaGpFc0FEd3hVX25vN3pOZldmXzN3MUEwNl9YY3pfc2JKSHNZUEoxWUZuUEJKa3lhNDk4aA?oc=5",
+        "published_at": "2026-12-12T02:11:00+00:00",
+        "id": "stocks_us-1"
+      },
+      {
         "title": "[숏폼뉴스] 2026년 12월 둘째주, 시장과 상품 변화율",
         "publisher": "기호일보",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tOF85MEFmQTZZTzFvWHpENjVKako4SjlfNVdzSG9PeU5sNF9Ga3l6TGxWeHA3bmxUeGE3LVVvbHpZbUFMU3FNYUxBRnBWRlZnWjVnUWwxekRzVFIyNDRVVW16RXJpVENQcHJLb3k5aw?oc=5",
         "published_at": "2026-12-12T01:11:16+00:00",
-        "id": "stocks_us-1"
+        "id": "stocks_us-2"
       },
       {
         "title": "뉴욕증시 혼조 마감…반도체주 반등에 나스닥 1.09% 상승, 다우 4만9000선 하회",
         "publisher": "CBC뉴스",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nbTBrV1RzMlUzdFNaT3ljdWxHSV94OGZoeDZ2RVBHSE5aY0JwSHdtbGRqajEwdV9ZY3I3XzducU1rRUpTY2FtNk5GWU9fRUhzcVZLelZycDlUelEtWlc5M1YxVUR3SGpF?oc=5",
         "published_at": "2026-12-12T01:10:00+00:00",
-        "id": "stocks_us-2"
+        "id": "stocks_us-3"
       },
       {
         "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑",
         "publisher": "산경투데이",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
         "published_at": "2026-12-12T00:54:37+00:00",
-        "id": "stocks_us-3"
+        "id": "stocks_us-4"
       },
       {
         "title": "서학개미 6696억원 몰린 ‘속슬’ 33% 급락…국내선 ‘곱버스’에 1259억원",
         "publisher": "키즈맘",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02WmpHRTVHSkhlcFB4MC1CNURNMUFiczBlSjFGY1NlOEhOZkNRRzktWjZWM0wwOXZpWUMwandUSVREYWxfdVRoMG5GSU53NVZGVTAxbmhpYm1FRUU4MERyZHRzZ1MtQmVs?oc=5",
         "published_at": "2026-12-12T00:22:51+00:00",
-        "id": "stocks_us-4"
-      },
-      {
-        "title": "뉴욕증시, AI 반도체주 반등에 나스닥 1.1% 상승",
-        "publisher": "스페셜경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VmNpYkxjbzFQM3ZtcVZiVnlQMi1RcklnS0lJMHRHaUlvSGszRjBrSkxxTTlDUzdzODBLS3pUckkybzFJb3d4RzFEWmxtRk5wSktScFBZYjBxRkMzZVQwQklfUzB1TjJKaDZyZQ?oc=5",
-        "published_at": "2026-12-11T23:58:41+00:00",
         "id": "stocks_us-5"
       },
       {
@@ -171,10 +171,10 @@
         "id": "bonds-2"
       },
       {
-        "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
-        "publisher": "머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5",
-        "published_at": "2026-12-11T15:24:00+00:00",
+        "title": "채권｜증시 급락에 국고채 금리 일제히 뚝",
+        "publisher": "OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93dy1qdDZwaHBLdmFGSUFiUkhLVXd3UnVEclRDZDYxQmpGZklQUkgwZ0k0SVltb3pkTm5ySEJJdGpScmdaek5sak1ZQlFRTGVjRXkxOTVjeHVMV0VQVEZ0Y3l5TnJnYWsxc1E?oc=5",
+        "published_at": "2026-12-11T14:17:38+00:00",
         "id": "bonds-3"
       },
       {
