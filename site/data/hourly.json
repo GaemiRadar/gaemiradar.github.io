@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-22T12:53:15.053980+09:00",
+  "data_updated_at": "2026-12-22T20:29:03.955790+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.05,
       "change_unit": "pp",
       "as_of": "2026-12-21",
-      "fetched_at": "2026-12-22T12:53:15.053980+09:00",
+      "fetched_at": "2026-12-22T20:29:03.955790+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.04,
       "change_unit": "pp",
       "as_of": "2026-12-21",
-      "fetched_at": "2026-12-22T12:53:15.053980+09:00",
+      "fetched_at": "2026-12-22T20:29:03.955790+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,117 +34,117 @@
   "news": {
     "stocks_kr": [
       {
-        "title": "코스피, 장중 5,200 붕괴...코스닥도 1%대 약세",
-        "publisher": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CYVAxRXV4TzNxQ2hoQVVZVG9Nc3h0cVJOd0VmUzFxWU00MXBITU5TMlpraUpBZzhMZzBiN3JyVnYyZGdVY3hZUWRCbzNQMi1WQm9SOE5mN0p4UzJJdEE?oc=5",
-        "published_at": "2026-12-22T03:11:00+00:00",
+        "title": "[오늘의 키워드] 美 반도체 규제에 코스피 2.21% 급락…에일리 이혼·크리스마스 추위",
+        "publisher": "강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aVU1zMXYtbFYtNFpUMU9BSG9TUGdNMk14ZVViTW9tanRvLXVLcUhVNFdGYll0WnlXUDhTbEpGTXY0ay10RFA4b2NtWmk3LUg1YzJvWXAxTXJ6Wl9MMHBOX0FJTlI4YjBMZ0pzYmpmRQ?oc=5",
+        "published_at": "2026-12-22T09:24:25+00:00",
         "id": "stocks_kr-0"
       },
       {
-        "title": "미국 반도체 수출통제 법안에 삼성·하이닉스 급락",
-        "publisher": "머니터링",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2htUm9NWk1Wemw1akhVa0Rkd0ZVR0ZISmEtdW9ZRU03Wjc2cV9QVWl0Qzc3cTgzUHUzd1VFNmRtNDAxX1V0c1ZGR0tkdVg4WW9Ycms4QTBKVmRXeDdDQ29rUjU1cUNNeEZ5MHZyUzVjV3lQUk1UeXlxYnRkWnRFWno5Qko4NmZRMzIyUUFPUDcxRVhoY1J3OUN3?oc=5",
-        "published_at": "2026-12-22T03:05:03+00:00",
+        "title": "미국 반도체 규제에 외국인 1조 투매! 외국인이 삼성전자·SK하이닉스에 9,702억 매도 (12.22)",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRDdSdkhJaUxtR0tJNDdSMzN3U1IycnF6NnNlc1BDMWh2SHRMeGstbEtDbTRuOF9mY3hqNEMwS1hXTkQxM2lKTC1tTGNjWl9GVWphUEtlcGpDUFhkT2JWZG9kNEplWS1BejEtcWE2bUUxQXdMNmRxTkEwcmt6WEw4cWRISTRmLXpaR2c?oc=5",
+        "published_at": "2026-12-22T09:09:53+00:00",
         "id": "stocks_kr-1"
       },
       {
-        "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
-        "publisher": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbnlSX1dENU8xdDNOMEVTZnZEb05YMEl0N2xVT2hOcHpPN01hSm83d1owcmpPb09wVExZNU1EUm5HTm8zSzJSd2FrNnYzRnA2VkVzSVdZOFZYQQ?oc=5",
-        "published_at": "2026-12-22T02:43:49+00:00",
+        "title": "[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가",
+        "publisher": "강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5",
+        "published_at": "2026-12-22T09:03:37+00:00",
         "id": "stocks_kr-2"
       },
       {
-        "title": "코스닥 시장 연말 반등…반도체·바이오·로봇株 '산타랠리' 오나",
-        "publisher": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EUFItdWw1TlFlVDhhb3hFWE9mOFQ2QlB0RHlhTXlkMXdibm5xclppMGZEODRPUDd6aDFMQmVYcl9TUVR5U0dTazBzMjM0M01XNXRtS3BlRVdCSmto?oc=5",
-        "published_at": "2026-12-22T02:11:00+00:00",
+        "title": "외국인, 코스피 13일 내리 팔았다 [12/22 G프터눈]｜Global Money Club",
+        "publisher": "중앙일보",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcWp6aHpidlZUOWhLZVpwOHMxTC1hc3Iwd0J1UFFtb3hVUW41YXJKd2ZMcHFhdWcwT0xtUVRFb09DM3NuZ2F1eVdmTUswUEF6LXBhVFpjWkFscTQ?oc=5",
+        "published_at": "2026-12-22T09:00:00+00:00",
         "id": "stocks_kr-3"
       },
       {
-        "title": "[오늘증시] 연말까지 속 태우는 반도체株…코스피 5200선 등락",
-        "publisher": "오늘경제",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZ04yQ2N3aGZnbnBsMTd1YUpMX1RKVFZORllnMlpQQmtDRDhLcmxGZmZ5MDI0T3hHUjlaRzBGN2pVZmtpM29mNDVSMzdvYmJfMlFWSXV2X2ZjWHUyMklCbDdtVE1DdmhiWjYyMHNIQjFpWFE?oc=5",
-        "published_at": "2026-12-22T02:00:00+00:00",
+        "title": "[오늘증시] 코스피, 美 반도체 대중국 규제 강화에 2.21% 급락…삼성전자·SK하이닉스 동반 약세",
+        "publisher": "Queen 이코노미퀸",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DV1BGRDQtSkR1dnJHdmxZN2tBN1pYLTBWbFZZQzNpWjhkeW5QY2ZyMk1vNFROSFdxREdLX0VRM3ZTeWFVODM4REFZaGpOcl9pVmNaRVo3RkNRQll1ajJIM2pGc09yYTBQS3c?oc=5",
+        "published_at": "2026-12-22T07:49:52+00:00",
         "id": "stocks_kr-4"
       },
       {
-        "title": "\"外人 또 팔아?\"…코스피 장중 5200선 붕괴, 삼전·닉스 낙폭 확대",
-        "publisher": "뉴시스",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUndMcElYTmhQQ0NoRWxvY0MyaG5HZDZrNThONHlsQU9QMjNENWFYTGhPVHZwT1VPaU1DdW51QkhRR0JuUHVKNk5FYk9jY0pqUVpVaThUazlKZDFhbW9ma9IBeEFVX3lxTFBhaDJWU1pKZzREbE1lUDh1R3AySGhWQWRnSjZUR2JuNEwzVjMtR3Z6ZGEwbGJkTTFrR250Zml2SmRuMlZuUGpzQVB2dk5JRU81N3pWWnNoRWREZ2lCbHljUDU3cXh3S1JnX0FYdjFfSjNWcFRZSVk5VA?oc=5",
-        "published_at": "2026-12-22T01:27:54+00:00",
+        "title": "코스피, 2% 넘게 하락 마감...코스닥도 2%가량 약세",
+        "publisher": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NM0oxSUZ3Q3VKTXcycDVIRk5UQkd1NXFkN2p1UWpvOW5jQTZwcGlHeTdyNmFWVC0yUmVLNDNYQ0xfVUhvZjY5eWlZOS1iZzFCSlpDcVkzcFh3NWdMNE96MjRBNkJsNmFvUWdFRTU4R0RCX0dPWFE?oc=5",
+        "published_at": "2026-12-22T07:31:00+00:00",
         "id": "stocks_kr-5"
       },
       {
-        "title": "코스피, 약보합 개장 후 낙폭 확대...코스닥도 약세",
-        "publisher": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zWDliTEhaTkk0V0JWSXN6YUhtWEtoU1V1SmthanFUdUlFYU1EdFdaZjJtZFB4Wmd3ZUVRWVFRR0t3WGRETWN1QnlCNjYtRmJ2TzlPdW1meVFZWXkxY3daVFZkVGQ3amlEalFyNjR3ZnpJckROcmc?oc=5",
-        "published_at": "2026-12-22T01:10:00+00:00",
+        "title": "코스피, 2%대 하락해 5200선 내줘…외국인, 13일째 '팔자'",
+        "publisher": "SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmQ1RVOU1xZE9OSTVYTkVsd1BhajZuQzNDZHllcDByc3podFg1MHVXQ1B0SzhKQUtjQ1k0SXctM095dXcyanVHY2pCX05YWnlmMWZF0gFYQVVfeXFMUEZmWW52OHc3cWNoTjFQbUpndEFlT1djb2gyTVZGX2ZYbDNHcUFja0t6YWk3YlVUcUl5SXRGNDJIX0dYM3B5NENiVFVTdVNQeDdKTldaUVplTw?oc=5",
+        "published_at": "2026-12-22T07:28:00+00:00",
         "id": "stocks_kr-6"
       },
       {
-        "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 ‘팔자’",
-        "publisher": "https://www.ppss.kr/",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yXzNCMUZxem4yekEwcUJiNUhEa0Fmd1h0cm9iamMwTE51d00yeF92eDBHMDFmRHNYRktwcWtlRGVyTF9Wek9sWUd3akgxUm1EV0pHU0g1b2VyMVdBY3ZnZ0ZlTXU?oc=5",
-        "published_at": "2026-12-22T01:03:46+00:00",
+        "title": "[오늘의 주목주] 삼성SDI 주가 6%대 내려, 코스피 '반도체 수출통제 우려'에 5170선 하락 마감",
+        "publisher": "비즈니스포스트",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPSjZJbUNEcU1raVpLX3o0WXhUZmxDSHFqaVZJMlFYbXpWY2pzM2pDOW8yV2RlRktCSGhuSlAzaVFabndyUnY4WURyRVZWeDYyX2NLNTlndTNqRHAwb2g3UU96dnJWUFFIclpiSXJ4X3hqM0U?oc=5",
+        "published_at": "2026-12-22T07:22:18+00:00",
         "id": "stocks_kr-7"
       }
     ],
     "stocks_us": [
       {
-        "title": "코스피, 장중 5,200 붕괴...코스닥도 1%대 약세",
-        "publisher": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CYVAxRXV4TzNxQ2hoQVVZVG9Nc3h0cVJOd0VmUzFxWU00MXBITU5TMlpraUpBZzhMZzBiN3JyVnYyZGdVY3hZUWRCbzNQMi1WQm9SOE5mN0p4UzJJdEE?oc=5",
-        "published_at": "2026-12-22T03:11:00+00:00",
+        "title": "미 하원 반도체 수출규제 통과로 반도체 급락과 미중 갈등 격화",
+        "publisher": "머니터링",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0sxd1F3ZkdDek1mdXdMaW4wQjRDM3FURzJYWkJHU3JoT05BVlJtaXk2dDVoclVTbG1Va0ZhdmV2R3k1ZHNHREtZV1VjSlBZbC0wcHNOY28yeTBYb0FrVnBrdVI2NEZIUTRSejF6SHJTNEN0Q1lZTjFka0VIQjlOMjJVYWFNaFVtZ29TVmxSWnBoMkdBLWRfWE1R?oc=5",
+        "published_at": "2026-12-22T11:01:09+00:00",
         "id": "stocks_us-0"
       },
       {
-        "title": "미국 반도체 수출통제 법안에 삼성·하이닉스 급락",
-        "publisher": "머니터링",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2htUm9NWk1Wemw1akhVa0Rkd0ZVR0ZISmEtdW9ZRU03Wjc2cV9QVWl0Qzc3cTgzUHUzd1VFNmRtNDAxX1V0c1ZGR0tkdVg4WW9Ycms4QTBKVmRXeDdDQ29rUjU1cUNNeEZ5MHZyUzVjV3lQUk1UeXlxYnRkWnRFWno5Qko4NmZRMzIyUUFPUDcxRVhoY1J3OUN3?oc=5",
-        "published_at": "2026-12-22T03:05:03+00:00",
+        "title": "韓엔 커버드콜, 美엔 레버리지… 개미의 엇갈린 'ETF 베팅'",
+        "publisher": "파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wY0I5OUVJUDVLUE1uems3cUVGVnlYU0trRHBoTVowbV9zZFVLUlJ5aWhoNnVZMVFVbnIyR2tuX1RpR1NYbjRfQW56cm5UdHk3TGJsVTNLSWcxUQ?oc=5",
+        "published_at": "2026-12-22T09:15:45+00:00",
         "id": "stocks_us-1"
       },
       {
-        "title": "[오늘의 증권] 하나증권·신한투자증권·한화자산운용·미래에셋자산운용·한국투자증권",
-        "publisher": "파이낸셜리뷰",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRTlnYTFZTmphTXJjcUdGOUdZTks0dk1zRThraThkTGFXMlF0aVFTMmFOZXVZU0Q5Qm1XUWNBOTNQR0pxQTJWd3kxNEFkbUFWQndwT1p5RjREY096aXVBVDZualdGRWFFUzZlOWtkZUFwd2tPLUE?oc=5",
-        "published_at": "2026-12-22T02:08:03+00:00",
+        "title": "영국 FTSE 오늘: 글로벌 증시 상승세에 동반 강세…GDP 둔화 영향 제한",
+        "publisher": "Investing.com 한국어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmZEQ3enI5ZmhlS2VUNnVZd0hUYkRNc1JFUzZBdmNQR1FBTTI3NFBsclU2cFhlaTBWdTc2Y1VyaFpxTjNfdGdQZmlKR2owZmg4YWxNXzY0VU1Lb2ViMmJiRm5sYkJKcVZkak50QWVobHU?oc=5",
+        "published_at": "2026-12-22T08:22:00+00:00",
         "id": "stocks_us-2"
       },
       {
-        "title": "[오늘증시] 연말까지 속 태우는 반도체株…코스피 5200선 등락",
-        "publisher": "오늘경제",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tZ04yQ2N3aGZnbnBsMTd1YUpMX1RKVFZORllnMlpQQmtDRDhLcmxGZmZ5MDI0T3hHUjlaRzBGN2pVZmtpM29mNDVSMzdvYmJfMlFWSXV2X2ZjWHUyMklCbDdtVE1DdmhiWjYyMHNIQjFpWFE?oc=5",
-        "published_at": "2026-12-22T02:00:00+00:00",
+        "title": "반도체 수출통제 법안 충격에 코스피 2%대 급락",
+        "publisher": "머니터링",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZBVXdmRXo4aXNzZmFyQk9sMjdJY1BoNXgwNm9ZTTBXdWtXTmNMVnBSYXpQZERfZ1FSSkFKWm9fRHIxVWt0bGpsY1V0bUxhbFRQajhTdFhUaXI4ZGVSYzNUT2JwQkxPZkdEUUV2M3ZZdWVrcFNUWUkzMTExU0tZZTIzM1RrVEV6cnhHTzVSS2xNdktxMWRabjBB?oc=5",
+        "published_at": "2026-12-22T07:05:11+00:00",
         "id": "stocks_us-3"
       },
       {
-        "title": "뉴욕증시, 기술주 반등에 나흘 연속 상승…S&P500 0.66%↑",
-        "publisher": "공감신문",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45TjlkVXlxVVJUY19yYTRPV2tuWDZzUHdOX1pfZ2hsZmFVWTUtaXphdzB0ZEY3M1RiSWFTcjZmR082UjF2RUxsdFUxMVltanhMZDhDdzJvekZtaDFPNWtHeHFqOGt5R05Q?oc=5",
-        "published_at": "2026-12-22T01:50:57+00:00",
+        "title": "빅테크 오르고 반도체주 주춤…12월 낙폭 만회 [뉴욕증시 전략]",
+        "publisher": "SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00ZFVmT3NoMThwUERTYjRkYUNJM3NBVWJNdFk0Z1BYQ2V1ZXlrd1dGYlVsR3l2cmdZNk00WUp0eFU0SUpGRjBjV2FQTFAwcGc4T2lZ0gFYQVVfeXFMTUVtdWIyejF2ZXdiYlByOG53UHJwMFJZRWVaODBsVTl2WGJXZ1I0U0lMYmFwd0NyOUxpNHRubFNTMTNUOW1qSERDMDUwdjJWcjdydTNVeDNBWQ?oc=5",
+        "published_at": "2026-12-22T07:00:00+00:00",
         "id": "stocks_us-4"
       },
       {
-        "title": "미국 증시는 4거래일 연속 상승세를 이어가며 나스닥 지수가 25,000포인트를 돌파했다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJTOWRNcFlmcGFURDdjQmJUckFXZDZlMjJVNEt1V3Fpc0dpSHFuVmdQYi14WGFVNnByVlpGaGpBd2tsZGZIZlQ5cVZrUmt3THctTGhXcVVVT2VEYmVXWEk2UUJ1NFBVQzB5TWFfcGRTdTNvMjBGMHBxZlhHVmxacFBlMGNPdGJH?oc=5",
-        "published_at": "2026-12-22T01:24:05+00:00",
+        "title": "코스피, 장중 2%대 하락...코스닥도 1%대 약세",
+        "publisher": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SUTEybmVzSUJTSmZLR3lhLWJtcjEwMFRHbXJrVGI1VkRaRlJLQXlQaVZURGZuVUlpTDgyc3FSS2dkUlZ5Nm5EaXFUUzJPYXBtaC1XMmVfVmtvaVNsQkZ5T182YjAzS3JRenE4RnY4VXJSYm1lNHc?oc=5",
+        "published_at": "2026-12-22T05:48:00+00:00",
         "id": "stocks_us-5"
       },
       {
-        "title": "코스피, 약보합 개장 후 낙폭 확대...코스닥도 약세",
-        "publisher": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zWDliTEhaTkk0V0JWSXN6YUhtWEtoU1V1SmthanFUdUlFYU1EdFdaZjJtZFB4Wmd3ZUVRWVFRR0t3WGRETWN1QnlCNjYtRmJ2TzlPdW1meVFZWXkxY3daVFZkVGQ3amlEalFyNjR3ZnpJckROcmc?oc=5",
-        "published_at": "2026-12-22T01:10:00+00:00",
+        "title": "Bitget UEX 데일리 리포트｜Bitmine, 76주 연속 ETH 추가 매입 중단, Strategy 조달 자금의 10%로만 코인 매수, S&P지수와 나스닥지수 4연속 상승（2026년 12월 22일）",
+        "publisher": "深潮TechFlow",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95TnJrSGxOMmJULWU3OVBkMmJpMVFwQ1ltSWZlTWt1dG04QjZDa1JxTUlFSTdENi1QS3U2eGo5NUlvZl9qNVN1NTczeXlsNUhrdjM4ZFphVzFXc3ZEYnZ1X3RoT1BLbm9SckJYTVBhWUtSRzBWWDJKU3dpcEE1RnM?oc=5",
+        "published_at": "2026-12-22T03:45:02+00:00",
         "id": "stocks_us-6"
       },
       {
-        "title": "월가가 상승세를 보이며 S&P 500과 나스닥 지수가 4거래일 연속 상승했습니다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkdJbjVYM3k1WWZJajVwdjJPMHRKWnJ1QWFLa2pyX1JJZTJIWmZJSkRja0dsaDFyZ1VUNEVsUEtQaVl5andJWjlsWEVLcjlVb2VDREhFU2dFOGpLNk9aNDZ1YjBjNUxnUjc4eXFXOWVMWFc4RXcxWmFDMVd3TFJ5MG9ITHRZclBLTjV1RF93Tk9FaXM?oc=5",
-        "published_at": "2026-12-22T01:05:34+00:00",
+        "title": "코스피, 장중 5,200 붕괴...코스닥도 1%대 약세",
+        "publisher": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WYjl5Z3d6Y21vLWVjaXQ2WWhLZ3pVSEQ2RDlkSFNqcUZJaU5IRFE2cmRYMEUxbGc0Q2I4Q05DemRwdGtLTkxVY0VucDU5SDFFU1ZHRDFLaXB6M05LN04yZFlJWDV5RXRDRlQ0QnpyUGNqam5JOHc?oc=5",
+        "published_at": "2026-12-22T03:11:00+00:00",
         "id": "stocks_us-7"
       }
     ],
@@ -153,56 +153,56 @@
         "title": "연금 4% 수익률, 어떻게 만들까… 6개 운용사의 실전 처방",
         "publisher": "조선일보",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2F3bXNTMVNrSFNuX2RFaGpIVGc0ck9BLWlyT2p1MlFicTZQczVOTmROUkwzaXRMNTBFZ2Zsbk50a0xiWFg0d1R0dXdiLUkxMmFRRWJwX1UtNlVKTm1GWFVmaHZidmxJakZhajRRNDBwSFZCa0x0TUFjWXpjM2hFWE5KX0VVSXpwNGhFMEFn?oc=5",
-        "published_at": "2026-12-22T03:32:02+00:00",
+        "published_at": "2026-12-22T09:54:52+00:00",
         "id": "bonds-0"
       },
       {
-        "title": "각국 국채 수익률 곡선 동시 역전…\"경기 침체 위험 심각해져\"",
-        "publisher": "토큰포스트",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qa08wX1N3bE5UOXJEZXI1M2VQX2VzTWktRlZSNXF6bEY5N1pkNzZuWUx2NzV4RjA4YWpSTVM2ZEgxdnNRNHB4TE8zZHM1UmNBXzVhV2dfcUdnaTl5LTFJUtIBZkFVX3lxTE1IZ19XZjd4N2pqRDhQTExsaUwyTVlVU0FtU09TTkVmSTNpX0tESEZIcnRqLUd2aU1HajFNdVIyZ3I5UUlWQy1xbm9HTWl6amo3aDFLVV94bDIyemN5cVJSRk9ScHc4QQ?oc=5",
-        "published_at": "2026-12-22T02:50:06+00:00",
+        "title": "국고채 3년물 3.5% 아래로…증시 약세에 금리 급락",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BS0ZZQnd5em5sSTBCRGxiNERPV1VwYnlKc1VtWFZQSy1zZXl1N1pLN01Hb1FqWV9nSU9xdmdVMy1Sd2MtSEwwZ2tlZw?oc=5",
+        "published_at": "2026-12-22T08:25:00+00:00",
         "id": "bonds-1"
       },
       {
-        "title": "금 가격이 약 3주 만에 최저치를 기록하며 올해 초 대비 17% 이상 하락했습니다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcFZVcFNKOVVTTkdFZEJzMU9zbEhUbWdwX2w0NHRMZ0FRRmJoTmsyM3A2QW1UVk5mWDBSTmctS2JDTmhzcTlWNk1fTFFWX0NPODBPTnZZVGpIZFZvMXo2WEpZT3E5aWcwem5hdzV3Q29sUmd5aXdDbERDNmRZZnQtdEp1WQ?oc=5",
-        "published_at": "2026-12-22T02:00:49+00:00",
+        "title": "비트코인, 이더리움 등 알트코인, 반도체 섹터 동반 하락세…AI 투자 심리 위축 우려",
+        "publisher": "민심뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtYnVqSFV0SDBvV0J4Vnc3ZXZubm1pbklIX3k5N1k1a2IyaUVHRDhDcGJyTk5wR2lZRml6a1FGQXlScUlKSzVFcTZQaDRXY3ZmLTNiZXhZSGFNM0NHclVOWnZJNkhvQmRicGw4NVpB?oc=5",
+        "published_at": "2026-12-22T07:45:44+00:00",
         "id": "bonds-2"
       },
       {
-        "title": "미국 국채 수익률 5% 돌파로 금, 은 가격 급락",
-        "publisher": "Laodong.vn",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTZfM1pfRkJtSU9qQUZHd21IUnBwNkxLZkJwMXRrNEU5UTN4dUdlRUhBZnFxalhxcjBRRlZMRTY1T2ZwcVU4ekg4Z3NucWpOU3I3M0tKcjVPU3BINHhTWkNpTlZHQmZrN3hMdDdXNGM5SktGRnJHM2tuZXRabjBsT3JYTXhhQXlRSXZMM1hKT08wYnJPNl9zQ294ajVPZmpqcVBsUHJ3?oc=5",
-        "published_at": "2026-12-22T01:34:23+00:00",
+        "title": "12월 22일 은 가격: 강세인 달러화의 영향으로 국제 은 가격이 하락 압력을 받고 있으며, 국내 은 가격도 하락했습니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVS1fSEJDVGxweTh0T2x3Y21iSWZldkpfekkzZzZvYlhjbElHMFlFVS11TTY4YmJKTmRNUnNRQkJVcDkxRGJIbzlLWmxJVUlfQk1YZ01OMzQxeUF1TVRBbVVQODNfU1lydm1IeG1rSE9jU2NSbGd2R0M0Y2FwYnMwSk50ZV9mNVlJZGt4VThLRk1GS1hfd2dubDZ6aTFPNlJEb0VYMGpMbHM?oc=5",
+        "published_at": "2026-12-22T07:22:17+00:00",
         "id": "bonds-3"
       },
       {
-        "title": "내년 AI 차입 1조달러 육박…글로벌 금리 상승 압박 확대",
-        "publisher": "메트로신문",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5RTFXbHFJV2dKM0Jac0JLQWtNWXlwVlZwaHF3LXBKZnpaV1pfNDVUOENmV1dDR3p4Ql9UQ0tSZkN4VjJQX0g4RUMxVTVURk81dVhuR1I2ZGtGLTNPOWlCNw?oc=5",
-        "published_at": "2026-12-22T00:13:04+00:00",
+        "title": "떼일 돈 걱정하는 채권시장, 대박 기대하는 증시…AI 셈법 갈렸다",
+        "publisher": "뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1RUY1WHNNRHZ5ZTlPXzVkVXowZEdaNVBiQmZwWll2Uk1yWHYxWVdPZkU1clVkNWlleW1uZmdLYkU1UEkzMVdTRmsxX2oyYmtMNzFobS0wMlg3aEJnNW1PTtIBeEFVX3lxTFA1NXpSYmtHM0ZNSGkxRGluNDFISExkYllzSUhQZVVra1VhbHlsaXY3ajVGOFQxMGZUZmdoaDA5V3Y5Zk00T2VQUVM2ZnVqNlJ1UVdSclNIMEhBTjBuR2FkZDdQU3dfeVhILVQ5aERkX1laclktaVZxTw?oc=5",
+        "published_at": "2026-12-22T07:15:50+00:00",
         "id": "bonds-4"
       },
       {
-        "title": "미국 나스닥 25,000 돌파·S&P500 나흘째 상승에도 반도체 0.67% 하락…미 10년물 금리 5.02% 재돌파",
-        "publisher": "https://www.newscenterkorea.com/",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISmNldHdiNkJJOWk4M2RMRDhXaWl4OVdPSjhKMlFKM0kzczdaVDNfX2kwTS11VVZoalhSbC12SDY0d0V3NmFxTnpOX1RQelB4QVNxX0ZuZDN3TFZSclRkc3RkaUNLS2t1N3l0MWNJcmhjZw?oc=5",
-        "published_at": "2026-12-22T00:02:49+00:00",
+        "title": "12월 22일 금 가격: 세계 금 가격이 약 3주 만에 최저 수준으로 떨어졌고, 국내 금 가격도 하락세로 돌아섰습니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5kQlBaMkFUc1paYklYSTBSazBXZUFLamdwb1FxaE5TMWQyRlc2ZGZWYTl3Tkd2Z1BuWFhZZmFtTThuNHh1c3lQblV0Z29BcmNLb1YzYjBkRVU3M0g0eFkxbXBnMHFYYUZkZE5OUzFNemczYVB3bkwyWFBvX2YyWGZRNkp6OWFDRVZaQjJmNi1yY0dCdUZsUURJaE1neVBVWGN6b0tRcGxSV0xvQnhnUnNPWUViZThtcU0welAzZEh4ekNQ?oc=5",
+        "published_at": "2026-12-22T06:44:26+00:00",
         "id": "bonds-5"
       },
       {
-        "title": "[뉴욕마켓워치] 산타 썰매에 올라탄 월가…주식↑채권·달러↓",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIYThfcm9pUVlyOGpnWUFyb2dZZS1BeEpZUTdZMnNvbnN5Q1NIeG42Qzd6T2VsQVB4bEVMSHdGd2daUzNfVDc4Q242N1pPOHVhVmVkcjktOTROYmJlSHZxTTZjLTZYVFpqTGF3ZDBrWWg?oc=5",
-        "published_at": "2026-12-21T23:32:59+00:00",
+        "title": "나이절 그린, 2027년 美 증시·채권 낙관 전망",
+        "publisher": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taGJodDB4NGlsdk4xSGFBWVc5WXFfV2NmV0xCNVY4QmxXQndjak9sS0Q0VEpURGh6cmYxTDMzNERqOEcyRWF3cnVLZ2VlQXNJck81QjRR0gFbQVVfeXFMUHlhVjVnV0VsQ3NkakdZcUMxdWhoV3RTaVRmcmlROEJqUkRKM25xYU50VlpQMFVaekdjOG9Tc0ZubzNtYkRhZ3NFNWRIeEhCOEFtS0dvQ01WRWN1SQ?oc=5",
+        "published_at": "2026-12-22T06:11:23+00:00",
         "id": "bonds-6"
       },
       {
-        "title": "오늘(12월 22일) 금 가격: 금값은 시험대에 오르기 전에 정체되었습니다.",
-        "publisher": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZkFBMWZkMTZTUjd2S1ltSFpyRXZnUUtKUFV3bVEtaWVvRDhKSmo5bDFFb0plU2p6cHZuYWFHeWJYMC1ZclhOWE9vaWVldzVPVEtNWlIzd0thZS1qaWVmM3VmOXlOdG5YSl9LVVRqRWdQMlVEa3ZhZzJnb1lraUM1ODJDZnlSdw?oc=5",
-        "published_at": "2026-12-21T23:11:29+00:00",
+        "title": "오늘 금시세(금값) 4거래일 연속 폭락... 국내 금가격이 맥 못 추는 결정적 이유",
+        "publisher": "위키트리",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NRHFpR2tldWZXRndEWVZsRUM0TWtJcGRNeHJBWU9BNFFoM29pUlM5RE41d212SVJ2Y3FvVjMya0s0Y2p6TWx5ZGppN185VU9Qa3laNmpR?oc=5",
+        "published_at": "2026-12-22T05:38:00+00:00",
         "id": "bonds-7"
       }
     ]
