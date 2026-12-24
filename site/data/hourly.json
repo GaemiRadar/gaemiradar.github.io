@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-24T09:15:45.476026+09:00",
+  "data_updated_at": "2026-12-24T15:07:13.967832+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-23",
-      "fetched_at": "2026-12-24T09:15:45.476026+09:00",
+      "fetched_at": "2026-12-24T15:07:13.967832+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-23",
-      "fetched_at": "2026-12-24T09:15:45.476026+09:00",
+      "fetched_at": "2026-12-24T15:07:13.967832+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,175 +34,175 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "미중 무역휴전 6개월 연장에 위험선호 회복",
+        "publisher": "머니터링",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTJBQzBaYmRIdnNEOTRkTDN5NVZJOWdpa2RMbWNvb2ZWdHpGdzRFUi1rNnZVMmY5bWFub2x4QVNUUzRDR1g5LU1CZDhqMEFzSWw1a1dKVmFzU0FXbGczZ3BMaXljZHJwV2o5RFFUc3hlZ2NyVVRoZVdhSjlMbW9oSWZGOTJtSDdYV251Tko3LUZFMlZIS01pdzJB?oc=5",
+        "published_at": "2026-12-24T03:04:28+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
+        "title": "[오늘증시] 美·中 '무역휴전' 연장에 코스피 훈풍…5300선 재도전",
+        "publisher": "오늘경제",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80ekkyZk9hUXVJSkZLYXZqYldwcmVYd193Zk5KVEFuS2tJNGdoLVVFLVVwRUlHS0N4cXg5N1FuTkNHUTJBOThCOXlsMDJRWG9SbDFrczJleW1YOC10Wkg2eDlPRURTTFJnMDJ6SF9mUGd6SzQ?oc=5",
+        "published_at": "2026-12-24T01:47:45+00:00",
+        "id": "stocks_kr-1"
+      },
+      {
+        "title": "[오늘의 증시] 코스피 5270선 상승…기관 5000억원대 순매수, 코스닥 약보합",
+        "publisher": "잡포스트",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55cnoyTURNQlR5Q3FRSkFaRG56a20xTUkwUWhzcTVuNy1ObkJrZHdMcVNxR2ZmbUkzTFdFaW1hSnJ2Y2Nnd002NzBRTHVtNkR4MU1Yc3hLNmFwOGdiUkhVbG5QclJaMlIzRlRZV1ZR0gFyQVVfeXFMTkxWSzZuV3A5ejN1bXVsVjItaUs0c0R6MDk0NGtqTV9kRlpGOVgxUG1kLXlEc1pNVmFDTWI2bUtVUzk5S3A1NHdkcHNQb1g1bHppd25oMWJnOVBIdDNmUGlEZnRZVGwzSzdCXzZrWGVOU1Rn?oc=5",
+        "published_at": "2026-12-24T01:43:20+00:00",
+        "id": "stocks_kr-2"
+      },
+      {
+        "title": "[개장시황]코스피, 5,270선 돌파하며 상승 출발…코스닥도 강세",
+        "publisher": "남도일보",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sNDJBclNNLU9BbUpzSC0tR0NQTmVmdG1xSk5XZ2NoNUxnaGl5cFJVdnJaWG5URk83ODBmUEtWV2t4MGVqTTJpR0xvNmd3ckZrVkwzcGZ3VGRUT0Y1UjkwWnhHRzl3c0tmRVF5VdIBcEFVX3lxTE5sUGxVYk5ReU1hYVYwd2ZGVzByRE0xUnFCQWFFelFLZVNPYXhUUXBYb3FaTW9BOU1KUmFITkJlX3RIbHZEU0V3c1hXdm8yNXR4dFF0Q3ZvRDFGamRkZUgtY0t1UmNJRW9tNjNmN1R3eWQ?oc=5",
+        "published_at": "2026-12-24T00:11:00+00:00",
+        "id": "stocks_kr-3"
+      },
+      {
         "title": "[오늘의 투자전략] 美 반도체 반등에 코스피 상승 출발 전망⋯“외인 수급이 변수”",
         "publisher": "이투데이",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNXN3M2xGQ19IZkd6QVdfUFRvWGF0aUhVME5McnJsaUhKS1J4UGdMM0V4dkdCN1A5b0xoYVFtRGtibVQ5UGFTeEE5T09oUDhPM0lnMA?oc=5",
         "published_at": "2026-12-23T23:24:00+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-4"
       },
       {
         "title": "[AI MY 증시전망] 코스피, 반도체 수출 규제 완화 기대에 강세 전망",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMnB0ZWgzTTdZTGdwem5NcHV2NXEzTk1HTnBXWEJjLVNyMjJPY1Zyc0pTTE9lNk9scWZkd1JDQnVldXJybXZCRURVeFJNak5GNU1QdW5wX01IaFlE?oc=5",
         "published_at": "2026-12-23T23:17:00+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-5"
+      },
+      {
+        "title": "[박정식의 국내 주식시황] 트럼프 한마디에 반도체주 반등…코스피 5400선 다시 보이나",
+        "publisher": "뉴스퀘스트",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MME9EcTE5R0EwZ3N5dlhndlFxOGYycG56VDJaSnhNNkhmQm93a0N5MjRVdjYyUm9fMDEyakswOF9hUzZIVkJqTjZRUGszLUtlaU84Q0JQRTFjRFJ0MWhUZU5kZWotNTNwaDRxTmZyVQ?oc=5",
+        "published_at": "2026-12-23T23:14:40+00:00",
+        "id": "stocks_kr-6"
       },
       {
         "title": "12/24(목), 오늘의 투자전략",
         "publisher": "네이버 프리미엄콘텐츠",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zSFlsOEpRNDlKUXg1a1dfcUFrc0cwVEZZT0FsUDN1bUN1blZpQnRiR0xlVHFsSk9xQ3RUMkxYOTl0bUpoWWlSbUxUdnlZakdRT3dUSXdkOUxNNktoN1NIZ3U3c0MtdUg4N0RUM1BCNDM1SDc0SVc5TDdxLW5iZw?oc=5",
         "published_at": "2026-12-23T23:04:00+00:00",
-        "id": "stocks_kr-2"
-      },
-      {
-        "title": "반도체 주춤해도…코스피 5200선 탈환 [어제장 오늘장]",
-        "publisher": "SBS Biz",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuNlBfbnJRM1VNbEx0dEptS0RwOHNaenU0aGQ1bHJyRUdKSlphWGtxLTNqQ0pIazZwWmhKR2NxWlZXZnNmZ2ZheTlPczViNndxSjVj0gFYQVVfeXFMTTdwcGdBdVRpNWVXMWd5Wlk2aTVJbXVNMWp3eHU0ZnZ0VTVvcnJwR1RucWZoX3FQemFQRnJtYVc4cUlLbjlqbktJb0RBV0xuZUlzUGtkdW9rLQ?oc=5",
-        "published_at": "2026-12-23T22:51:00+00:00",
-        "id": "stocks_kr-3"
-      },
-      {
-        "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-        "publisher": "라디오코리아",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZDJhUjlhYnpnNW1KTEFtdlc5NjNuV0VvNF9RYk1pZ3F2R0ZWQnhpTGliQmRFVDBNLXpYcVNpXzVBQWo3WTZyYXYyTkZndDlBQl9rUVg4UVlnRHU5UVV3?oc=5",
-        "published_at": "2026-12-23T17:21:05+00:00",
-        "id": "stocks_kr-4"
-      },
-      {
-        "title": "미중 반도체 갈등 확산 속 코스피 반등과 극심한 종목장세",
-        "publisher": "머니터링",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXRyRGxVWnREX0htVUJ3c0xKajA2TDBfZWdIeE1UVWowV0Q1TUdkZXF2RDNBRXVUbldNNXAwdFdTOXdteUtsN2k0TW1SN3Q0WG1hVlR4Y3MxaVNTUXdRdFJ4VmlIMndCQ3JNSy1BY0lwMXNMc0pyUV9lci1nZi1RU3h4dXY0X09GbHIxR3cyMmJSaDlIYWxUVlpR?oc=5",
-        "published_at": "2026-12-23T11:01:34+00:00",
-        "id": "stocks_kr-5"
-      },
-      {
-        "title": "[단독] 올해 시총 687조 커졌는데, '삼전닉스' 빼니 10조 줄었다",
-        "publisher": "오늘경제",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qYm9CbDlSM0hlemRJRzJOLVpCUDVNbWNSUWZQejFVa2RPWXFzc1FRaEVQVExrWUhlSWNvQWxhVzRQVU9PbmZEU2UtZkNSTmQyMXpTZFdsVnJJdEpER1ZaVlBhU1NLN3ZHVmQ1RHNKWFNpanM?oc=5",
-        "published_at": "2026-12-23T10:00:00+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승",
-        "publisher": "네이버페이 머니스토리",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS2hRT2FWaEhaTk9qM1hhUHhfeWRoUkVIdEhxWUw2UnY2WHpYaEp5b3NVZUQ4SUg4Z0V4aDR2WExPczlFczg1QXc4S3B5cTQwd09PRXFLTVF4dw?oc=5",
-        "published_at": "2026-12-23T09:53:17+00:00",
         "id": "stocks_kr-7"
       }
     ],
     "stocks_us": [
       {
+        "title": "토스증권 \"연금저축 가입자, 미국 지수투자 선호\"",
+        "publisher": "파이낸셜포스트",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9paEFJZFZVZVo0MTBNQWdSQW9DUlVLblRlQW1laDd4ME5YY2UwTUlmRE55YkprdGhsTXpxRkNTeWVnTnFKYmVEQldreWlKdy1aV3RMSW05ZXZYU25yeFlaNFN6VTZkal9VOWlieS1MYXB1MUJI?oc=5",
+        "published_at": "2026-12-24T05:44:30+00:00",
+        "id": "stocks_us-0"
+      },
+      {
+        "title": "미중 무역휴전 6개월 연장에 위험선호 회복",
+        "publisher": "머니터링",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTJBQzBaYmRIdnNEOTRkTDN5NVZJOWdpa2RMbWNvb2ZWdHpGdzRFUi1rNnZVMmY5bWFub2x4QVNUUzRDR1g5LU1CZDhqMEFzSWw1a1dKVmFzU0FXbGczZ3BMaXljZHJwV2o5RFFUc3hlZ2NyVVRoZVdhSjlMbW9oSWZGOTJtSDdYV251Tko3LUZFMlZIS01pdzJB?oc=5",
+        "published_at": "2026-12-24T03:04:28+00:00",
+        "id": "stocks_us-1"
+      },
+      {
+        "title": "뉴욕증시, 기술주 강세로 하루 만에 반등…다우 5만106.46·나스닥 1.14%↑",
+        "publisher": "공감신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUODZDSUlXamJBQUNLNVBJYzJ2cVY3bFBHZUN0Uk1UdjU3RU5jVGFPbnhGX0UzZ0NJc09qREZPeEdYYk1qQ29mcW1LemhEZS10Wkt0SFNhMm14dFhVV2ZfR1ZJd0d3LTRz?oc=5",
+        "published_at": "2026-12-24T02:17:02+00:00",
+        "id": "stocks_us-2"
+      },
+      {
+        "title": "오늘 금(금값, 금시세) 12월 24일 18K·14K 등 시세는?",
+        "publisher": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OUkp5U0RudXliWm8zcWp5NkhfekRReTNkZ1ctUThqbnNBOUJ4TFJ4cFlOYklrTmhBMktsWThSR0EyRENIeklZSEpTM1gtLUVHazFNbG9NdGhpVDYwUVpQSThNZ2dEMFFv?oc=5",
+        "published_at": "2026-12-24T01:35:17+00:00",
+        "id": "stocks_us-3"
+      },
+      {
+        "title": "[뉴욕증시] 다우 5만선 회복…미·중 무역휴전 연장",
+        "publisher": "자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mMHQ2QVBKOGwyQ2lZVmFRTl9VZG9KcUw4cmpoWnBmWkxQX0puOW1SVmE2UG5XR3ByUHpFWXEzOVFueDRoMGl0b0xkdklRTkstbXhhTy10UUZLNlo4LWgzSjdGd2oyUFk2?oc=5",
+        "published_at": "2026-12-24T00:39:46+00:00",
+        "id": "stocks_us-4"
+      },
+      {
+        "title": "코인베이스, AI 챗봇 'Muse' 통합…거래 시작 방식은? (+COINBASE, AI, 챗봇, 거래)",
+        "publisher": "민심뉴스",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MZlpNSW13d2V0OFlaZ0JyLW1rTnpnS2ZOaDJrVzdjT0JoY3BSYnYtYzZSN1p0T3JNWGdLUU9Cb3luckNkQ0dEOVktN0hpUVVGMjM5LVc3RmJ0bV9PVkdneDdyc1BLd01oUHNnUnh3?oc=5",
+        "published_at": "2026-12-23T23:46:28+00:00",
+        "id": "stocks_us-5"
+      },
+      {
+        "title": "[한입시황] 근원 물가 3년 최고치인데 왜 올랐을까?",
+        "publisher": "머니네버슬립",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1THF5UkZ0WU5MU1QyVjZjeTc4NWcwZTBRdVdBcUpTTmQ4UUVBOWowNEVPbjRjX0RueDV0RXZjdEUzN0p3VjBQOENfbkJlRy1VU2ljV1doUWlaa21KQVpuMmxjQmlxR1UzTGpsa29VVFMwSWvSAXdBVV95cUxPcWNyZ0pkSW41MmlhUUdJdTJKYkNSRHMyaS13Mk9HU2xXaXlGb04zN1FVT1hXYnhFc2ZYSWg3dG9uZEpNV0NreWRsSFoyY01YV2xmSXlPMzh0Y0MwZElDb1dCVHdoRzBQeUVZSExwSmxGanpneTBlSQ?oc=5",
+        "published_at": "2026-12-23T22:53:26+00:00",
+        "id": "stocks_us-6"
+      },
+      {
         "title": "뉴욕증시, AI·반도체주 반등에 상승…다우 5만선 회복",
         "publisher": "산경투데이",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaWcycjk5VUVEWE5IRy1mNEtHM0F0TGRfeEJyX2hYZ0xmTmhaMERxdlo2VE1qdzVoLTlmYWxleXZuRWNZbWI5UWN5bWxPd1h4MlpqbmJwWEppa2RleDRmeWNfODZUU1pZOWU1ekl3V0jSAXRBVV95cUxQMXhTalRKRmxGaGVtc2FSeHNtNUlPci1Qa0Q4TjlzTDhhY1hHc0tiaW03RE5IUVI5LU1GZW1uRm1fMlNtMFNZOHRIdDlYSUpKVG1IMEVsYlJ4UmJfaUxBMEdUZ0tMUHUtR3RpTVlxRFJvczZhTA?oc=5",
         "published_at": "2026-12-23T22:48:30+00:00",
-        "id": "stocks_us-0"
-      },
-      {
-        "title": "[속보]뉴욕증시, 나스닥 2만5000선 올라서…다우 5만선 회복",
-        "publisher": "CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUcDl6NWE4bkUyVzV3TngzbHJrenZoOG9NQVJ6aldOZ3VxdkxDQ0ZHRjVZMUxIbV9KSXd4U3dfWHJBS2JlcE9jbEJYMHhWS0lxajU3V2g1ank3eHhGeTUwLUNVVF8ySjhZ?oc=5",
-        "published_at": "2026-12-23T22:37:07+00:00",
-        "id": "stocks_us-1"
-      },
-      {
-        "title": "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
-        "publisher": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmRDZFVRWW9ZcmJEOXNhMUZCX20xZHhQV1FFVUt1ZGpWOElMRG8wRjh4U2pQX240V0lFZktfdENMemFMcTFaRnJxWUdfd0ZQSG1RQWs0c2VBSHNWbV9XeVpHVmFwSDlpZ0d2ckYtZ0tRSHBnVUcxR0N6WjhQVHhPdnJPNUhsLXlG0gGcAUFVX3lxTFBHOHYxcTVPZTc1Ukh1NzZ6VUtaa09aZVdBRndiN2s4RnluNVNPZHVoYUlzZHE3dldsdGhuOVRxWTkyU25teDMtVTdrUlpnYUNTMEQ3Qk11UzUyRzh4VVJ0XzNrLVBsT3pDekJCamo5OUpKNjdGYnBGY2czYnFHaEZIN0FZNGRNLWVmMlkzNDBwY2ZKVHIzQ2Q2Y045TQ?oc=5",
-        "published_at": "2026-12-23T22:19:00+00:00",
-        "id": "stocks_us-2"
-      },
-      {
-        "title": "DXC Technology 주가, 오늘 하락하는 이유는?",
-        "publisher": "Investing.com 한국어",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVVYxelI2NDN3TzBEblIxZnFobFU2Q2RtTzZ2RVJSNkJ5ZmZRQ2NyWWk4Q3VTXzRNNy1zb0RVVUZTZXp5Rkt4VnE1X2pVcEZYdzRfWGJENmVEVTdLVmVXa2dLX0FXdW9DeFhxSW92VTVZOWh4SjJn?oc=5",
-        "published_at": "2026-12-23T16:12:00+00:00",
-        "id": "stocks_us-3"
-      },
-      {
-        "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
-        "publisher": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
-        "published_at": "2026-12-23T15:35:00+00:00",
-        "id": "stocks_us-4"
-      },
-      {
-        "title": "뉴욕증시, 美 물가 예상치 상회에도 상승 출발…나스닥 0.38%↑",
-        "publisher": "블루밍비트",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1waVBLTkJBVnBWbmxsQmFFVld4S0poM21kd052WG16bTl6c2s5cWlOUnkxQV9FbGNKd0FrLVdJMWdlaGtvWkFMMHNUWVVaamxI?oc=5",
-        "published_at": "2026-12-23T15:25:12+00:00",
-        "id": "stocks_us-5"
-      },
-      {
-        "title": "국제유가 4% 급락…뉴욕증시 반등 산타랠리 기대감",
-        "publisher": "더페어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRXpWQmMzTE9JVWpLM3FTUy1pdkx5Q3dVemlPMXFySFViUU9iSTcyNlB6OWpqWjRWUmMwOFc3cHBQbURrYmNidVV3NDBBYnd1NldPWWVGR1NuclRZNXNudlFJQjhyQUxwdjdxY1p1VjHSAXRBVV95cUxQZkVBRXFFeGRqSk1Ta0p5VDgxSGdRWE44WXV2a0toTWFjNnd2LUpteHZ0RUpvNlcwSlpJZ1lSVGROTWM2aTVOUFNNWm1XeWJjQ3JvTjVTV0VEenJoeGtaZ0dpblY0SGJ0LVRZRERBN3BtcnJTTg?oc=5",
-        "published_at": "2026-12-23T15:23:24+00:00",
-        "id": "stocks_us-6"
-      },
-      {
-        "title": "[속보]미국 뉴욕증시, 다우 5만선 눈앞…나스닥·S&P500은 약세",
-        "publisher": "CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ibVBPbHRRNFkwa1ItZ3NoUnRSSHMxM2RaaUJtMUE2dkwwUV9WQ3A1UmRfVlg3STJyR2VVclpiRW9hbmhyQUNOdmc2cWhRLURHeUQwWXVoSGRYNElIUlJpdXo3RmNWdjBo?oc=5",
-        "published_at": "2026-12-23T15:00:00+00:00",
         "id": "stocks_us-7"
       }
     ],
     "bonds": [
       {
+        "title": "30년물 국고채 금리 상승…단기·중기물은 혼조",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wQmd5NEpBNlpsRzB6ZGdsRHhPM184VU1CM2V4TS1EX181TUQ3Nk5lRGFHZzNEcTJZQXRRWF9RbEtxSWU3TVdrOHpxUQ?oc=5",
+        "published_at": "2026-12-24T04:07:00+00:00",
+        "id": "bonds-0"
+      },
+      {
+        "title": "[노현우의 채권분석] '몸통'의 위엄과 적나라한 심리지표",
+        "publisher": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaUo3RkdNVGYtZzRNS0dYY0o2djQ2UUNEV3c5Xy1DN1B2WlllbjlZaDFKSm8yN083QnlMaV9Td1U3SzQxOWhTWlFycWtwUVZQLVJGM2FLelFjWllXNHFxbi1GUTFlS3I2N0tPeUtVY2o?oc=5",
+        "published_at": "2026-12-24T00:54:14+00:00",
+        "id": "bonds-1"
+      },
+      {
         "title": "[뉴욕채권] 국채가 소폭 약세…증시 반등 속 美 물가 우려 지속",
         "publisher": "연합인포맥스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQnQ3UGtwdDk1TkpSQlpnMWp0NWVObjFTM1U5UWVCSmpzSE9kSjlmdndyNVJWcmpaLWRZVW1hWEFhalY5aUM4c3ZzeTVPWDB4Si1DMG9hVzlJV3ZuWWN3MFhTdXZmNDl6MnVRSXFhVjU?oc=5",
         "published_at": "2026-12-23T23:15:11+00:00",
-        "id": "bonds-0"
+        "id": "bonds-2"
       },
       {
         "title": "2026년 12월 24일 오늘 은 가격: 소폭 상승.",
         "publisher": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZnJic0otbm9pVUMzeXBoMGZEZkl1eHh3VFVnSDZNbnozYWstM1MyMlI2ZWxySmhJaS1RRFBWM3pXM3JNV0RDdGxQOTVWdEc2UEJqalRmV0ZEUmh3R182MTZ2UUdIR2tQWlRVLW40ZFlVdVA4OXc?oc=5",
         "published_at": "2026-12-23T23:04:59+00:00",
-        "id": "bonds-1"
+        "id": "bonds-3"
       },
       {
-        "title": "[노현우의 채권분석] '몸통'의 위엄과 적나라한 심리지표",
-        "publisher": "KB Think",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZDZRX0E3OWdCT1U3M3lyUFFLRXktbHJoREJzekVqd2wwS1l0SGpfcHdoZWs3bWgtU0hoTng5Y2JKRHhreUdLdFcxSHFfN2h0SWp2NThHZDFPUXJVazVDSllIVktVOGl6YjRFUlhjbEtlZw?oc=5",
-        "published_at": "2026-12-23T22:54:08+00:00",
-        "id": "bonds-2"
+        "title": "[오늘의 이슈] 성탄 전 마지막 장…소비심리·서울 집값 지표 발표",
+        "publisher": "센트럴경제",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KcG1JZWYwZGNuN2FjY1hxdTJiYzhrSm1uMHJpNHhBNEJsbTZFZHJ0TksyZ2JPTkFLbGlLMVphbndhMGQxdEthcVJxdGoxZ2NOUkZBak9RTE1paHJ5VnN6NGItNENvUdIBakFVX3lxTE1CMGVjLUozX0N2bVZnQVl6X1plcWdGVnhWRDN5cGpqNnBtQ2pkX2s4VndYbmRqM19oaUJVaTJWMUJBODJNeG51eXZXSE5jQWs5akNjSm03OTVWQWdhYnBHRkxESnc5aFZjT3c?oc=5",
+        "published_at": "2026-12-23T22:32:43+00:00",
+        "id": "bonds-4"
+      },
+      {
+        "title": "[KFT 모닝 브리프] 2026.12.24 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+        "publisher": "한국금융신문",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xTkx2WjZ0eVFxVkZUVzVsOG9jOWZ3S0xDX1RyX3R5UjB2Qjl6YXlITFQtcVdORWM4U3VvcjU0VnpNTGF4dUhqSzVKVjJVRkdPRlh4U3FodVZFN3lwSHFJT2t2MXg4RU9zLTV1ajRWZVRvMjZLNUp2QnJzY2g?oc=5",
+        "published_at": "2026-12-23T22:30:15+00:00",
+        "id": "bonds-5"
       },
       {
         "title": "[채권/외환] 美 국채 금리·달러 동반 상승…물가 압력에 1월 금리 인상 가능성 85%",
         "publisher": "뉴스핌",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05TFQwV1hlSnVBQ1ZoQUk0M1Y5bEg1Q1NyRGptalVFR0pUeDZ1Mm1FVHFGTXBQUnpUWkVlTXVPd1VqQVg1eERyMHRRUFM5a21DMlh4dmJVZmpwdFdt?oc=5",
         "published_at": "2026-12-23T22:25:00+00:00",
-        "id": "bonds-3"
+        "id": "bonds-6"
       },
       {
         "title": "[뉴욕마켓워치] 물가 불안에도 산타 랠리 다시 시동…주식·달러↑채권↓",
         "publisher": "KB Think",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Xalk1dGlxZDJKelpyak5ucllfY1ZkdzFwOTgzRW5XRndTVWw0Zi1PUEtkMzd2TXM3X1JnN1NsN0JXNVYyZ1JaUTVPbGFxQ0MxUGZaQUhOcXc2bFN5RmdnbmNGTEk2WVVxNVBnNW1BNzRmQQ?oc=5",
         "published_at": "2026-12-23T21:47:39+00:00",
-        "id": "bonds-4"
-      },
-      {
-        "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등",
-        "publisher": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
-        "published_at": "2026-12-23T13:10:00+00:00",
-        "id": "bonds-5"
-      },
-      {
-        "title": "美 국채 10년물 다시 5%…오늘 밤 PCE가 한은 1월 금통위의 숙제를 정한다",
-        "publisher": "투데이e코노믹",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56QktJT0owM1RaNzZFcG1vR1lSQzRPNzBiTzBLRUlsU0VuNHpTSkJjZTZpSV9TNjJPUWZUVG8tc25ITm1SWnlHUGkyVUFabUxROE5QNlZubUZiZXJHYm5tRjFKY0d4OXc?oc=5",
-        "published_at": "2026-12-23T10:45:03+00:00",
-        "id": "bonds-6"
-      },
-      {
-        "title": "[채권-마감] 外人 매도·증시 상승에도 막판 강세…3년 금리 8개월來 최저",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RVW9TX1gtVldQd3hqYUMzVEYtN3ZOVVEzS2lhZ0tpaUR6NFY2VVhGcXhKdVpIXzUzSFpBTWg0Z29jMURnODY5eXl2ZEY1dXNtTU42ZVh0TkY0UGZMVXBZLXRMdmtvZENrVTdUWW9tOHg?oc=5",
-        "published_at": "2026-12-23T09:48:39+00:00",
         "id": "bonds-7"
       }
     ]
