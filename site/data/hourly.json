@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-26T14:46:13.468143+09:00",
+  "data_updated_at": "2026-12-26T21:54:48.585695+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": -0.01,
       "change_unit": "pp",
       "as_of": "2026-12-24",
-      "fetched_at": "2026-12-26T14:46:13.468143+09:00",
+      "fetched_at": "2026-12-26T21:54:48.585695+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": 0.01,
       "change_unit": "pp",
       "as_of": "2026-12-24",
-      "fetched_at": "2026-12-26T14:46:13.468143+09:00",
+      "fetched_at": "2026-12-26T21:54:48.585695+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,59 +34,59 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "12월 5주차(12.28~01.01) 경제 일정, 이번 주 뭘 봐야 할까?",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGRfRmVEQU1iSVFsR3NyRlRuVU9hY3h1enFHdDZXbG9YcWlyejNuN1RVU1Z2ZG5sVldYZ2JhV252WnM0R2g3OFNvakJrdmNuWnlFMzNJUGtRZlB2el9NSzFfeDlOcGViQm5tQVVnNEVrZ0dYQ2hSajI4eFpDamg3QnFaVXJZcUxBM3c?oc=5",
+        "published_at": "2026-12-26T10:05:00+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
+        "title": "외국인 12월에만 11조원 팔았다…새해 증시 반등 변수는?",
+        "publisher": "ER 이코노믹리뷰",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90OFRRUWowckZlaDdJZTBNS0dpSFJuLUZPLVUzUHdydlg3c3N0MTBUS0ZEcG5jR0xESk85NFdrODNkMU94cVo2NEhpak1oWFE3ZjFtUVFiSjZQRFNYdzFicmk5akZVcTBaRU12Vg?oc=5",
+        "published_at": "2026-12-26T09:14:48+00:00",
+        "id": "stocks_kr-1"
+      },
+      {
+        "title": "코스피 연초 대비 25% 올랐지만 77% 종목은 예금 밑돌아",
+        "publisher": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HbkwxTDBnRGRVNVNvR0Nua3B5LUtnN1JvNzJFcDhBM1ptX0VUQUd1V0V4Q1ZoS2gzYzM3X0FKbXg4NnVmalBodWNiRQ?oc=5",
+        "published_at": "2026-12-26T06:07:08+00:00",
+        "id": "stocks_kr-2"
+      },
+      {
         "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향",
         "publisher": "자본시장뉴스",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSFZPWHBBVVlSSjA0VHZ4cmRIanpLcXNFME1WWl9zSHFHYVJrdVdJODlTMVlBRi1SR1drNXJIblZnV202ck8zckRLdm5wYTVlWkZkUGdTRDNHRDA4bkxYbkNtMmVCTzMz?oc=5",
         "published_at": "2026-12-26T05:30:00+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-3"
       },
       {
         "title": "[기획] 28일 삼성전자 배당 막차 놓치면 끝?…배당락 이후 주목할 종목",
         "publisher": "오늘경제",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MekUxMWRZLUhkM2FHRHNQZFZ1bTBTekJvV3dGUVJ5MkZBWXozcTdqM2pwTlZCdk13WFRUM0FlYm9LaGFtOU5VTEdqSXdxYmE5LXFJcFFMYWh5TEh3dmxpbVZ0QVJVRU44amEtcXFkYXBBZ28?oc=5",
         "published_at": "2026-12-26T01:50:00+00:00",
-        "id": "stocks_kr-1"
+        "id": "stocks_kr-4"
+      },
+      {
+        "title": "이익 10억 내면 시총 미달해도 상장 유지…새해 달라지는 증시 제도",
+        "publisher": "마켓잉크",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaEkwWThRWjZ1XzV1VFhKOUM3U3BpQmdwVVlTSzFORjE3WjlLdTVua3NFOUY4OE1lYVV4eGhPS2F3aVl0VTR0WEx4el96NXAxdGZ0S1FxWjIzUFRERjJSWXF4RC03ZVN3M1RIeHlGNA?oc=5",
+        "published_at": "2026-12-26T01:11:17+00:00",
+        "id": "stocks_kr-5"
       },
       {
         "title": "코스닥 산타랠리 기대감…28일 거래 재개 후 시험대",
         "publisher": "재경일보",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QNF9FaUxDaFFBMEpqOWFBNlJRa3lIV0RjcTVMN1M5VHdrTGVKMWZIamdaMTI4ZnU0RGZRVUNzMG9OcHpZbmZscnlZVQ?oc=5",
         "published_at": "2026-12-25T23:06:00+00:00",
-        "id": "stocks_kr-2"
+        "id": "stocks_kr-6"
       },
       {
         "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
         "publisher": "매일경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycmd4LXZIZFNCTVUtOGRJN0dFOVRfZmNwdE1KM196NjRzbUNlVElNTEVMdFdjZzZiOERIa0FTc29lZnB1b1RvemlTQzJWZ01vRHc?oc=5",
         "published_at": "2026-12-25T22:02:57+00:00",
-        "id": "stocks_kr-3"
-      },
-      {
-        "title": "[증시 심층분석] 2026년 한국 증시 10대 뉴스와 2027년의 5대 구조개혁 과제",
-        "publisher": "강릉뉴스",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44SnFycVg5a1VEeFZzMGdTbGlPbG5rbVBIZ0xqM1pQejhLWk5nc3dWYk9pYlAyQlBGb2x4S3dfM3hQTW5hRnc4c3BDcms0U0ZGdlNEa0d4T3hjalhGdVpuNlJTQ09vV0hoaW1sd1R6UQ?oc=5",
-        "published_at": "2026-12-25T17:13:08+00:00",
-        "id": "stocks_kr-4"
-      },
-      {
-        "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까?",
-        "publisher": "강릉뉴스",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXFCcw?oc=5",
-        "published_at": "2026-12-25T16:56:52+00:00",
-        "id": "stocks_kr-5"
-      },
-      {
-        "title": "시가총액 증가분 절반 삼성전자·SK스퀘어 두 종목에 집중",
-        "publisher": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Xamd0cThxcHlsM2FkeHJlMWNZMXdPbmxvZ1RBR3FfbXl0emhFa0gzRFUwdm5HZk1ZNjU5OUxZVWZKb1Fna1FIaTFDcw?oc=5",
-        "published_at": "2026-12-25T15:19:00+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "코스닥 산타랠리 26번 중 20번…대주주 매도 뒤에 집중",
-        "publisher": "자본시장뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzclU4aTBLY2xlVHdaRFJZaFBzUlNRTjlyZnljVFhkUWxQSnlaN3ppNlZZX3lHNmk2RzFtZFlJMkgtenYxRXBqVHFtaldaTGs3anZfdmVkangzb1llRklITE1zb0ZWU0NK?oc=5",
-        "published_at": "2026-12-25T03:40:00+00:00",
         "id": "stocks_kr-7"
       }
     ],
@@ -150,10 +150,10 @@
     ],
     "bonds": [
       {
-        "title": "비트코인 1만 달러 하락 전망 유지…미국 증시도 장기 침체 경고",
-        "publisher": "토큰포스트",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LbEJodVZhdkwwcWtUUlNoUktpRVFKNUItZXh1Zjg4Wm1GQ1FySy1qbGtHckVrME94UTdiWkNSSzRIR3QwWU82eFZubFJfM2F6Y1lZcEo3ZkpwQndSa1RLeNIBZkFVX3lxTE9OSTVIcWVEMVN1Q2h2U3UxZHloRW5vYy1QbkM1a2llc1FqRU94MG82WDNPaTRNUHN1TWV6NTlzeVlYQ0phcFVaR2NqRzBvR1VQcVJzTmtZZ3hVX3Q3UWc5cUFqb0pvdw?oc=5",
-        "published_at": "2026-12-26T00:17:01+00:00",
+        "title": "연준의 금리 인상 기대감 덕분에 미국 달러는 올해 들어 크게 강세를 보였습니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGJHNWtyWXYxU1EzUFYwSnptRXZ3QU4td0NxWU9CQ2phOGV4SGpCS2hrczRLQ2xRVm8yLW9TSzFFcDgtV0szTlRVcHBoS3NkYnJUOTluZ0JpYmpBSXFuUU1FSU0zWl9HdmZTbEJYZkd0MmJEU0xYS1M2NWRTTnowTFlPNERZUnZIY21Cdw?oc=5",
+        "published_at": "2026-12-26T05:34:53+00:00",
         "id": "bonds-0"
       },
       {
