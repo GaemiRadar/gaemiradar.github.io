@@ -1,6 +1,6 @@
 {
   "mode": "hourly_public_data",
-  "data_updated_at": "2026-12-31T07:02:33.242680+09:00",
+  "data_updated_at": "2026-12-31T11:36:56.344264+09:00",
   "market": [
     {
       "id": "UST2Y",
@@ -10,7 +10,7 @@
       "change": -0.02,
       "change_unit": "pp",
       "as_of": "2026-12-30",
-      "fetched_at": "2026-12-31T07:02:33.242680+09:00",
+      "fetched_at": "2026-12-31T11:36:56.344264+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -24,7 +24,7 @@
       "change": -0.01,
       "change_unit": "pp",
       "as_of": "2026-12-30",
-      "fetched_at": "2026-12-31T07:02:33.242680+09:00",
+      "fetched_at": "2026-12-31T11:36:56.344264+09:00",
       "price_type": "official_daily_par_yield",
       "source": "U.S. Department of the Treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
@@ -34,175 +34,175 @@
   "news": {
     "stocks_kr": [
       {
+        "title": "[오늘의 증시] 2026년 마지막 날 국내 증시 휴장…코스피 5177.80·코스닥 779.11로 거래 마무리",
+        "publisher": "잡포스트",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85RVppNXU2WVZlS3U3U0wxdGlWN0FRNXBsWFR4Q09KTzFEV3kwb0V0ZThDaU43Rm1mSy1sV0FZeURaWURnS193c296MXBYdUdmbUkycUZNWkNxZXpZblNTOFlSNXFZVlBYaWNPek9n0gFyQVVfeXFMT0dyZ3dOeEpiUTJoZFB0cGhFOTc0NkpBcGExNGk3TUlOYUhFOTJoX1pPTEN0WWd6OGdQQXh2NDA1SU9wNHBNQ0RBN3pGcUswUFJDbFlWeXVTNHFiOFpzcjhBZHdSMHk5Z3JiYk12TkNuY0lR?oc=5",
+        "published_at": "2026-12-31T01:52:38+00:00",
+        "id": "stocks_kr-0"
+      },
+      {
+        "title": "9천 선 돌파했던 코스피, 올해 마지막 날 5,177.80으로 마감",
+        "publisher": "내외뉴스통신",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJbUVrNkxCZHBfWnBZWEwwdnRVdTZFeXlPVjdtWklxcm95YmplX1NNYzVWeVV4QVdEektkcWVyQXRmel85S0VkU2FyTEdnU21CcUF3clRaUEM4LTNZbUhRdXRPUGIwZHk2eHNSWDRPbETSAXBBVV95cUxQSW1FazZMQmRwX1pwWVhMMHZ0VXU2RXl5T1Y3bVpJcXJveWJqZV9TTWM1VnlVeEFXRHpLZHFlckF0ZnpfOUtFZFNhckxHZ1NtQnFBd3JUWlBDOC0zWW1IUXV0T1BiMGR5NnhzUlg0T2xE?oc=5",
+        "published_at": "2026-12-31T00:49:38+00:00",
+        "id": "stocks_kr-1"
+      },
+      {
+        "title": "[위클리오늘] 국내 증시 연말 휴장···원·달러 환율 1330원대",
+        "publisher": "위클리오늘",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeEVMdE5pQnJJdzgxemJQQnRrYm5laTYzbm1lNDJ3TGJWS0ZCeXdrdFZReFdVZXpuWW1WR2lhX0U5RTBhRjJONkU0ZVNFWEpEVDBST3RqNi1ORGNKYWd5S2Q1LXpuamFQbU5MWjRn?oc=5",
+        "published_at": "2026-12-31T00:38:51+00:00",
+        "id": "stocks_kr-2"
+      },
+      {
+        "title": "희망 2027｜5,200 밑돈 코스피…새해 반도체 반전 예고",
+        "publisher": "OBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VaUd5OEZLN0Z1RTIxQ2djdktDdjA5SGhmRkxoY042akhzOHhZSW0yWXA2eDdpU1JQY2p2c1U5ZmZOM3F1M0VUanJvRFo0UExBTXhjSjh5b3hqa0RXcGxsLVBfOE5qUTdKMGc?oc=5",
+        "published_at": "2026-12-31T00:04:00+00:00",
+        "id": "stocks_kr-3"
+      },
+      {
+        "title": "[한국증시] 12월 31일 국내 주식 휴장일…2027년 첫 개장일 및 거래 시간은?",
+        "publisher": "CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maGFsS3F0U01PWlJWMDhSVl83WTNDbk1ENUt1RlNTaUtWZ0VPVTFMaTB0aFBtODl0Wmprb29sOUVBZU1HQUxLcW9DNkRtSTgyeTNyRlhELU9YTldMNVVpVmRaNUtwZ0lh?oc=5",
+        "published_at": "2026-12-30T22:55:00+00:00",
+        "id": "stocks_kr-4"
+      },
+      {
+        "title": "[오늘 증시 전망] '5,177 폐장' 연말 휴장일…매파적 FOMC 의사록·오늘 12월 CPI가 새해 첫 장 가른다",
+        "publisher": "톱뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XYldwSTdNOGMzYVd4RWFlckhYSkNKUkJTdHFubFNLWVFDckUzOUt4MEJ4M0FvV2pOUmtIcldZeU1IZXlKOTMyZ0FWdTFPT0hNbVpXbm95UGZvNU1vZXRkUFp0YUdVTkl4NTdoUmRYcw?oc=5",
+        "published_at": "2026-12-30T22:51:36+00:00",
+        "id": "stocks_kr-5"
+      },
+      {
         "title": "코스피 마지막 거래일 1.16% 하락…개인 1조원 순매수에도 반도체주 약세",
         "publisher": "https://www.diarypoint.com/",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TmxzazZuYkpCcWVadEg1MlVkMFMxNUp4V291dGhudVZpQlh2cVJuZnFwZGpTZS0yOF9rVDBYX2lYOGpBNVF4VXBxTUsxODZGMEFIR1ZaQlo5eVRLSHpkMUg2MHdJZlFLNEg4?oc=5",
         "published_at": "2026-12-30T19:24:00+00:00",
-        "id": "stocks_kr-0"
+        "id": "stocks_kr-6"
       },
       {
         "title": "금일 시황 간단 정리 & KOSPI 200 야간선물",
         "publisher": "네이버 프리미엄콘텐츠",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bmRwZVdZblE3bFFGNE9XRU9tb3dBV0ZDNW9nZ1hTd0tRcHN1aFJMQjE1T0JFZ2lrUDNtYWpJX25uM1VDR3pQSV9QUmgwSGpKSmhWajRjVkY2SEstQ2c3VGR3WVgyNzVIQlBmdVV6eGRzOV92LXJrUFZhZUU?oc=5",
         "published_at": "2026-12-30T12:36:19+00:00",
-        "id": "stocks_kr-1"
-      },
-      {
-        "title": "2026년 폐장, 반도체 꺾이고 바이오·2차전지로 순환매",
-        "publisher": "네이버페이 머니스토리",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04dzVWQjdaYTkzQzBKTGJPWnNWZUp0dVZFVXl2UkUtV2RvQU9MUU1LZTRsSDJKVzdGaUdIZkFoa1JRYUg4UHROM1hnZHF5RVM3NExUZmpwRnVyQQ?oc=5",
-        "published_at": "2026-12-30T10:09:02+00:00",
-        "id": "stocks_kr-2"
-      },
-      {
-        "title": "12월 30일 장 마감 시황 | 코스피 5,177 반도체 왜 내렸나·2026년 폐장",
-        "publisher": "티스토리",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMzRwVURZcnUxWTFQR29pWFJZWW9zUVdPbU1DZ18tQWhBZTBmQXNyMFl2WmlhRWhCaHFnWkV3V2phUGEzWTUwUQ?oc=5",
-        "published_at": "2026-12-30T10:00:17+00:00",
-        "id": "stocks_kr-3"
-      },
-      {
-        "title": "[마감시황] 코스피 1.16% 내린 5177.80 마감···외인·기관 1조1657억 순매도",
-        "publisher": "위클리오늘",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NQ1pCVlRrWklqRVI2aW9yUmpuSGlfalVQdWxMNjNBZHdxYWhhczUwYmFfamRHQkJydjdDWHRtZ1pxWXhFY0tLbTQxWFIycnp4cWFDWERpZHRtUExrYWxvTldRYzA3TlJaUTdYS0YtMA?oc=5",
-        "published_at": "2026-12-30T09:08:53+00:00",
-        "id": "stocks_kr-4"
-      },
-      {
-        "title": "[증시 오늘] 코스피 1.16% 내린 5,177.80 폐장",
-        "publisher": "빅터뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMVBNNkFjMnVORU1nZmdsbVRkR3l2NFJtbjFzNWlQVWZyQnI3YUt1UzU0clZYSllpVEZ2d3ZWS0VnYy1kTm9wam5PSWJXZ2VYemlNYjBtOTBkd2EzU0V1WkNmdHVQTXc?oc=5",
-        "published_at": "2026-12-30T08:58:24+00:00",
-        "id": "stocks_kr-5"
-      },
-      {
-        "title": "[오늘증시] 코스피,1.16% 내린 5177선 마감…롤러코스터 장세 속 연간 22.9% 상승",
-        "publisher": "Queen 이코노미퀸",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHT3RUSkFJMU1uRFFkMUxqS012dHNVWDU3dWV5bTRxUzRnOXVnZktJN2JGazlxWWlsVkFTUGNUS3dFYV9VOENNaWVQMmU2R0VienF0dzlzb0o0VlF5X0xvdG9GcTlqU0tr?oc=5",
-        "published_at": "2026-12-30T08:23:00+00:00",
-        "id": "stocks_kr-6"
-      },
-      {
-        "title": "[오늘 증시] 9000선까지 갔던 코스피, 결국 5177로 한 해 마감…삼성전자·SK하이닉스 또 하락",
-        "publisher": "데일리25",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10dnB4aUI0Z3dsNU4zdExWdWRmanBvSTJGekxSNzVDN3dTOWI4eEhZajRXMDl3OGJsNUZsbmNlU21OODZqWTZJUWg3N2JUYm5DOU16ZF8tWkhHenhBUUJwRHNhenM2S3BxY0xjYVRn?oc=5",
-        "published_at": "2026-12-30T08:16:28+00:00",
         "id": "stocks_kr-7"
       }
     ],
     "stocks_us": [
       {
-        "title": "[오늘증시] 산타 랠리 실종된 뉴욕증시… AI·긴축 우려에 3일째 하락",
-        "publisher": "천지일보",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qd0pibFJyb0FrdGI5OXBfVWdZSk9GbG5LRS0zZ09iUGRwOXRuZ2xZblVTQjBiN0NDZFJLNXVJVFFjWnhoVFduLS01UXd0VndkVFNRV2RqdFN2RjA1MG9vNlBIcktWOVI2MXc?oc=5",
-        "published_at": "2026-12-30T21:55:00+00:00",
+        "title": "뉴욕증시 사흘 연속 하락…다우 0.98% 내려 5만선 깨져",
+        "publisher": "공감신문",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbjJnVUxIeGViY3ZrZDFpWllmZ3ctZ3NiVk9JRnBrMUxGNGtGVmhQR0pkZWk3RlBJSGl3U2Z5ZmItSVVlRnliWjNoU2VGbzJLTXlaRFJfOGlXSGlvNXpOYnF3eUJmVkk?oc=5",
+        "published_at": "2026-12-31T02:22:40+00:00",
         "id": "stocks_us-0"
       },
       {
-        "title": "산타랠리 실종 뉴욕증시, 3거래일째 하락…새해도 '긴축 복병'",
-        "publisher": "www.ebn.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wbHd1Zk8zQS04d3JSSF80eUVBU0h2eEEzdWR2LV8tMW1KTzlsV1dUdlNEX0RadWRqTHFfMG4zRVNtYlZlWF8tcElXaFI1aWVDX1RYa0Z2emNXeno0Q1hJQW9zeDgtdGZY?oc=5",
-        "published_at": "2026-12-30T21:45:30+00:00",
+        "title": "타임폴리오 美 ETF, 4년 연속 지수 상회",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05dFFkX2djN3VpVTdVQTFPYm84T1BLVUgzSmdacTRIR09Wek9aZlp0SEx4RE9sT0xjbGl0aVk4RHlSNHRyS04xWF9aUVk3cENBTW03d1lRN0tEai04?oc=5",
+        "published_at": "2026-12-31T02:05:00+00:00",
         "id": "stocks_us-1"
       },
       {
-        "title": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓",
-        "publisher": "파이낸셜뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lX01sMjJhUHdGaUFzVHlDVGdpQ1NLLVg1aWpzMWFrTFJ4RlhTUnVEVFdVZERMN1ZCVXVCOHk0ZW1NeG1hcXZYcTdkVTdEZmVnSTJuUWxfUEtjdw?oc=5",
-        "published_at": "2026-12-30T21:23:07+00:00",
+        "title": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회",
+        "publisher": "아시아경제",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfMVhPaXl1bTZ3ODVIazRoeXlwTF9GZUkxNTNZSlN0VEVjZDJGbFlqelFKbTc5QkhQalczRW8tNjktYVZhU0dQZEVWdHFfQ1BvWWdHYzFvVTBHY0xCSUVZeg?oc=5",
+        "published_at": "2026-12-31T01:56:23+00:00",
         "id": "stocks_us-2"
       },
       {
-        "title": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합",
-        "publisher": "OBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcmhWalFBZXpFdUhQenNFVTBCbWx4RmViYlBmaEd4bXl0dFNzendpZi14dDBCLWFGYjAyTG1CWTZwNUhzZ3VZUm9FdHRSX2oyOEFIdDN1S1hJTDVtdE9vR2JVdUdGRGg1bmc?oc=5",
-        "published_at": "2026-12-30T15:57:07+00:00",
+        "title": "AI가 띄운 뉴욕증시…2027년은 실적 시험대",
+        "publisher": "파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91cW9GTWxMbUpMYzhESENVUG43dmt4anpjRkVnS1pKOWRKZkN6Y0ZfS1JGZWNNT3ZPek9kb3BSWWhkYWFZMWJKQldnZUV4b3Jaak5DcmE5a2IzZw?oc=5",
+        "published_at": "2026-12-31T01:40:57+00:00",
         "id": "stocks_us-3"
       },
       {
-        "title": "[뉴욕증시 개장] 서학개미 17조원 보유 엔비디아 1.5% 하락…사이버보안주는 급등",
-        "publisher": "더페어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uT3c0X29HQVQyZWljOVFzQXFfeVVfa2RHdVJSeDhJcEphcmNxRE0wMGN0QTBYZGVHTGRtTlVPZ05qcXo1R3UtQXZKMFJlNy0ySzRGMzJXYnFZLWZfcDFZRkZuZ2R2NWRWUHR3T2h4SXLSAXRBVV95cUxQLXJGdlhuSGlyMG1TYlNyY2E2aTlxemg0Z0w0V3pPYjVpS004XzZvWkR0ZmpnTmRWU094TUU5Y2QyVDAwdzE0WWZIM3FfYkl3RndRT2J6alIxaHJwdS1DaVhoRzBkVms4UGtkdU5ra2hSaENESg?oc=5",
-        "published_at": "2026-12-30T15:47:23+00:00",
+        "title": "[글로벌 마켓 리포트 12월 31일]",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oQ2ZmS0ZSUHdjMG5YTWwyR2dZemEwQ2FMV1BINEpRd01jSUg2dEpaeWN1dEhTMnl2eEVuX1U1OWhPWTZweGZZanF5NkUzbWJ1Sjg4eks1U0hBeGVW?oc=5",
+        "published_at": "2026-12-31T01:15:00+00:00",
         "id": "stocks_us-4"
       },
       {
-        "title": "미국증시 혼조…나스닥 반등에도 엔비디아 하락, FOMC 의사록 주목",
-        "publisher": "톱스타뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGVnZXMmZWdFJHTW56cFJNWWt4VVZVZ2liY0lTZEtrel9teVNobWQ0ZUpSNzhaVXpUaFhKdjQ2SjU2RDBnNXZOYlUzT2FTS1NNWkpBOEZyQXM3TzRSdEVfYWl1TFg0ZzY4am96dHMtWVVXUQ?oc=5",
-        "published_at": "2026-12-30T15:11:10+00:00",
+        "title": "뉴욕증시 3대 지수 사흘 연속 약세…다우 5만선 붕괴",
+        "publisher": "nbn 시사경제",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vbVEyU1c3MW1zVUxYRG5tUHJJa2ZMUzlSODQ3cjJwTmFxNzMyYmMxek9ZMkZuSjlEaDJNczRreldpRW1CNkdZNFItZmhzdEdQb0JRaTBXNkxJRGJfak1vN1BoczJsNHJjTlE?oc=5",
+        "published_at": "2026-12-31T00:21:43+00:00",
         "id": "stocks_us-5"
       },
       {
-        "title": "뉴욕증시 데드크로스 발생…AI 규제·고금리 우려에 기술주 흔들",
-        "publisher": "더페어",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HQi1NalRWMWpXTjR4SVk0cFRKWW1ZRW1BWjVLVVpZellQSHlhR3duTXk1UTRGQklLSWszT2M5OVJkUkl2WWQ5cnQ3RElYYXl2cW1FRmNQc2tZM3JMNzROeUxKODZtZHd3RDE1Q0t3eXnSAXRBVV95cUxPUi1sNTIwRm55ZGRlQzNmNS1GZzRlaG1qeHB6YW9BLUl2MVE1cmM5aGZiNXRlYkctbnc5bHdZd3Z6QS12bjIwNkRoN3V5ZDZHQl9UcFRPcW1QWjJ5Z25tcDhxV0s3dzRsLWlVOTY3WGNfQUFmZA?oc=5",
-        "published_at": "2026-12-30T15:00:00+00:00",
+        "title": "미국 증시 선물, 마지막 거래일 앞두고 혼조",
+        "publisher": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95aUhNU2VUdFQ5NHl6ZjA2ZUtUNU9idlAtakJGUkpNVnRfMWkxRjZxQWJIM0pHZHpERjZSVm9hblpUR3drM1ZBNUJmY2tsb1I2bHUzZ29R0gFbQVVfeXFMT1llS19LeGd2RkFJR2pkMVNQYjFqQ1dBa3VZSDdSLVFWcG1pV1N0bWFkMVBTbHpNU3RlSDBMWS1rLWNXSTk0SmJtQ2tNaGZHc3JwV3ZOblpxTDV4UQ?oc=5",
+        "published_at": "2026-12-30T23:46:56+00:00",
         "id": "stocks_us-6"
       },
       {
-        "title": "뉴욕증시, 연준 의사록 공개 앞두고 혼조 출발… 나스닥 0.2% 상승",
-        "publisher": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2ZPek13YnVLVjE1MGNkY0J5TmpfeUVvZU42S1pUWDB3d1RJSXZwQnNRby1vS05wa1QxS1RYNXBiS0RZZko3WHY1Tlo3VG9DQWI3cXFJNUJ2TW81QjBFWEktazF5NUFENnlmZDFhS0xkSFZnb0FtYzctemRDMmVMY2hGZnhEQXBDUk1FNWx6dGZlQVRTZ0tzV3dhM3NUQdIBsgFBVV95cUxNVmVCOWMtMlM4cVJQZmJkcmFHTkJTV3g1NGhmdU5FTnVKWG5KYXdhejJyek8xVHlLSzRaWGRmSzMySVNOSzdMbnlRTGZ4dk5tdTcxRnVtWHRiSVZ3LW9FMHdpWW9pUHRVeHlUeFlWTkQ3WUdmRmJfUEJaUEdtTmQxVFQ3NjBHRzIwQm9meGNKYmg4T1hYNWdFUTFoSS1MWXNyRUNzakphM3JoUTc5Sm1iN2Z3?oc=5",
-        "published_at": "2026-12-30T14:59:00+00:00",
+        "title": "산타랠리 마이너스 전환, AI 시장에 또 악재가 터졌습니다.",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUtCaWs0VGVzN0xWZ1VDaXFxZ21VY2pLR0EydlZQV3lmdHN5bW0wY3RVM0Q4bUVsd2lDMG9sejA3bDhEZkxQWmRuZ05xTjk1VDRHdy0zX09JOTFJZ3dFdDlJcTJpVW9hWTRGUXFvOHhHOWJ6Y3RpRWQ2Nk5DeWFDNzhuU1dPeFlwS0w4?oc=5",
+        "published_at": "2026-12-30T23:17:00+00:00",
         "id": "stocks_us-7"
       }
     ],
     "bonds": [
       {
-        "title": "[오늘증시] 산타 랠리 실종된 뉴욕증시… AI·긴축 우려에 3일째 하락",
-        "publisher": "천지일보",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qd0pibFJyb0FrdGI5OXBfVWdZSk9GbG5LRS0zZ09iUGRwOXRuZ2xZblVTQjBiN0NDZFJLNXVJVFFjWnhoVFduLS01UXd0VndkVFNRV2RqdFN2RjA1MG9vNlBIcktWOVI2MXc?oc=5",
-        "published_at": "2026-12-30T21:55:00+00:00",
+        "title": "춘절 연휴를 앞둔 금 가격: 하락 압력이 있지만, 회복에 대한 기대감이 높아지고 있다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWh2YTZOeHpnZENGeGpwVkdlSUs1SzFZTVpzTkhLcGdicWNKbU5EYWlCUnYxcGw1dlk5RzdJVkVtSVY1TzBxNkRXZUVJOVFLNUIxdDJkWEVwdTdhc2IxY0xKbFhZSUtSUFZVLTRHVVFrdjJsckVLdHZYUHdXZWF3Z0UtMnFHemYzYTQyWHlMWjBaeTVMOWtDZ2t2Zmw?oc=5",
+        "published_at": "2026-12-31T02:16:57+00:00",
         "id": "bonds-0"
       },
       {
-        "title": "뉴욕｜국채금리 5% 돌파·연준 대기…뉴욕증시 보합",
-        "publisher": "OBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcmhWalFBZXpFdUhQenNFVTBCbWx4RmViYlBmaEd4bXl0dFNzendpZi14dDBCLWFGYjAyTG1CWTZwNUhzZ3VZUm9FdHRSX2oyOEFIdDN1S1hJTDVtdE9vR2JVdUdGRGg1bmc?oc=5",
-        "published_at": "2026-12-30T15:57:07+00:00",
+        "title": "연준 회의록 공개 이후 월가가 압박을 받으면서 금 가격이 5주 만에 최저치에 근접하며 하락했다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3ZId21aVTNISXpCYU9fck9zRENWZzR6Q1ZiNkVfOS1Mdml0WjZlMXVvUXQ5bzJHSF9fN3FRY0NDUVB5QWtKQmlTRGlxTTJSeEdfUjJidVZwMXZ0TEdGUXZCQUtHYWNScndhUzEwZkEwYllQSVc5c1FXcmNZcUlCRDdJR0cwc1kzdzFyT2o3VHFqcFFhbnAwSnZ5SGs?oc=5",
+        "published_at": "2026-12-31T01:09:46+00:00",
         "id": "bonds-1"
       },
       {
-        "title": "미 국채가 하락…FOMC 의사록 경계감",
-        "publisher": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVFhsMVJzOWN6VUZQM0dkS1NrSjAwMFIyXzRLczJGRGVjUFpxMlpic3JmVTlmekRkeWp6aGR0M0Zid0dkZUZWRUFjcmZVSnFRTWZiaUNuZjd6UTg3VGdXcE9WVlY1RTdYcEFGZ0lDbEE?oc=5",
-        "published_at": "2026-12-30T15:54:58+00:00",
+        "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
+        "publisher": "네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
+        "published_at": "2026-12-31T01:04:00+00:00",
         "id": "bonds-2"
       },
       {
-        "title": "새해 채권시장에 ‘미래대응기금’ 67조원 들어올 듯",
-        "publisher": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkFTRjVjWVFSUzNmSHpiR0RVZHdFSkhZY2pDb3hkbXhmMG02eUpNQVZxS3N2bTM0ZVJ4TzZQUlBDUjlCYmhLWXgtTThVdTgwazYzMTJ5RmhiVlMxelFzbG45bFlpOTdzWmItay1xUWxadkJlVldZdnpCWnh6cmVoYw?oc=5",
-        "published_at": "2026-12-30T15:35:00+00:00",
+        "title": "올해 마지막 거래일 국고채 금리 대체로 하락, 외인 선물 순매수 주도",
+        "publisher": "내외뉴스통신",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rQmtFM3JCV1ZoSnRIRHB0SXJveGJmdTRRdExRNVQ4Q2FyT240UFRoeXBzNjJiN2MtdGNRUWVQSzVUWUdCclVzSUFwdXRhckxYOExUbVdBeTNvbTNxMVN0WG0tcGQ1Y3JLdVFkeNIBcEFVX3lxTE9aamdRMkhpd04yTTZxT3BsOVIweHg1OEJGdENJRTNIdS1Md2J5c2pzSDNUWVpEaVRRSWRTWlU2WkhNVnhiUlFUT2ViQzhvWWlmYzNhUWZHR0NFeDV6aGFDSjFqMWpidURuaFpDTWdGUE0?oc=5",
+        "published_at": "2026-12-31T00:45:02+00:00",
         "id": "bonds-3"
       },
       {
-        "title": "오늘 캐나다 증시: 투자자들이 연준 회의록을 주시하는 가운데 TSX 선물 소폭 상승",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXREWVp3ZjQ0V3NUUWU3MDNja2U4a3J4bEZKZUJHd3F6OXNtdmd4Wjg5Z1ZMc2ZRUW9pX2luSWtOYW96QlI3b3lxZ0I1Rkh0TElZZVpKM3NsQzZ5UjhVX1Z3TEJIcGg2aHk3dTFIS05SZ0pQZ09sVGdBbER3ekFtV3lWRm5qcXctUzlNUHlXTHVLZFJfWC1zSFlISFfSAaIBQVVfeXFMTnhPekppNFpmU0hhYm11dTJ2a1A4ZWswQm5wbUZZSXFtQVozclhBc0NXYk1Xc0FjZ0t5ZndxaURWc0lHM0lFTzVMVHYyRUlDNHFTT1RvX0VfbUQycXk3azU2allIWGxsV1VINHdOMEY1Mnk0Z3dKYW5Qd0RKRkpWS0VuMk9lY2RheXhPb1otWXlJQmJzUmQ2eW5nQ0tfMlcycEhR?oc=5",
-        "published_at": "2026-12-30T13:12:29+00:00",
+        "title": "2026년 12월 31일 오늘의 은 가격: 은 가격은 연준의 신호에 따라 변동합니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEJqNlhRMTlKMzMySWpYVEp3Z0ZqNV81aEFQSnhoNkN4VXJqTS1uX05SQkh2b09NbWFUekJwR29pWFhHV1loLUNrc2lJdU1iSUM5cXlEYlRFWi1KMGFPblFFeFd3RzJDUnpCUmRXZkt0WTEyUUxwbldJWms1YkpfdTFDQUlpUEVVQzZtZ2JRd1U?oc=5",
+        "published_at": "2026-12-30T23:38:15+00:00",
         "id": "bonds-4"
       },
       {
-        "title": "30거래일만에 멈춘 CP91일물 금리 상승세, 전망은",
-        "publisher": "서플 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQ2dPUm9HeVlVczVmXzJnLVk2bk1FYlpPc21aR1p3UXpuTE93ZzBJbnNTY215bWlrb3NLV3hlV0tRc29sNDJDTkFBSGVpQXBxWFc3ZWVCMnh6OGp4?oc=5",
-        "published_at": "2026-12-30T08:40:04+00:00",
+        "title": "오늘(12월 31일) 금 가격: 두 차례 하락으로 2026년을 마감했습니다.",
+        "publisher": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzRUMTlUUjRmbnd1UVVmRmtQTExaWmxPQ1VxRzlNVnhmRmNoZTR2Nkh1MUZGemozQjREZ2hFSXFUbDhuQ2MwTklrS1RJYlA4UjI4dlBPZDJnc2wzMjlwQ1QtRzRxaDgtS0dSSlFaeTJBYUdDdk5mbk5GeU5qTUh1S2dhSQ?oc=5",
+        "published_at": "2026-12-30T23:23:51+00:00",
         "id": "bonds-5"
       },
       {
-        "title": "국고채 금리 소폭 하락…외국인 선물 매수에 연말 강세",
-        "publisher": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ua3NvbUdqZnJETnczaExoSGpUM0VhdGtwbVNXek1XWmVzX2Rpd2JETDhFV3FISzVRM08zb3pVN2RsQlRhSFZzVHE5UQ?oc=5",
-        "published_at": "2026-12-30T07:53:02+00:00",
+        "title": "뉴욕증시, 긴축·AI 수익성 우려에 사흘째 하락…다우 5만선 붕괴",
+        "publisher": "산경투데이",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55a2VMaXZNMnc2UDBUN0owNlZfUzQ0QVRFdF9lWlJZaDRjZ1Rld0ZJYklDbEc1VU5UNE44aGRkRWlIbFlIUmVaamxiUmNGT0t5Nl80V3dvMlh2UUZoSU4yQ1NUWEJTZUJEejF4Um1uV0rSAXRBVV95cUxPTE9QVFZDbnJxeTBqUlZiVURrZlZVVkg5YmxFTEEzMHZPMVJLQXlhZWNMTjV2dmxuZTRMT0dCSW5pZThDWGNaY2FZQ040eUZJdEtVXzJfZkpLOF9PaFY1UjktZzhYbmdxNnNSREdLMVJqTUlvUw?oc=5",
+        "published_at": "2026-12-30T23:05:02+00:00",
         "id": "bonds-6"
       },
       {
-        "title": "[오늘의금시세] KRX 금시세 1년 저점 근접…금값시세 하락 속 거래량 54% 증가, 국제금값 약세",
-        "publisher": "톱스타뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZjVwMGVNU05MVVF0TldDTXZQQzdJcHNUTWIzVHpWVnc1MHpmQnY1OWJ0VHdQTUVkN1N2TWs4Zkx1LXp6M0JrVUhTRFlUd1lvY3JscC1JNkYwRmppM2dYdG50NFFxYUpRMk5xelpyTGZqQQ?oc=5",
-        "published_at": "2026-12-30T07:14:13+00:00",
+        "title": "[오늘 증시 전망] '5,177 폐장' 연말 휴장일…매파적 FOMC 의사록·오늘 12월 CPI가 새해 첫 장 가른다",
+        "publisher": "톱뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XYldwSTdNOGMzYVd4RWFlckhYSkNKUkJTdHFubFNLWVFDckUzOUt4MEJ4M0FvV2pOUmtIcldZeU1IZXlKOTMyZ0FWdTFPT0hNbVpXbm95UGZvNU1vZXRkUFp0YUdVTkl4NTdoUmRYcw?oc=5",
+        "published_at": "2026-12-30T22:51:36+00:00",
         "id": "bonds-7"
       }
     ]
