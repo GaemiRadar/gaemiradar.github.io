@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2027-01-01T15:34:54.956424+09:00",
+  "generated_at": "2027-01-02T14:55:30.344154+09:00",
   "source_note": "국내·미국 주식 및 채권 뉴스 RSS 제목/요약 + FRED/Yahoo 시장지표 + FRED/한국은행 ECOS 경제지표(연결된 경우). 원문 전체 분석은 아닙니다.",
   "ai": {
     "status": "ok",
@@ -9,123 +9,122 @@
     "review_model": "gemini-3.5-flash",
     "review_status": "completed",
     "review_note": null,
-    "headline": "연말 증시 약세 마감과 유가·금리 변동성 속 새해 관망세",
-    "overview": "2026년 마지막 거래일 뉴욕증시와 코스피는 지정학적 우려와 고금리 부담 등으로 약세를 보이며 마감했습니다. 2027년 새해에는 유가·금리 추이, 연준 정책 및 증시 제도 개편 등이 주요 변수로 작용할 전망입니다.",
+    "headline": "새해 금융시장, 이란발 지정학적 리스크와 인플레이션 공포 속에 변동성 확대",
+    "overview": "국내외 증시는 유가 급등과 금리 인상 가능성 등 악재 속에 약세 및 관망세를 나타내고 있습니다. 채권 시장 역시 유가 상승에 따른 고금리 장기화 우려로 금리 상승 압력이 가중되며 채권 가격 하락 우려가 존재합니다.",
     "analysis": {
       "stocks_kr": {
-        "direction": "판단 유보",
+        "direction": "중립",
         "confidence": "낮음",
-        "horizon": "단기 (2027년 초)",
-        "summary": "코스피는 연말 약세를 보이며 5,100선대로 밀려났으나 코스닥은 상승세를 나타내는 등 혼조세를 보였습니다. 외국인 수급 복귀 여부와 새해 증시 제도 개편이 향후 반등의 주요 변수로 거론됩니다.",
+        "horizon": "단기 (1~2주)",
+        "summary": "코스피는 외국인 투매 진정 기대감과 수출 신기록 확인에도 불구하고 미국 긴축 가능성과 연초 대형 이벤트(CES, 삼성전자 실적)를 앞두고 관망세를 보이고 있습니다.",
         "bull_cases": [
-          "상장폐지 기준 개편, 코스닥 승강제, 배당 세제 손질 등 새해 증시 제도 개편 기대",
-          "AI 수익화 및 반도체 업종 중심의 실적 기대감"
+          "외국인 투매 진정 및 기관 매수세 유입 기대감",
+          "수출 1조 달러 달성 등 무역 펀더멘털 확인"
         ],
         "bear_cases": [
-          "코스피 연말 약세 마감 및 외국인 수급 유입 부진 우려",
-          "지정학적 리스크 등 외부 악재에 따른 투자심리 위축"
+          "미국 추가 긴축 가능성에 따른 자금 이탈 부담",
+          "반도체 업황 변수 및 코스피 변동성 우려"
         ],
         "watch": [
-          "코스피(5177.8pt) 및 코스닥(779.11pt) 지수 추이",
-          "외국인 수급 동향 및 배당 세제 개편 경과"
+          "삼성전자 4분기 잠정실적 발표",
+          "미국 고용지표 발표 및 CES 2027 일정"
         ],
         "citation_ids": [
           "stocks_kr-0",
-          "stocks_kr-1",
+          "stocks_kr-2",
           "stocks_kr-3"
         ]
       },
       "stocks_us": {
         "direction": "하락 우세",
         "confidence": "보통",
-        "horizon": "단기",
-        "summary": "뉴욕증시는 중동 지정학적 리스크, 고금리, 유가 상승 악재로 4거래일 연속 약세를 나타내며 한 해를 마감했습니다. 2026년 연간 지수는 상승을 기록했으나 단기 변동성에 대한 경계감은 높아진 상황입니다.",
+        "horizon": "단기 (1~2주)",
+        "summary": "뉴욕증시는 이란 공습 관련 지리적 불안과 구리·유가 상승, 미국 연방기금금리와 국채금리 부담 속에 거래일 막판 약세를 나타냈습니다.",
         "bull_cases": [
-          "S&P500 지수의 2026년 연간 6.14% 상승 등 주요 지수의 장기 성과",
-          "연준 정책 및 새해 지수 목표치에 대한 월가의 기대감"
+          "S&P 500 및 나스닥의 연간 플러스 성과 유지",
+          "미국 11월 실업률 4.0% 등 고용 지표 관측"
         ],
         "bear_cases": [
-          "중동 리스크 및 유가 급등, 고금리 장기화 우려",
-          "나스닥 및 S&P500 지수의 4거래일 연속 하락 마감"
+          "이란 관련 지정학적 리스크 및 관세 공포",
+          "국채 금리 급등 및 고유가로 인한 인플레이션 재발 우려"
         ],
         "watch": [
-          "S&P 500(7331.44pt), 나스닥(24493.17pt) 및 VIX 지수(16.82)",
-          "미국 11월 CPI(전년동월비 3.677%) 및 근원 PCE(전년동월비 3.413%)"
+          "미국 비농업 고용보고서 발표",
+          "국제유가 및 국채금리 추이"
         ],
         "citation_ids": [
-          "stocks_us-3",
+          "stocks_us-2",
           "stocks_us-4",
-          "stocks_us-5"
+          "stocks_us-7"
         ]
       },
       "bonds": {
         "direction": "하락 우세",
         "confidence": "보통",
-        "horizon": "단기",
-        "summary": "지정학적 리스크와 유가 급등 우려로 미 국채금리가 상승 압력을 받으면서 고정금리 채권 가격에는 하락 요인으로 작용하고 있습니다. 금리와 고정금리 채권 가격은 통상 반대로 움직이므로 금리 상승 시 채권 시장은 약세를 나타냅니다.",
+        "horizon": "단기 (1~2주)",
+        "summary": "유가 급등과 연준의 금리 추가 인상 시나리오가 부각되면서 금리 상승 압력이 커지고 있으며, 금리 상승 시 고정금리 채권 가격은 하락 압력을 받게 됩니다.",
         "bull_cases": [
-          "미국 10년물(5.06%) 및 2년물(4.83%) 국채금리의 전일 대비 소폭 하락 관측",
-          "원/달러 환율 하락세 보도에 따른 외환 시장 안정 요인"
+          "미국 10년물 및 2년물 국채 금리의 일시적 소폭 하락 관측"
         ],
         "bear_cases": [
-          "이란 관련 지정학적 리스크 및 유가 급등에 따른 미 국채금리 5.2% 급등 보도",
-          "국채금리 상승으로 인한 고정금리 채권 가격 하락 압력"
+          "이란 공습발 유가 급등에 따른 인플레이션 장기화 우려",
+          "연준 금리 인상 시나리오 부상으로 인한 채권 가격 하락 우려"
         ],
         "watch": [
-          "미국 국채 10년물 및 2년물 금리 동향",
-          "연준 의사록 발표 및 금리 인상 확률 변화"
+          "연준 통화정책 향방 및 금리 인상 확률 변화",
+          "국제유가 및 원자재 가격 동향"
         ],
         "citation_ids": [
           "bonds-1",
-          "bonds-6",
-          "bonds-7"
+          "bonds-2",
+          "bonds-6"
         ]
       }
     },
     "stock_insights": {
       "KR": [
         {
-          "symbol": "005930",
-          "signal": "부정 이슈",
-          "summary": "주가 약세 속에 경영진의 지분 매도 공시가 전해졌습니다.",
-          "citation_ids": [
-            "sn-kr-005930-0",
-            "sn-kr-005930-2"
-          ]
-        },
-        {
           "symbol": "035420",
-          "signal": "부정 이슈",
-          "summary": "두나무와의 기업결합 불허 판정 및 지분 가치 감소 우려가 제기되었습니다.",
+          "signal": "혼재",
+          "summary": "두나무와의 결합 불허 판정 후 전략적 제휴 가능성이 언급되는 가운데 AI 팩토리를 통한 반등 모멘텀이 제시되고 있습니다.",
           "citation_ids": [
             "sn-kr-035420-0",
             "sn-kr-035420-1"
           ]
         },
         {
-          "symbol": "068270",
-          "signal": "혼재",
-          "summary": "2026년 주가 상승률 상위권에 오른 한편 임원의 지분 매매 현황이 공시되었습니다.",
-          "citation_ids": [
-            "sn-kr-068270-1",
-            "sn-kr-068270-2"
-          ]
-        },
-        {
           "symbol": "000660",
-          "signal": "부정 이슈",
-          "summary": "일본 공장 관련 답변 기한 연장 공시와 주가 회복 필요성이 함께 거론되었습니다.",
+          "signal": "혼재",
+          "summary": "주당 2만 원 배당금 지급 등 주주환원 정책이 관심을 끌고 있으나 지리적 리스크 여파로 오프시즌 주식 선물 거래에서 가격 조정을 받았습니다.",
           "citation_ids": [
             "sn-kr-000660-0",
             "sn-kr-000660-1"
           ]
         },
         {
-          "symbol": "005380",
+          "symbol": "005930",
           "signal": "긍정 이슈",
-          "summary": "미래 기술 테스트베드 법인장 인사 발표와 함께 거래일 주가가 소폭 상승했습니다.",
+          "summary": "4분기 잠정실적 발표와 CES 일정을 앞두고 있으며 절세 계좌 관련 혜택 논의가 이루어지고 있습니다.",
           "citation_ids": [
-            "sn-kr-005380-1",
+            "sn-kr-005930-0",
+            "sn-kr-005930-2"
+          ]
+        },
+        {
+          "symbol": "068270",
+          "signal": "긍정 이슈",
+          "summary": "스테키마의 국내 허가 획득 소식과 함께 실적 성장 전망이 나오며 증시에서 상승세로 거래를 마감했습니다.",
+          "citation_ids": [
+            "sn-kr-068270-0",
+            "sn-kr-068270-1"
+          ]
+        },
+        {
+          "symbol": "005380",
+          "signal": "혼재",
+          "summary": "국내생산세액공제 시행에 따른 혜택 기대가 존재하나 영업이익 전망치 하향 조정 우려가 공존하고 있습니다.",
+          "citation_ids": [
+            "sn-kr-005380-0",
             "sn-kr-005380-2"
           ]
         }
@@ -134,46 +133,46 @@
         {
           "symbol": "AAPL",
           "signal": "긍정 이슈",
-          "summary": "빅테크 기업 중 연간 24% 상승하며 상대적으로 우수한 성과를 거두었습니다.",
+          "summary": "85억 달러 규모의 메모리 공급망을 확보했으며 2026년 빅테크 주요 종목 중 상대적으로 높은 주가 상승률을 기록했습니다.",
           "citation_ids": [
-            "sn-us-AAPL-1",
-            "sn-us-AAPL-2"
+            "sn-us-AAPL-0",
+            "sn-us-AAPL-1"
           ]
         },
         {
           "symbol": "NVDA",
           "signal": "혼재",
-          "summary": "지난해 주가가 27.7% 하락했으나 월가에서는 반등에 대한 기대감이 지속되고 있습니다.",
+          "summary": "10-Q 보고서 제출 지연과 연간 주가 조정이 지적되었으나 월가 일각에서는 목표주가를 상향하며 긍정적 시각을 유지했습니다.",
           "citation_ids": [
             "sn-us-NVDA-0",
             "sn-us-NVDA-2"
           ]
         },
         {
+          "symbol": "AMZN",
+          "signal": "혼재",
+          "summary": "AWS 매출 성장 기대에도 불구하고 설비투자 부담과 주요 펀드의 지분 매도 소식이 전해졌습니다.",
+          "citation_ids": [
+            "sn-us-AMZN-1",
+            "sn-us-AMZN-2"
+          ]
+        },
+        {
           "symbol": "TSLA",
-          "signal": "부정 이슈",
-          "summary": "3분기 순이익 급감 및 높은 밸류에이션 부담으로 연간 주가 하락 우려가 제기되었습니다.",
+          "signal": "혼재",
+          "summary": "신차 인도량 증가에 대한 기대감이 이어지고 있으나 연간 주가 실적 측면에서는 약세를 면치 못했습니다.",
           "citation_ids": [
             "sn-us-TSLA-0",
             "sn-us-TSLA-1"
           ]
         },
         {
-          "symbol": "GOOGL",
-          "signal": "혼재",
-          "summary": "제미나이 AI 코드 유출 공시 이슈와 기술력 평가가 공존하고 있습니다.",
-          "citation_ids": [
-            "sn-us-GOOGL-0",
-            "sn-us-GOOGL-1"
-          ]
-        },
-        {
           "symbol": "AMD",
           "signal": "혼재",
-          "summary": "AI 반도체 성장에 대한 기대에도 불구하고 3거래일 연속 하락 마감했습니다.",
+          "summary": "2026년 고성장에 힘입어 큰 폭의 연간 주가 상승을 이뤄냈으나 연말 마지막 거래일에는 3거래일 연속 하락으로 마감했습니다.",
           "citation_ids": [
-            "sn-us-AMD-0",
-            "sn-us-AMD-1"
+            "sn-us-AMD-1",
+            "sn-us-AMD-2"
           ]
         }
       ]
@@ -264,10 +263,10 @@
           "value": 5177.8
         }
       ],
-      "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "data_status": "delayed",
+      "lag_business_days": 2,
       "price_type": "daily_observation",
-      "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
+      "freshness_note": "예상 관측일보다 약 2평일 이전 자료입니다. 원본 기준일을 확인하세요."
     },
     {
       "id": "KOSDAQ",
@@ -353,10 +352,10 @@
           "value": 779.11
         }
       ],
-      "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "data_status": "delayed",
+      "lag_business_days": 2,
       "price_type": "daily_observation",
-      "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
+      "freshness_note": "예상 관측일보다 약 2평일 이전 자료입니다. 원본 기준일을 확인하세요."
     },
     {
       "id": "SP500",
@@ -442,10 +441,10 @@
           "value": 7331.44
         }
       ],
-      "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "data_status": "delayed",
+      "lag_business_days": 2,
       "price_type": "daily_observation",
-      "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
+      "freshness_note": "예상 관측일보다 약 2평일 이전 자료입니다. 원본 기준일을 확인하세요."
     },
     {
       "id": "NASDAQCOM",
@@ -532,7 +531,7 @@
         }
       ],
       "data_status": "current_or_provider_lag",
-      "lag_business_days": 0,
+      "lag_business_days": 1,
       "price_type": "daily_observation",
       "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
     },
@@ -621,7 +620,7 @@
         }
       ],
       "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "lag_business_days": 2,
       "price_type": "daily_observation",
       "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
     },
@@ -710,7 +709,7 @@
         }
       ],
       "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "lag_business_days": 2,
       "price_type": "daily_observation",
       "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
     },
@@ -814,23 +813,24 @@
           "value": 16.82
         }
       ],
-      "data_status": "current_or_provider_lag",
-      "lag_business_days": 1,
+      "data_status": "delayed",
+      "lag_business_days": 2,
       "price_type": "daily_observation",
-      "freshness_note": "최근 관측값입니다. 실시간 시세가 아니라 제공처 발표 자료입니다."
+      "freshness_note": "예상 관측일보다 약 2평일 이전 자료입니다. 원본 기준일을 확인하세요."
     }
   ],
   "market_quality": {
     "current": [
+      "NASDAQCOM",
+      "DGS10",
+      "DGS2"
+    ],
+    "delayed": [
       "KOSPI",
       "KOSDAQ",
       "SP500",
-      "NASDAQCOM",
-      "DGS10",
-      "DGS2",
       "VIXCLS"
     ],
-    "delayed": [],
     "missing": [
       "DEXKOUS"
     ],
@@ -960,7 +960,7 @@
           "measurement": "level",
           "value": 4.25,
           "previous_value": 4.25,
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "status": "ok",
           "source": "FRED / Federal Reserve Bank of St. Louis",
           "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -973,94 +973,126 @@
   "news": {
     "stocks_kr": [
       {
-        "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
-        "publisher": "매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BU2FwdkpReHAtZEV1Q1dQcWNCMkwzNXlDNmlGTzB0a0dkbGptSTBfZFdIQmZ5a1h4blZGb1hwYkpRbTFpN2x0bURnYUZGempneWc?oc=5",
-        "published_at": "2027-01-01T05:08:15+00:00",
-        "summary": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까 &nbsp;&nbsp; 매일경제 마켓",
+        "title": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\"",
+        "publisher": "조세일보",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11VE11c1hzSjZjemN1WV9wSVh5eWtCbG9YalFYRU8tU1lfd2NLRGRjaFlRZDd6dklwN200anpWNVpscGN5aG1DU1ZoUEIzOGx5LUM5bllYNDBiRFRFck1ramU0UHRXVjhfRlVvZkZ0T3dpUDdP?oc=5",
+        "published_at": "2027-01-02T01:58:05+00:00",
+        "summary": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 기대\" &nbsp;&nbsp; 조세일보",
         "id": "stocks_kr-0"
       },
       {
-        "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·반도체가 승부처",
-        "publisher": "https://www.moneystorm.kr/",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MRUN2amZTQll5QTBDUGpVUmQ2QVZCUWdFZ0llUFg0SlVMOVJEeVNGUV9BZ0VqODNHUEpqXzFaRVdtZWVNVFA0NzBhUEJ2MEozQnRXeG1tSnh6MjlDTFRaYnFCb0ctYjdQUlVR?oc=5",
-        "published_at": "2027-01-01T01:53:20+00:00",
-        "summary": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·반도체가 승부처 &nbsp;&nbsp; https://www.moneystorm.kr/",
+        "title": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증시해설서]",
+        "publisher": "더스쿠프",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NzdmMVZCa0IwbU9ySUpkOW9odTlMWDd2WkVGVGROWTdSa2I3MDVCVWd6STE5cl9XUFdna1dkTVdkbU85a05BZ29UT0RuSmFZRFpkcFpKbVMzeDNXQ05Xa3NxWC1lODJzdUdqNkl3?oc=5",
+        "published_at": "2027-01-02T00:58:58+00:00",
+        "summary": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증시해설서] &nbsp;&nbsp; 더스쿠프",
         "id": "stocks_kr-1"
       },
       {
-        "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측",
-        "publisher": "매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOUtNSS0tVk1QVUI1bnFndVk4SjJoVS1FdmhqU3lmdjBBMUExUkpsX09mekVpNDdSbkMxVUhkZ0lpVGtGanQxbGRNTFpZQ3NTbkE?oc=5",
-        "published_at": "2026-12-31T22:44:54+00:00",
-        "summary": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측 &nbsp;&nbsp; 매일경제",
+        "title": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대",
+        "publisher": "톱뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTmxiN0N0aTJoUTJuU1JfNVRXelhzQ0xyRU0tSktwd0xrb0dZbWwxNFVsWHRhVXVOSFFTeVdud1BPbEUtenZ4d3ZWTzZ3SjVkNnpwMjhHM2NoZUNQMDFGTkdHLWlWRVFFbjBuTmY1TQ?oc=5",
+        "published_at": "2027-01-01T23:58:11+00:00",
+        "summary": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대 &nbsp;&nbsp; 톱뉴스",
         "id": "stocks_kr-2"
       },
       {
-        "title": "새해 달라지는 증시 룰… 상폐 기준 개편·코스닥 승강제·배당 세제 손질",
-        "publisher": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXJDb0Mtbng2QmY4SUQ1V2FIWE1mOGJUb3AtMmxiQlJrXzQ5MDJQc3dFSklBdjRQTGNyb09rMTRod1ViaHA2c1NaMkZjdnRmQnJMby1remtmOV9QQWYzd1VucTdDUWhPMC1SSm5UU3pEcVJHLW5TcHQ4aDZlYUpldjdhbVppbWhP0gGcAUFVX3lxTE85QXIzVFJlQTFvYkhEMmoxTGhsVDFxN0dEa3pQQjhyelp3a0N0VzFWbHNIVHlKTjRHRzhTNXBSSURVTHZ1ZHdoNloyMlRQeXYtc2sxeWNWSTBXZk95eWNVX0VuRzI0ZDFlTmMzRFhrODM2MUVnNlA5a3lBQlRjbldTSXBRT19HTjNIdWpnbUowaS1MMFNFMFY5RFFWVg?oc=5",
-        "published_at": "2026-12-31T22:07:00+00:00",
-        "summary": "새해 달라지는 증시 룰… 상폐 기준 개편·코스닥 승강제·배당 세제 손질 &nbsp;&nbsp; Chosunbiz",
+        "title": "[주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수 주목",
+        "publisher": "아주경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdGdTUk0yMXM3bk1jY21xQ0JtVC1ybXFTNWJZLTF4QjluQzI4UlFYQjg5Yjd3UGNhdWpqLTRYdnBvSS02TkRwNncyTU9Ha3U2c3NpTjRzLUp4Zw?oc=5",
+        "published_at": "2027-01-01T21:00:00+00:00",
+        "summary": "[주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수 주목 &nbsp;&nbsp; 아주경제",
         "id": "stocks_kr-3"
       },
       {
-        "title": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까…NH證 목표치 9200",
-        "publisher": "뉴시안",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jaXJvbm82QVV6NEVablZzNmc4Z3l5c1AwSmExOFBFOVNyaGpkNDNzTk1zam1JTmY2SjlMdHNoNnVuQlZiQ0RYb3NtS1ZocHVRR1FjX1JCWmpnY01ZYVVScm1fRUZIUkxmamJOZA?oc=5",
-        "published_at": "2026-12-31T21:45:51+00:00",
-        "summary": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까…NH證 목표치 9200 &nbsp;&nbsp; 뉴시안",
+        "title": "'1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은",
+        "publisher": "노컷뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02VEpnTVgzYXptc1YxYUU2RjZmZDV1ZWpXZy16N3hqNldaWmMxVEc4MjRCS3M5bjl2aFBMT1JjZEMwWW1ISFpONmdvSU1wOGx5LXc?oc=5",
+        "published_at": "2027-01-01T20:00:00+00:00",
+        "summary": "'1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은 &nbsp;&nbsp; 노컷뉴스",
         "id": "stocks_kr-4"
       },
       {
-        "title": "삼성바이오로직스, AI·반도체 악재에도 승승장구[종목e슈]",
-        "publisher": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlZ3X2hvaUd4RTFRbGpfS3E1VE44Mm5JSlFZWnNzV1ZjdTIyc0g0VmhUdGd0Umh5VzhxcmFjdmJEejM2eVhhSG9XU3l3bjBuT1NNNk5UQ3Q5X0lYUHU5cXhFVEFRM2NuNi1lSDZkWHA3eWNlUGd1V2tjTnRkNk9DMA?oc=5",
-        "published_at": "2026-12-31T21:00:06+00:00",
-        "summary": "삼성바이오로직스, AI·반도체 악재에도 승승장구[종목e슈] &nbsp;&nbsp; 이데일리",
+        "title": "2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000",
+        "publisher": "전남일보|진일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCaTVkXy1kNXBnWFNxbVBCVzU0OUV6cjZia1JzelhVREJ1TG5aOWNoRU9QZ2JzWUNDZFhZZVhLWFVUSDZwY1NOTXZuOWZWb3gteDFPVENkMGJFd3hYb2pyRWtIODNpZUU1WGh0a2VvWQ?oc=5",
+        "published_at": "2027-01-01T16:00:00+00:00",
+        "summary": "2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000 &nbsp;&nbsp; 전남일보|진일보",
         "id": "stocks_kr-5"
       },
       {
-        "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수",
-        "publisher": "데일리25",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weC1sTC1tUVNDMkNuQW4zNnBhYkZtZ1hZUXdYdFRRd1NlZkZkcUFqbVhMaldibHdMTUQxTkVWQXJQX2M4R284YnE5dkYyS1RUR2EwQ2pfS3VaUjNfelNNSFdpV1ktcTQyLVBxRTVB?oc=5",
-        "published_at": "2026-12-31T20:07:59+00:00",
-        "summary": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수 &nbsp;&nbsp; 데일리25",
+        "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까",
+        "publisher": "강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5",
+        "published_at": "2027-01-01T12:58:21+00:00",
+        "summary": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 &nbsp;&nbsp; 강릉뉴스",
         "id": "stocks_kr-6"
       },
       {
-        "title": "[피플H] ①3500억 굴리는 PB의 2027년 증시 전망은?",
-        "publisher": "한스경제",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRXRjQjRRTDRQUnpwZnFuanJWV0hHTDF1amh3S2ZaaWlabE5NRUFva2UwZFJfS3FBQXIwcFZFVWgzd1h0LWV1WGFGckZ0aTdia2JsTmFidWt5Q3BFX0w1anVVdkx5LUJ3QzNmUkx1WdIBb0FVX3lxTE4tRXRjQjRRTDRQUnpwZnFuanJWV0hHTDF1amh3S2ZaaWlabE5NRUFva2UwZFJfS3FBQXIwcFZFVWgzd1h0LWV1WGFGckZ0aTdia2JsTmFidWt5Q3BFX0w1anVVdkx5LUJ3QzNmUkx1WQ?oc=5",
-        "published_at": "2026-12-31T14:18:23+00:00",
-        "summary": "[피플H] ①3500억 굴리는 PB의 2027년 증시 전망은? &nbsp;&nbsp; 한스경제",
+        "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
+        "publisher": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN2JUVlFidU8yZGRXcER5U09HYzNReHlxblFOaVUxWDkycHZDOFAyNUpHRGdnRHRqVWxyVmd5ejA1WlVvUmxrME45RG1uUGJQQ3dXUS1oSEdMZ2NqdElCYXJSMFhWaE0?oc=5",
+        "published_at": "2027-01-01T10:47:00+00:00",
+        "summary": "9천피 다시 갈까…반도체·금리가 가를 새해 증시 &nbsp;&nbsp; 연합뉴스TV",
         "id": "stocks_kr-7"
       },
       {
-        "title": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까",
-        "publisher": "데일리25",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4XzFJNFZISUdybEd5ZGxFdlZRb2g1Z0pId1VOT1RleWVaT19hbTNCeHhKWmpEZFQ0dGxBbVFfcW9TaHcwbktnemhnM3ZITlJDRXNJN3dxR2dNZmctUDhUWXI3ZmNCWnk1MHhGNVpB?oc=5",
-        "published_at": "2026-12-31T09:00:00+00:00",
-        "summary": "[2027 증시 대전망⑤] 코스피서 262조원 팔아치운 외국인…새해에는 돌아올까 &nbsp;&nbsp; 데일리25",
+        "title": "미국 반도체지수 1.60% 하락…국내 반도체·전력기기 보유자, 4일 개장 전 수급 확인을",
+        "publisher": "https://www.newscenterkorea.com/",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTHNabkh0S2ktYzZuU1dpX0F6Nkt1azcyWDBHRlM5N2VGTlliMWRWZU5DSzgtajJvU0FjWldMZTJlRndQT2V0UzFZekV2UWtRSE82STNsT3hnU3V2a2VqTzFYTHJ4R3V6MVdFeWlqN2k4QQ?oc=5",
+        "published_at": "2027-01-01T07:08:25+00:00",
+        "summary": "미국 반도체지수 1.60% 하락…국내 반도체·전력기기 보유자, 4일 개장 전 수급 확인을 &nbsp;&nbsp; https://www.newscenterkorea.com/",
         "id": "stocks_kr-8"
       },
       {
-        "title": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
-        "publisher": "핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BVm5OV3owbEV0c1FKMG5lRW5UUHFuQUU3eHRFa1lyUDBpcEJGcDNwenV4T29jUUpHNUxaV0hNUzJWUHl4bUdLX3k4NXJ2ZVU4NFI3OTZKM3FZNFFfSm5BUTV6MldIeEdCUEV3MDBsZTBOVEU?oc=5",
-        "published_at": "2026-12-31T06:40:00+00:00",
-        "summary": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라 &nbsp;&nbsp; 핀포인트뉴스",
+        "title": "2027년 달라지는 국내 자본시장…상폐 기준 개편·코스닥 승강제·배당 세제 확대",
+        "publisher": "서울STV뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYU1TT0wtNU1lNVA1S1NHczVOdjlibHZ1SklYZ1R5RTFfRF9IMDJEa0dYdi1QX3BtNXRQZnBjS2JNWnhnd0VlVjU4M2Y5YmQ4UUdUcGstb1ZnNnJJT1cyWnpqVHhiVzg?oc=5",
+        "published_at": "2027-01-01T07:05:57+00:00",
+        "summary": "2027년 달라지는 국내 자본시장…상폐 기준 개편·코스닥 승강제·배당 세제 확대 &nbsp;&nbsp; 서울STV뉴스",
         "id": "stocks_kr-9"
       }
     ],
     "stocks_us": [
+      {
+        "title": "[뉴욕증시 주간전망] 고용지표·금리 인상·국제유가 주목",
+        "publisher": "더페어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pOFJydTJrbVF6bnljTDBrb2M4RHJObnZyUXY5Ry1qNEd3Vmt3eEpHVF8zcUpzVWNHUU9UTk40SFF1TkpadE5rMERtZWIzODE4YmdPbi1ROWZGM3J1YV81ckxjYVktdjF0TmUtbzZKMlXSAXRBVV95cUxOMy1TTXo4a09MeGhJa000RmtIbTBacmdXbnBXOUhmcDJFSGNXMm9NeFdDTWhLUHZHdWZTaVdJM3ZFTkQxcHNDamNsVFV1c1lhdWc3R3dRUEVWd1MtLTBwenJRZEZqakhBNmd3LW1QZXVHNHFrLQ?oc=5",
+        "published_at": "2027-01-01T15:00:00+00:00",
+        "summary": "[뉴욕증시 주간전망] 고용지표·금리 인상·국제유가 주목 &nbsp;&nbsp; 더페어",
+        "id": "stocks_us-0"
+      },
+      {
+        "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GZDlWTlNFQmdUcVdVUTNadGl4Si1naWxPbnhKTy1HZUpQaFRBakIzdDFVc01kWThDM2xGRnhnT3FsYTU3Z1lkSC04VnMzbk82UjB0aURpbGFHQQ?oc=5",
+        "published_at": "2027-01-01T08:24:23+00:00",
+        "summary": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락 &nbsp;&nbsp; 한국경제",
+        "id": "stocks_us-1"
+      },
+      {
+        "title": "뉴욕증시, 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고’",
+        "publisher": "M이코노미뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBURTBwV0RTM1AyWjZldVh2WmNTZENfR1dRSmhBa1BURmNjUE5id2JYX0c1NkZYcjZrRlFwYnhGbGRRcm9wb01WRjA2T3JRRENWNTF6b3VOd2lNbVNpcHAzUlc0Rzg5N1E?oc=5",
+        "published_at": "2027-01-01T04:33:57+00:00",
+        "summary": "뉴욕증시, 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고’ &nbsp;&nbsp; M이코노미뉴스",
+        "id": "stocks_us-2"
+      },
       {
         "title": "[마켓펄스] ‘산타랠리 없었다’···뉴욕증시 2026년 거래 마감",
         "publisher": "투데이신문",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xWTRVWHN0MlplbUgtZVF1M0FnNFphQllFV0JxYmhtRlkzdTIzakJiREVYeWJNNGtXMld0YThFZEpQcEdyUUdyZnJDeUx0UnJIMS1fY0RveW94QlZyMzBqMGVHNjAyNk1wRnpV0gFvQVVfeXFMTXZ6TjhoaXNfUnhLV1RJa3B6eC1XWlFRNjF1RWNqRl8yWkZFNUdTVExtVzlqdzFUVExkVVFqcnVhMW9yZHdqUVQ3d2J2MnU5T3JGWXNyOVhyeGd1aFlOamRyQ21Ed3ZGSlppSjJ1SGpF?oc=5",
         "published_at": "2027-01-01T03:54:29+00:00",
         "summary": "[마켓펄스] ‘산타랠리 없었다’···뉴욕증시 2026년 거래 마감 &nbsp;&nbsp; 투데이신문",
-        "id": "stocks_us-0"
+        "id": "stocks_us-3"
+      },
+      {
+        "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관세·국채금리 5.2%↑",
+        "publisher": "메가경제",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNid9IBckFVX3lxTE5ZaTduZENNQzdNSGQzenhsVXpLbnZod1BjZkVRWl9sRnJBY0o3VzEwOElucUo2YVZiMU05dzY0cHdPM1pCbm9fVnhHWFVTYjZiel9PTHVmeEZ3VmpLUVpZWExOVk9NNDBIMk1VeC1EdGNidw?oc=5",
+        "published_at": "2027-01-01T02:56:34+00:00",
+        "summary": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관세·국채금리 5.2%↑ &nbsp;&nbsp; 메가경제",
+        "id": "stocks_us-4"
       },
       {
         "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
@@ -1068,7 +1100,7 @@
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
         "published_at": "2027-01-01T01:10:00+00:00",
         "summary": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시 &nbsp;&nbsp; 자본시장뉴스",
-        "id": "stocks_us-1"
+        "id": "stocks_us-5"
       },
       {
         "title": "S&P500 6.14%, 나스닥 5.38% 상승.",
@@ -1076,7 +1108,7 @@
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3dmNWFvWWdUeTFNeGw0SWZzRW05akh2N0FDRk05S1BSNXB6NTdrZ19yb1VtVVF1MEtTMnBNMlJrQU5hNFZTc1NDZ0FvNEw4M095LWx0OFRUV2VIM3JNU3FwczlPZW9aeVY1T2laRmQzWWZpaXltbHBRSmFKSHJhblk1aw?oc=5",
         "published_at": "2027-01-01T00:31:00+00:00",
         "summary": "S&P500 6.14%, 나스닥 5.38% 상승. &nbsp;&nbsp; 네이버 프리미엄콘텐츠",
-        "id": "stocks_us-2"
+        "id": "stocks_us-6"
       },
       {
         "title": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓",
@@ -1084,7 +1116,7 @@
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDV3RES0hRakc1YW9hWkxwY2FUNlpXMm41UGNreHNlVUpBODBSSHVLeHVneUFrZS1abzVSU3JQUTZPUUZ1MlFmdzA2aXhJWTZLZkFlSHJVMDdlUlEwLUhIS1Y0MmFNNno1?oc=5",
         "published_at": "2027-01-01T00:22:00+00:00",
         "summary": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓 &nbsp;&nbsp; 자본시장뉴스",
-        "id": "stocks_us-3"
+        "id": "stocks_us-7"
       },
       {
         "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감",
@@ -1092,128 +1124,96 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wcUFBNFJDZERyVEQzNjFXai1jZUQwWmtraDAxanpfc0p2OU9nZzJMbkloWE5YNk1JVmRma3NCaDUwZldRSnlHeU5TbG4yQUFlSnpHbjRTY2pSTjlCM0NIbGVFSkQzUUY0WENRUnVRdlrSAXRBVV95cUxQMVM3TDdfdEZEZXZFZ3U5SVIyYm1HMmtucExnbnA2TU03bnRrM3F2N0N3WWFuNDc5UWUxMENXbjBVN1hKaDEweGp3RWpiN2hXdEpPUDk3ZktoUFVoVExiVGhpTmZiVDI0RzlERlpyUHpOb3AyVA?oc=5",
         "published_at": "2027-01-01T00:08:25+00:00",
         "summary": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감 &nbsp;&nbsp; 산경투데이",
-        "id": "stocks_us-4"
-      },
-      {
-        "title": "S&P500, 2026년 마지막 거래일 0.90% 하락… 연간으로는 6.14% 상승 마감",
-        "publisher": "CEO Economy",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NOV9CR2tBSm1RMWZXQ1ZSNjI0S0VHU0htSkVjOEdLT0NibHB2V0lldTJzbVgwclQzUEZPSHd5SWNac21GWTA2aWRBSEFrNHZVSjVCZ0l3TFZNcVN5cFYyOHpuLXFPTldVNDByVVBWaw?oc=5",
-        "published_at": "2027-01-01T00:01:33+00:00",
-        "summary": "S&P500, 2026년 마지막 거래일 0.90% 하락… 연간으로는 6.14% 상승 마감 &nbsp;&nbsp; CEO Economy",
-        "id": "stocks_us-5"
-      },
-      {
-        "title": "[미국증시] 1월 1일 미국주식 휴장일, 왜?…한국 주식시장도 문 닫는다",
-        "publisher": "CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80Z2p3V0RBQnk2b0xJbnZ0N1ZlempjLUlpY1NmOHBjZi05M25SVFdkWkxBdzg2U1RPS19DSnZrV1VlSmQtT0dKT0VkTkVrcWFhM3RPTG0xNVRpa05UVDNZU25OYUtiVWcw?oc=5",
-        "published_at": "2027-01-01T00:00:00+00:00",
-        "summary": "[미국증시] 1월 1일 미국주식 휴장일, 왜?…한국 주식시장도 문 닫는다 &nbsp;&nbsp; CBC뉴스",
-        "id": "stocks_us-6"
-      },
-      {
-        "title": "나스닥, 4거래일 하락하며 한 해 마감… 빛바랜 산타 랠리",
-        "publisher": "IT조선",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX2F1OG14NmRKOWxPbFBUZUR1YkZKdERuMXhjVi1PWnY1M2Ryd2tjd1JLbjhKN3lDdmlfb29uX1UzTWxyRWNQdFR5dFpraE53dTl2TGVnak5vOG4zbkw1Y1lZbjUtQmVoYWFDeW5QNXTSAXRBVV95cUxQVndPQTNBd3pEakFGWWRKNjlYdVZveWFtNmw1UXU1S3paczhrbkpCbFQ1akJkT21VR1ZZUGRBMDlBQWRER1Z6NmMwNFMzSThkSVdpenpmU29taDJDUWMtRU9kVE1pTFNvTzZGYkdDT2RhUmNUdA?oc=5",
-        "published_at": "2026-12-31T23:57:02+00:00",
-        "summary": "나스닥, 4거래일 하락하며 한 해 마감… 빛바랜 산타 랠리 &nbsp;&nbsp; IT조선",
-        "id": "stocks_us-7"
-      },
-      {
-        "title": "뉴욕증시,이란 공습 우려에 유가 급등…나흘째 하락",
-        "publisher": "스페셜경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DTDZWbW5xYVNWTWtnU2JEbkJOMG5TZ3JYMFpLSzlMNC1EaFBIWnhVMUdzY044YndkV3FYcUFsb3RPVXBYMW5OQVdTRGp2Y2xuRUNjUkhtXzVsallUQUlPUVZpMUZOZ3l1dWJNSA?oc=5",
-        "published_at": "2026-12-31T23:54:10+00:00",
-        "summary": "뉴욕증시,이란 공습 우려에 유가 급등…나흘째 하락 &nbsp;&nbsp; 스페셜경제",
         "id": "stocks_us-8"
       },
       {
-        "title": "뉴욕증시, 연말 산타랠리 실종…3대 지수 나흘 연속 하락",
-        "publisher": "서울경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kNDFiVjJJZnFTR2VaVFByVFJHZVp3c3BSV284RWlrY2g0OUI3LS1BbWp0Wi1fZjNNbVZyTlEtSjhuSGlrZjItcmFfcXRZcVZtVWxUdklLN3h3NDA1NEw2cl85Zzc?oc=5",
-        "published_at": "2026-12-31T23:23:48+00:00",
-        "summary": "뉴욕증시, 연말 산타랠리 실종…3대 지수 나흘 연속 하락 &nbsp;&nbsp; 서울경제TV",
+        "title": "뉴욕증시, 산타랠리 없이 폐장…빅테크 독주도 제동",
+        "publisher": "직썰",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjRG9JMko0SXFVbXBmd1NhX3ZtVmc2UUFpdUV1VzczWlItaG1QaElQZWFUNEdaRmE1cHQ4Sk52MkstM19jYURhbWV5X3MwOGhLd1g0TVlwbXJENV9pLWtUclh0Z1p5Ti1R0gFsQVVfeXFMTzRUS2xhQ0tqVFRCbjdtcml6RzhBODg3Zk0wM1FOUm9UOS0xR1dNVUIwM2RmVDJWczJaNUJBMGZqRmZiX24xNHNoRFBfVVhGYy1ac2pMbW1IZFBhMklSSzlfbE85X3BTRVNONWtq?oc=5",
+        "published_at": "2027-01-01T00:03:26+00:00",
+        "summary": "뉴욕증시, 산타랠리 없이 폐장…빅테크 독주도 제동 &nbsp;&nbsp; 직썰",
         "id": "stocks_us-9"
       }
     ],
     "bonds": [
+      {
+        "title": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV0V1Zk1XOVZ2WUVGRk5LTUtiTk9VTmxoMmZwdFJWemJFRmtWQ3ZwQmZPTndseDlCczNfQ0ttSWNLU0s5aWFzQk1xZFdqWFVwd2lpTUVTMERDOTNk?oc=5",
+        "published_at": "2027-01-02T04:49:00+00:00",
+        "summary": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권 &nbsp;&nbsp; 뉴스핌",
+        "id": "bonds-0"
+      },
+      {
+        "title": "[금리·물가 예측] 연준 ‘세 번 더 인상’ 시나리오 41%…하루 새 5%p 뛰었다",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Xa2xPZGdfVFhvanVuTktJd1dOTnFkUHBxTzBkdmo5ZldFR1hyTVdkcUVSUEhwSnBRLURTUXZzelR4ZVNNdm5ZWHB3?oc=5",
+        "published_at": "2027-01-02T04:04:46+00:00",
+        "summary": "[금리·물가 예측] 연준 ‘세 번 더 인상’ 시나리오 41%…하루 새 5%p 뛰었다 &nbsp;&nbsp; 코인리더스",
+        "id": "bonds-1"
+      },
+      {
+        "title": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑",
+        "publisher": "뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMGJuNnRfdjNWMGlQczdQLU85US05V0lrUUUtUmcxZ2x5U0ZCdTRmWC01dXZFMnBpOTlrMTNncmhYRTliLWE3eVQ0ekpuY1ZNeXNrUmNXaXR2MThZ?oc=5",
+        "published_at": "2027-01-02T03:28:00+00:00",
+        "summary": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑ &nbsp;&nbsp; 뉴스핌",
+        "id": "bonds-2"
+      },
+      {
+        "title": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월 13만원 더",
+        "publisher": "더페어",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51RldoSzVZLUswS28wWFgxRENvX1RHSllfcXdrTVB3SnowS2k2TzhQMmRRMGNYcDBBT3JGM1hHZnNCaTRVeXFoMmZKZmJic0EyYW5VbU5GM3pxejBGZnBKdHptM0I4RG00a016bHZZZWXSAXRBVV95cUxNc3I4N3JrZDBDREhkWGZCVHM3eGItQmJydHNaQlcwUnNrM3FMT0ZLM0RRckJ6ZkxOYmNYMlhOeXlVdzZTcFRURWtCMmxBSlV3ZDNrTVNvdV9jcmI0TThnbmNqU2JRZDlVMWZUSW1uUzNSR1lWbg?oc=5",
+        "published_at": "2027-01-01T21:23:29+00:00",
+        "summary": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월 13만원 더 &nbsp;&nbsp; 더페어",
+        "id": "bonds-3"
+      },
+      {
+        "title": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전",
+        "publisher": "미디어원",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjUzeWZ1a3BOUlpVTUQ1UE9Xdlh3SGJoNk16U2hQUkkxNVVEbVVlLWJZSDllT2dGcUJkRFM2VDl2VmNWZjFhS28tTVRaQTNLWkNmQV9XQ24zX1dNV2pGNXRYOS1ZM0pVVnEzSTdXUGFZSFJ6VzhUWld3QzZfeDM0VzA1TXpxODFW?oc=5",
+        "published_at": "2027-01-01T20:53:29+00:00",
+        "summary": "“금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 &nbsp;&nbsp; 미디어원",
+        "id": "bonds-4"
+      },
+      {
+        "title": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락",
+        "publisher": "코인리더스",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42eHp0aEpqWkhUbjZWRHFMTkNFN3pFWlVwNk1tUHNJRjlneVlQbFBvMTl3WTVPbGlBRFdYYVRuc3g1TGNIMi1FNEJR?oc=5",
+        "published_at": "2027-01-01T10:05:09+00:00",
+        "summary": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락 &nbsp;&nbsp; 코인리더스",
+        "id": "bonds-5"
+      },
+      {
+        "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+        "publisher": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+        "published_at": "2027-01-01T09:02:16+00:00",
+        "summary": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 &nbsp;&nbsp; 한국경제",
+        "id": "bonds-6"
+      },
+      {
+        "title": "10년간 연말 금리 전망과 수익 상관관계",
+        "publisher": "신동아",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JUU1FN2cxeXRCelE2Qm5qSFRXRGRpM2puS29GVVpjbmswMWJnWGhYdkUzb0tfVm9YbnBvWWE2MjF2Q0Zwc3FKdUp2eDJrNnd3TWNyN0pCRkg2dWVTMVVKbi1tckFzbEtSeGNSSw?oc=5",
+        "published_at": "2027-01-01T08:00:02+00:00",
+        "summary": "10년간 연말 금리 전망과 수익 상관관계 &nbsp;&nbsp; 신동아",
+        "id": "bonds-7"
+      },
+      {
+        "title": "[금시세] 국제 금값 2027년 새해, 18k 얼마?",
+        "publisher": "게임톡",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoemJSV1NDQjF5MzA3eV9pNE10WkhoMkswbjVHY2JjRjF2SGE0RHBfSF9LdFNVbndoT0xQN2xEeVJINGxJbnl5ZVNHclBxOTQtQ19LNXBxNHFxZTg5eG82V1BVNHIzNGtSVXlCcw?oc=5",
+        "published_at": "2027-01-01T06:34:08+00:00",
+        "summary": "[금시세] 국제 금값 2027년 새해, 18k 얼마? &nbsp;&nbsp; 게임톡",
+        "id": "bonds-8"
+      },
       {
         "title": "기대인플레이션이란? 뜻과 측정법, 영향",
         "publisher": "데일리바이트",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUzBRaHhjUXZ0Qm1GTk1KX0wzTkNVa0VjZVM0MkxfU3MyUlZ2XzFWcGdONTRmRWY5RlNqWjdoRklKQ1VpSnpHYnZpdjc4TlFXQU5KUlEwT0xOZDZfZmVIUEw1OVVITmZrdFhLaDR4aE9fQ1E4WnVtTzdKaTdKUHBjbXptXzVPbTc3MXNvT1FQRUpXXzJXSFFOWlhGSXZOa09fMjJuRFV3RHBqRXZqSDgxaXUyR1J2N2dsZjl4MmJGV3c3YjBIWVBvTUgzUVVDdWlQVE1uZEJ3U1FyZjk2Vnp5UUR2TERNVUhPOVMyOGZXdEFESG9xdlZoN0xTVUw1R0c0SFE?oc=5",
         "published_at": "2027-01-01T05:28:00+00:00",
         "summary": "기대인플레이션이란? 뜻과 측정법, 영향 &nbsp;&nbsp; 데일리바이트",
-        "id": "bonds-0"
-      },
-      {
-        "title": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다",
-        "publisher": "네이버 프리미엄콘텐츠",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3VYV2V0dzU0NU52Wmx2NEh1c25jRnVaYXUzdXpnNkVjWUljZzU4TEFLVlRKaFh1cTd3X25HSE4wX2YzTnA1LWcxYmdtZ19uSGhBSnEtZkZKVkVyUXJNT1VKNG5FYXJaUURobXFvcHJ0VFduREQzU1JONm81VzQwUkhndFVhSEUwamJRY2hfV2NZSmxVaUFvRmNiaw?oc=5",
-        "published_at": "2027-01-01T02:42:00+00:00",
-        "summary": "경제 헤드라인(12/31): 이란 추가 공습 검토 보도와 미국 구리 관세로 유가·금리가 올랐지만, 원·달러 환율은 1,325.9원으로 내렸습니다 &nbsp;&nbsp; 네이버 프리미엄콘텐츠",
-        "id": "bonds-1"
-      },
-      {
-        "title": "경제 헤드라인(12/30): 코스피가 1.16% 내린 채 올해 거래를 마쳤지만 연간으로는 G20 1위를 기록했고, 공정위는 네이버파이낸셜의 두나무 인수를 불허했습니다",
-        "publisher": "네이버 프리미엄콘텐츠",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVTkxV0IwWUVTc1ZodkIzMUZLRnhtTVZTdjlfWk16ZlZvb0VfUk5Cb2VqYzRzQzBXME8zUHpOUnF1X0lMbFBaWmdTUV9lck9PTjUzNUNSWkhTLXY0Znp5RTQzYk85M08yWGhoU1B0RWxPTEd0enVUSGt1NHREcHV1RkdvSnpuZWFIbzg0X3Znd2RkTTR2OWQyVVVsNA?oc=5",
-        "published_at": "2027-01-01T02:19:00+00:00",
-        "summary": "경제 헤드라인(12/30): 코스피가 1.16% 내린 채 올해 거래를 마쳤지만 연간으로는 G20 1위를 기록했고, 공정위는 네이버파이낸셜의 두나무 인수를 불허했습니다 &nbsp;&nbsp; 네이버 프리미엄콘텐츠",
-        "id": "bonds-2"
-      },
-      {
-        "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
-        "publisher": "전자신문",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWVzJYVnVWZGFaQi1WRVZyOTdvU05FMF92R09SZm9iVzVpWlM1YUtZZm8yNEgxMFk2N0FJcUk4Z1hGbW5jVmVRVmt5b2w3QQ?oc=5",
-        "published_at": "2027-01-01T02:10:39+00:00",
-        "summary": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미 &nbsp;&nbsp; 전자신문",
-        "id": "bonds-3"
-      },
-      {
-        "title": "5% 국채 금리의 시대, 울고 웃는 미국인들",
-        "publisher": "포춘코리아",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wZ1Q3emV3cjAxTlA3THlhNUt5Vkg2ZE90OTlQQ3I0UnJQVnFQRkNFT0pWUmtUSGxOMWcxSzA0Z1JYTDZNT1JZWUNETFRFdFZObERWUmR3NmtFdDBkbm5QS2hRTmFsRkZORFhuRERqd2JaQdIBdkFVX3lxTE5JLUlacGRnbWUzSUdvUG9EeE0ybERXV2R1MHJzNVhHY3NNcTIzQlhvZUZRS1Jlc05pem91RUVoOUJ4VHVXaVJWRS0tVTAwckphdGRjODJaektSQ3luejhKb0NkR0gwZzlvTDBMVXo0QTBGX2RiWUE?oc=5",
-        "published_at": "2027-01-01T00:05:00+00:00",
-        "summary": "5% 국채 금리의 시대, 울고 웃는 미국인들 &nbsp;&nbsp; 포춘코리아",
-        "id": "bonds-4"
-      },
-      {
-        "title": "[금리·물가 예측] 연준 6월 인상 확률 46%…의사록에 하루 16%p 급등",
-        "publisher": "코인리더스",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42UmViSUx3S3FMMlZYbndxT3h1OHRaVjBMM0lvd1lQOTlwSDJRSDRTTmFPWmlKcU9Vc1NEcDdnOFkzY3M4Z2lWcE13?oc=5",
-        "published_at": "2026-12-31T23:04:48+00:00",
-        "summary": "[금리·물가 예측] 연준 6월 인상 확률 46%…의사록에 하루 16%p 급등 &nbsp;&nbsp; 코인리더스",
-        "id": "bonds-5"
-      },
-      {
-        "title": "[증시 헤드라인] 새해 벽두부터 증시 비상등…美 이란 재공습 우려에 유가 7% 급등·국채금리 5.2%",
-        "publisher": "데일리25",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lUHNWeHh6SlpCc3pwQlI4OWs1Q3RNVzdBNDFodTRXS3pWNU9lOFVSUXBXYnA0T25FVV81Sy1MU1BkanFtLUFsOF82MXg5bjV6T1c3cWFGWF9ZUE5GMlZtQ2hXcEloSUlQVkVvNjFB?oc=5",
-        "published_at": "2026-12-31T21:54:25+00:00",
-        "summary": "[증시 헤드라인] 새해 벽두부터 증시 비상등…美 이란 재공습 우려에 유가 7% 급등·국채금리 5.2% &nbsp;&nbsp; 데일리25",
-        "id": "bonds-6"
-      },
-      {
-        "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
-        "publisher": "블록미디어",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4Mm41MDUtVGRuUlhESzE3OGJ2TXFmYlNXMmJCOVR1cWVkdDhwWk00ZUZNdXh6YXFDc3VtMHloQk1kQTh3T3JiMlJDWHlscHdwMk96T3h3d1I?oc=5",
-        "published_at": "2026-12-31T21:51:34+00:00",
-        "summary": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승 &nbsp;&nbsp; 블록미디어",
-        "id": "bonds-7"
-      },
-      {
-        "title": "美 10년물 국채금리, 장중 5.175%까지 급등…추가 긴축·유가 상승 우려",
-        "publisher": "블루밍비트",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MelBJM21QcV9pWjhBTnhtdEo0UEpqblRGMW1nUkRZWlBvMEx0THc1T0F4cENzZ1dLSmJISlhNWjQ3UDZ1bFZYdnZYdXZFVkFr?oc=5",
-        "published_at": "2026-12-31T15:25:30+00:00",
-        "summary": "美 10년물 국채금리, 장중 5.175%까지 급등…추가 긴축·유가 상승 우려 &nbsp;&nbsp; 블루밍비트",
-        "id": "bonds-8"
-      },
-      {
-        "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞",
-        "publisher": "뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VXJ4OEl5OHpxZ0VSdk43TndyVTlXQWUwcnhSRzlXNHVXU2loMWVTeFJGMDhwVE83OFhxVTJldVNiMXJOZHlGd3VpQlN1RVdYWmdwQ0J2UkVpX29t?oc=5",
-        "published_at": "2026-12-31T12:48:00+00:00",
-        "summary": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞 &nbsp;&nbsp; 뉴스핌",
         "id": "bonds-9"
       }
     ]
@@ -1222,110 +1222,38 @@
     "KR": {
       "items": [
         {
-          "symbol": "005930",
-          "name": "삼성전자",
-          "article_count": 8,
-          "publisher_count": 8,
-          "articles": [
-            {
-              "title": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야",
-              "publisher": "데일리25",
-              "published_at": "2026-12-31T23:47:10+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
-              "id": "sn-kr-005930-0"
-            },
-            {
-              "title": "‘반토막에 속앓이’ 삼성전자 개미 사연…김구라 “팔아야 내 돈이다”",
-              "publisher": "세계일보",
-              "published_at": "2026-12-31T13:05:38+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MnRnQ3dKSmJRbVdfbjI5cERUQThEODJJNDRVbWpDTUNLbU9xOTZISWRZVlBkWkJWX0JjS0pDelkyMFRHXzJ0NmtKeGJjQW5LRmo1LUt1NW_SAVdBVV95cUxNUURmcFE1d3o4MTg4SlpNdldoM184RWdBUEdiU1JnSmtxb0RZak9BUjgxejlWWEdlVHVqS0h5S19TTW1sOVIwemxoQV9SOGxEdmhEWFc1NFE?oc=5",
-              "id": "sn-kr-005930-1"
-            },
-            {
-              "title": "최원준(사장), 삼성전자 지분 7억1,640만원 ↓",
-              "publisher": "데일리인베스트",
-              "published_at": "2026-12-31T08:48:03+00:00",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tRVJobjlsWlhkZUxDLUNmbVRoMklkanFfNENEOFRuY19NVFcyTlY3UGFrSVpyNXJTSTRWMnVNbXBYUEN5aHdKb053cjYzazB0aHVHc0RFT0VLRTJCZS1lSVY5TWlMLTVnbnZ30gFvQVVfeXFMUG5MckxWOVhlTWxWZFdBLWFid1JFZzNkNDQ5SkwxbTNqYWQ4OUdVcEUwUE1iVUhwVldUX2NXTTFTSDNxSW5rSmdmRXB6c2hKMGY1bFY5S1dBMEtyanFmN1JZVlNoMURlWURYWFFPODRJ?oc=5",
-              "id": "sn-kr-005930-2"
-            },
-            {
-              "title": "주가는 고점서 반토막, 판은 뒤집히는 중…삼성전자 'HBM 1위 탈환' 시나리오",
-              "publisher": "투데이e코노믹",
-              "published_at": "2026-12-31T06:15:11+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yX3REcEtZbDhvMXlhSk1kWlFlalZDQzRGdEZfYnhKMjU2cjhuano2WXFzcFdBOFB2RXc3dWtVbzhJcGU2Z0dHRW9RVGFZLVBJVDJPcERBR2xzQ3pmZmJHRXVfcFU2b2c?oc=5",
-              "id": "sn-kr-005930-3"
-            }
-          ]
-        },
-        {
           "symbol": "035420",
           "name": "NAVER",
           "article_count": 8,
           "publisher_count": 8,
           "articles": [
             {
+              "title": "\"무관심이 더 무섭다\"…네이버, 반등 키워드는 'AI팩토리'[종목현미경]",
+              "publisher": "뉴스1",
+              "published_at": "2027-01-01T21:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfR0c2V0w4QXFxTDRMZklQTDdtSWlxWGt4QUtxMmRuX1RyMFdaRDVjWmZ1b3FXMjFQM29YYndiRng1bVpuY3RNOG1LY3FobDRLTXZtczFaZXhNX1k?oc=5",
+              "id": "sn-kr-035420-0"
+            },
+            {
+              "title": "유진투자증권 \"네이버·두나무, 결합 불허 이후 전략적 제휴 유력\"",
+              "publisher": "브레이크뉴스",
+              "published_at": "2027-01-01T03:48:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5fbnlBYW44bVIySHJseng3SWM2YkJPNWl1RUs1Ni11SmVMTEY1YzhFdVMzR0cxMnBva1MtOXd1blJmZw?oc=5",
+              "id": "sn-kr-035420-1"
+            },
+            {
               "title": "이해진의 '금융 영토 확장' 꿈에 제동…네이버·두나무의 앞날은",
               "publisher": "머니투데이",
               "published_at": "2027-01-01T01:42:06+00:00",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mUllyeUZ3R2hRM0MyeDYweTVLU3h4Yk1nNXBLMXhwUk5ENHZNdGlWdVV3Ukw2RUFDNktGeVBtUHFNWm5menFSTWtxVFNHQk94NmdiZkZUMnFkZjZlV1BPbEhQaUNUZ1dLMkxZ0gFwQVVfeXFMTWVYajl6MVJ6NTROSW9rcFVfUGVCRlVfalVBYzF1WmF6OHktTlctb2hBYmNXZ09Vd3N1R0pWUWVWQk8yWUpTbGllS2ZOMnJVaS1MSld1VUxpYUN4Uk9BY3VkWkJpdmQ3VmowVTJmeTZiNQ?oc=5",
-              "id": "sn-kr-035420-0"
+              "id": "sn-kr-035420-2"
             },
             {
               "title": "네이버·두나무 결합 무산 후폭풍…금융사 지분 가치 1.6조 줄어",
               "publisher": "뉴스웍스",
               "published_at": "2027-01-01T01:00:00+00:00",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wUURQa3N4VzI2QWxkUkZWbVpUcTRTMXVxS0NQQ3RoOGREaGU2eVgtX0ZIQXd6cFVCRVhpZlI5VmdKWHRONm1FWXNjVFpoQ1FMU0V1aWRLR0FLcFVGNWV5SjU3SzdmNkVrcjNFNEd2a9IBc0FVX3lxTE1qNmhrb1dFdS1hdDJ1YWpsZUhIakNFcmRjX3ZzQWcwV2E4Rm5qelhzYnRwSUl3WmlfMy05LTQtcFFXZEttMzdnRERCdmQ3cW5scFNiMk1PLVBHelVIM3VjX2tpZVZOVi10THhBRm96WkZrY3M?oc=5",
-              "id": "sn-kr-035420-1"
-            },
-            {
-              "title": "역대 최대 매출에도 주가 하락…네이버·카카오, 새해 대전환",
-              "publisher": "재경일보",
-              "published_at": "2026-12-31T22:34:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHQWZtamZ1Z1VqU3pkQ1l0Y2FfcUZseWRqNkJHbTlYZkgzV3NFQXYxNnVYUHNJd0o5YWJCSjZHT2dyMUx6cUdSN3FLYw?oc=5",
-              "id": "sn-kr-035420-2"
-            },
-            {
-              "title": "코스피 +31%에 네이버 −41%, 두나무는 뺍니다",
-              "publisher": "네이버 프리미엄콘텐츠",
-              "published_at": "2026-12-31T04:51:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDhyMVZRQTdDcy1PQ1RLSnFWeGhHZ29CU0NHVWtJeEE2akdubXpfU004d3BFcFBLSTYwMkMtb1RxektuTmszNVdsTVFPU2VWOFYzOGt2Vm4wc3h5WldqV0JVeDFqVHQ4ZHozQ0t3RnNiWFk0NV9zejZqN1VTNG9YMWU2UjFPSFdqN0JLVWNxM09XWUVl?oc=5",
               "id": "sn-kr-035420-3"
-            }
-          ]
-        },
-        {
-          "symbol": "068270",
-          "name": "셀트리온",
-          "article_count": 8,
-          "publisher_count": 8,
-          "articles": [
-            {
-              "title": "셀트리온, 1월 1일 증시 휴장으로 주가 거래 없어",
-              "publisher": "재경일보",
-              "published_at": "2027-01-01T00:44:08+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JOERmcWVmbDJXMGhqVjVzcnlfbnVmTXRkOXpiYjBRZFdfMjg2NGFpTW1MYUZSMEZjVTFtN0VjT0g4YmgyQ0c4SklUQQ?oc=5",
-              "id": "sn-kr-068270-0"
-            },
-            {
-              "title": "한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100",
-              "publisher": "의약뉴스",
-              "published_at": "2026-12-31T21:00:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81ZUVvSHB2MkV4OThjSUI1X1FDVldzZHdqZVNHUzdhRTRIaEJfTXNRVy1yLU45a1gxVzA0NFZ3Unp6T0JKZUczeWZJSmUzU2t5MFJXWFFFTjZubnVLc0k2NHlENElnWFI3?oc=5",
-              "id": "sn-kr-068270-1"
-            },
-            {
-              "title": "셀트리온, 이상준 사장 4,000주 매도 후 매수… 보유량 26,028주 유지",
-              "publisher": "파이낸스투데이",
-              "published_at": "2026-12-31T06:03:37+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rSmt4WTQ2ZlU2R2ctbkgtNmNja1JvS08ycDNFczA5ZlVubUY0U2VVNzJwS09pMndBc3hPMFprUW9ralZzeHFldUx5UkNXWjREb2ZhQXEwNEpqc0pOR1huQmItUHprcGg2WVZBQw?oc=5",
-              "id": "sn-kr-068270-2"
-            },
-            {
-              "title": "\"환자 편의성·제품 경쟁력 강화\"…셀트리온, '스테키마' 자가주사제 국내 허가",
-              "publisher": "청년일보",
-              "published_at": "2026-12-31T06:02:49+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wZmNXQTlBU0dBaVk4UndpTkJ1RXkwQ0EtN1hLcUVmdzZYRWlIbEVoSmFHV09qLUwxcGJYdWRFQ0tERDBkLUEtRFRDZE5TdTFDQ19KVzZRbWZ2ZHVEZEZoTmVQMkNnQm8?oc=5",
-              "id": "sn-kr-068270-3"
             }
           ]
         },
@@ -1336,32 +1264,104 @@
           "publisher_count": 7,
           "articles": [
             {
-              "title": "SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
-              "publisher": "뉴스필드",
-              "published_at": "2027-01-01T03:12:02+00:00",
-              "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTW5GSWV2V0VfOTNDa0o0REVBQWp2Z21TcUdGdVFITDE2TXVYMENJZVV0LVgybUtzN083VHczYW51b29weGo2ZVN6VGplMDlGMjFuUU5UMEhWb2pSZ1ZZYWstQ1h0UkN1R2RlNVduV0VjSUJLVXRFa1V3Z05hQTY1Rzc4SHlKcVktcXIxeHVvOGFsc2tlNUozZ3FIemtNWEUzWVRGVWZBRFFhVk9KUXlQZmFSZmJuNGY0a2d5SmhhbFNDSU1YSGNtRlF2WGVTOVhhdXI5LTU5QjQxWm4weHBSR29vMjBXNEEtbk1wM2dpbkh1UXladXJiVXpIbmVpTU1mTGhYb3RwRms0dXhMSGFkQ2p5X29yV2Jyd0dKU0RfbjZ2RFJsMDZyUGMzRG9iTk0?oc=5",
+              "title": "SK하이닉스 배당금 지급일 언제? 주당 2만원…100조원 주주환원도 주목",
+              "publisher": "CBC뉴스",
+              "published_at": "2027-01-02T02:33:50+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiUWZEOHREWUV4Sm9ac3JzUmRCUHZ5QlpFZ3dqUUxqU2Z6M3Y0c043Zm9zbjRVZEMzQW1FTmxDd1FKSlVGZTZSdjA3aTNyOUNsdTVJUGtoMWV0M3VQbEdPZm5qRQ?oc=5",
               "id": "sn-kr-000660-0"
             },
             {
-              "title": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야",
-              "publisher": "데일리25",
-              "published_at": "2026-12-31T23:47:10+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+              "title": "美, 이란 공습 후…하이퍼리퀴드서 SK하이닉스 무기한 선물, 휴장 전 주식 종가보다 4.46% 하락",
+              "publisher": "이코노미블록",
+              "published_at": "2027-01-02T02:31:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DcXVkaDYySG9feWRiamVEb2hCMUZOcGNJZkJsbm1wMXZlX2J4TGRDODZkdXlpWnFXNk1vc3BjXzJDb3hzOFhYbi1OaUE?oc=5",
               "id": "sn-kr-000660-1"
             },
             {
-              "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 3.22% 할인",
+              "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 4.67% 할인",
               "publisher": "토큰포스트",
-              "published_at": "2026-12-31T23:30:19+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NcTByUjVnTUtmVnduckZSVUNPZkM5ZEhEM1luUXZ5aDlxY3R1ejh0a2N6RTNzWlBjeGotck5MWDFVZzlJSU1KcWk1c2FneXFqUFpVRnZQZ3fSAV5BVV95cUxPb1ZLQ0tTVUxrRjdNTU8zaXRzMFE4ZnJqM0EwS2Q3Qnd3LTYwT3VKenhPTUdFSHpabzV3RExPSFFRRVJWODJJYjA2cEo1RjNGZkR6RjhMM01TdWtEN0hR?oc=5",
+              "published_at": "2027-01-01T23:30:11+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oQm4zQnV5YzBoQjRDd1RhRHc5VW1BekZwQ1gwclJ1cHF5bEI5RWZzaWNxSzBzTU9IN3B1X2VlZ1pwaE1URy1XekdJOEYzUjVzbVhTQ2dXb2fSAV5BVV95cUxPb3pYck1UNXFWLTRXRWd3X1k4NVBFdGlFZmZ5ZTBkSHlzRk5YU2dseFNLZzBCQl9iTE4ybS01dUExZ0F5TWhZNXk2cmljQnIydEtQMGE0dzZEUUpUY1J3?oc=5",
               "id": "sn-kr-000660-2"
             },
             {
-              "title": "SK하이닉스 3분기 배당금 2만원 지급…세후 1만6920원",
-              "publisher": "재경일보",
-              "published_at": "2026-12-31T21:21:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Vc2dDTmdxTkxkT2NwdkdtM1RXQ081ek5FMDRlN29WSUtOMHRUSURNTkdqTEhPOF9ZT0puV21QcXBhSlFYMEZPODlfRQ?oc=5",
+              "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+              "publisher": "한국경제",
+              "published_at": "2027-01-01T08:00:02+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QY21rQ2pMS2RFeXB1NElSM191Y0d2dzIwSzIxUFhCSTQxa0NDclpNNlctRFlpbmdHWlc2cjVDUE5CdnRhaDJiNjIxSzhBaUlSOVo4amRBWXdjdw?oc=5",
               "id": "sn-kr-000660-3"
+            }
+          ]
+        },
+        {
+          "symbol": "005930",
+          "name": "삼성전자",
+          "article_count": 8,
+          "publisher_count": 7,
+          "articles": [
+            {
+              "title": "삼성전자 잠정실적 발표일 1월 8일 예상, 발표 시간과 4분기 영업이익 전망 확인하세요 > 뉴스",
+              "publisher": "진해신문",
+              "published_at": "2027-01-01T15:40:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oN3JuNk1hNGQ1dThGZDFud0xyZ3dXNmJMd1JFV2xXUGpZV1BlZzRTX3F6b0V0bmxUSmU1aFlvb3JrM2d3bl9PWEQ0SU9yczJkeFg0TkpESVBIZXV4OWkyTGF6VERDVWxaNGhGQjQwS3h6UDVtWHpsZGdYMkE?oc=5",
+              "id": "sn-kr-005930-0"
+            },
+            {
+              "title": "[경제 PICK] 삼성전자 배당금 받아도 세금 0원?…새해 달라진 절세 계좌, 누가 혜택 받나",
+              "publisher": "데일리25",
+              "published_at": "2027-01-01T15:20:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJbEMyd0doY2pSb0JGYXpUWFRTSFBNUXY0Ylp5cXNzOHVMSnZoMll3TEM5Y0pGZnZGd2NYem1KSVJIQ0o0Ty1Od0NDV2MwZ0MwYWFLeDgzWWVubjFwal9kZXJFdjhrdms2azFRQS1B?oc=5",
+              "id": "sn-kr-005930-1"
+            },
+            {
+              "title": "다음주 주식시장 전망 1월 4~8일, 개장시간·삼성전자 실적·CES 일정 확인하세요 > 뉴스",
+              "publisher": "진해신문",
+              "published_at": "2027-01-01T15:16:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4OGN4c09EeTc3M0FRbjltV2tiQm5KOC1pRTNpcWRWRGdYS1hpelpCVEd4SkNJOW5qNEZyVGtKejBSQlZRdHBBVmh0YTJPbHdlLWV3MUpyUVBzSUhUTk1RMEtaX3pic2dCblFjX3hJX1ZTWTZ5OG9MVldlWXo?oc=5",
+              "id": "sn-kr-005930-2"
+            },
+            {
+              "title": "전자정보통신산업진흥회장에 노태문 삼성전자 대표이사",
+              "publisher": "매일경제",
+              "published_at": "2027-01-01T08:15:10+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTWVzZjAxRktYaUNkRDNqcmN2TjQ2Y2NWbmtPYlNWLTVnd2ktcVgybldSYlZ6aGRLYnZuS2dtY1FJZWpKMXhJNlBlQWpMVGlZTDlKLQ?oc=5",
+              "id": "sn-kr-005930-3"
+            }
+          ]
+        },
+        {
+          "symbol": "068270",
+          "name": "셀트리온",
+          "article_count": 8,
+          "publisher_count": 7,
+          "articles": [
+            {
+              "title": "[마감분석] 셀트리온, 3.34% 상승하며 23만2000원 마감",
+              "publisher": "재경일보",
+              "published_at": "2027-01-01T06:46:48+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YekxQRXRSWWhoQXRDNWMxV1BHZzhBWG5XQS1zVUswaWI3Mk5ucjJMRHU2Sm5wUXFJdVdmRHBKbjZkb29zclBhTTBKMA?oc=5",
+              "id": "sn-kr-068270-0"
+            },
+            {
+              "title": "셀트리온, 스테키마 국내 허가…실적 성장 전망 속 목표가 25만~35만원",
+              "publisher": "재경일보",
+              "published_at": "2027-01-01T00:44:08+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JOERmcWVmbDJXMGhqVjVzcnlfbnVmTXRkOXpiYjBRZFdfMjg2NGFpTW1MYUZSMEZjVTFtN0VjT0g4YmgyQ0c4SklUQQ?oc=5",
+              "id": "sn-kr-068270-1"
+            },
+            {
+              "title": "한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100",
+              "publisher": "의약뉴스",
+              "published_at": "2026-12-31T21:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81ZUVvSHB2MkV4OThjSUI1X1FDVldzZHdqZVNHUzdhRTRIaEJfTXNRVy1yLU45a1gxVzA0NFZ3Unp6T0JKZUczeWZJSmUzU2t5MFJXWFFFTjZubnVLc0k2NHlENElnWFI3?oc=5",
+              "id": "sn-kr-068270-2"
+            },
+            {
+              "title": "셀트리온, 이상준 사장 4,000주 매도 후 매수… 보유량 26,028주 유지",
+              "publisher": "파이낸스투데이",
+              "published_at": "2026-12-31T06:03:37+00:00",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rSmt4WTQ2ZlU2R2ctbkgtNmNja1JvS08ycDNFczA5ZlVubUY0U2VVNzJwS09pMndBc3hPMFprUW9ralZzeHFldUx5UkNXWjREb2ZhQXEwNEpqc0pOR1huQmItUHprcGg2WVZBQw?oc=5",
+              "id": "sn-kr-068270-3"
             }
           ]
         },
@@ -1369,40 +1369,40 @@
           "symbol": "005380",
           "name": "현대차",
           "article_count": 8,
-          "publisher_count": 5,
+          "publisher_count": 6,
           "articles": [
             {
-              "title": "현대차, 1월 1일 증시 휴장으로 주가 거래 없어",
-              "publisher": "재경일보",
-              "published_at": "2027-01-01T03:53:06+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10RDFVUUtUbzZnU0NvdmV2TDhNRm94Wk0wZHp4UTRnRDZfSVJhUjVGWUdPSkhCeW9uTmxiMEQxZ1JHMnRNclRNTDItMA?oc=5",
+              "title": "국내생산세액공제 시행…삼전닉스·현대차 혜택, 시행령에 달렸다 By FinancialPost",
+              "publisher": "Investing.com 한국어",
+              "published_at": "2027-01-01T01:48:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MG1VRkJxTVhmUHdqT0RQbmZ1UmxhamRqemZrUE8yekphQnc4cmlPelNNbExNVXZFRi01Tk01d29NdFRPMDUzTGFMMjVNVkxDZnhGYU03d0Z0dDE1N2QxRWVUOHUzSGlRWkc5LW5uRFY?oc=5",
               "id": "sn-kr-005380-0"
-            },
-            {
-              "title": "현대차그룹 '미래 기술 테스트베드' HMGICS, 법인장에 송영찬",
-              "publisher": "머니투데이",
-              "published_at": "2027-01-01T03:33:27+00:00",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZSjI5clVrUXpnVFdfeWxvWmk0WDE0dk5DZlB0WTNpV3BwZmM2ZURMSmoxdlJ6LWFNbTNZa2sxMUVDcmpLMVRrNjZDckVHenNqSEZFVE13SGROQm1ZQWx0OHd0b1hvVmw4Ti15ZNIBckFVX3lxTE5wbDdScUM1c1RzdDlDeTd6QWF3QnRKVFlobERBUVZtcjY1TEpGZS1JU0hEUkFQVEdobjVuSFZrY0pETFRtazV5eGRwV3dOaHdrWG9TMUI2TGpZQy1PbmdIcU5RV3RyalNtNnZCUFBmQlBWQQ?oc=5",
-              "id": "sn-kr-005380-1"
             },
             {
               "title": "현대차 31만 8500원 거래, 전일 대비 0.16% 소폭 상승",
               "publisher": "재경일보",
               "published_at": "2027-01-01T01:21:09+00:00",
               "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UGdjS3BFM2JxdFQ3VXBtWG1Vclh5S0lOV24wX2FtVWRGa2dCUWRYc1FZRm4yRjZEM1ZvaEtXOWpmckdLMW9PN0Nxcw?oc=5",
-              "id": "sn-kr-005380-2"
+              "id": "sn-kr-005380-1"
             },
             {
               "title": "현대차 23% 뛰었는데, 이익 전망은 17% 깎였습니다",
               "publisher": "네이버 프리미엄콘텐츠",
               "published_at": "2026-12-31T11:33:00+00:00",
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGJ4NWJwSzBrd3FndlQ3OXZJejV2blBnZVMxMENjaG9GaXBvTFhjWko4NzRsV3ZidXViZGtlNWxTME0yQW4yMUZmWU50dmR5ZUU3V2drUnRlazhXLVpvQ3l4NlFrYjdNcmx1LVlKY0lPRmVxYVBYVkZhQlhKT0Y2V19XSTB4d0JtRUY1UDNLMll0Q1U0?oc=5",
+              "id": "sn-kr-005380-2"
+            },
+            {
+              "title": "현대차·기아, 車산업 공급망 탄소중립 전환 위한 '민관 상생협력' 협약",
+              "publisher": "다나와 자동차",
+              "published_at": "2026-12-31T06:51:37+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeW5scWVYRXRVcGpEelJDYUJjVFUtclJMTEZPWVEzOFdNRVFUcmx6LTVkLTR3blY4N3FpVW1BN1o1Y0JXNEdoREdVVFVhTVJSSVYzUXdIV2FySTVJVFE?oc=5",
               "id": "sn-kr-005380-3"
             }
           ]
         }
       ],
-      "as_of": "2027-01-01T15:32:49.397128+09:00",
+      "as_of": "2027-01-02T14:52:27.306674+09:00",
       "status": "ok",
       "method": "최근 72시간 기사 수·서로 다른 발행처 수; 지정된 후보 9개 내 비교",
       "candidate_count": 9,
@@ -1417,31 +1417,31 @@
           "publisher_count": 8,
           "articles": [
             {
-              "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-              "publisher": "조선일보",
-              "published_at": "2027-01-01T04:28:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+              "title": "2026년 ‘매그니피센트 세븐’ 성적표···애플·아마존·메타만 S&P 500 앞섰다",
+              "publisher": "Benzinga",
+              "published_at": "2027-01-02T02:03:45+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb0ZPaG05UzEwakxYMDVzZXFfVVA3OUlNMjN4ZmxLWkdWS0E0VDhWeUN0Q205b2RLTS1GSG5hVlhLZ3djSkxqQnN0SUpSOEl1NFVpT0hUN3dBNnNFbF9MdkdwaDYteFQ5OVFoOEozOU95YmZobGE3UTlSQ1pkbGRRY1pjc2t5UUZmTDM4b3dVQWpTVUNVRzJWZzAxOFNLVUI5cURtUWlhVy1KM3FnQTNTVjdKY0RBM2Z5WW5oSW5LOTFKNUp2SHkwM3VPWFAxdXYxY3BOQmdock80Zl85T3l2RWV1Vlp3cl94bGZHSmZNSlgxb09ERXUtMDQwcE4wTXB3UV9lOU83YzJFazY5cFFwOWZUaFNOajcxblVNcTZoZGtBYkpKVnQ3WmVB?oc=5",
               "id": "sn-us-AAPL-0"
             },
             {
-              "title": "애플 24% 상승, 엔비디아 27.7% 하락…엇갈린 M7 성적",
-              "publisher": "재경일보",
-              "published_at": "2026-12-31T23:53:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HZkVYcTJjQkl4Nk45SmV0alVIWjhHb0FnM21iREYtdDVfWDZDOEhJT082RkdlblloY0QtVTZGVUh4Uk1MaDZaRzM0Zw?oc=5",
+              "title": "애플, 85억 달러 메모리 공급망 확보…서비스 사업 중요성 커져",
+              "publisher": "더페어",
+              "published_at": "2027-01-01T15:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MUzBZQWV6RWY0MWtwQngxSHBFbmxQZ0prM3R0TDZIZGhoQldaUWFNUVpCSTJjZUtfcnc0a2hTTWI5WkhRWHZRbElMMXh2blYxYnlyNkVDYlVMYVNaNTdXM1dUQ3E2eHliODRzQVQzSlrSAXRBVV95cUxNWFFJb2ZhczdTYmkyMnRXWGpQb0tsaVZkbFVZb0pZb3FwOEdfY0JYeHhTX0M3eXZJbi1YTGlzVDdlNGdDVEJoY3hRVnZWRHpnd0tTQUNiNEhhd2RUMnZqYW82WHFZMnhLbXdTT0E3cWNRRTVGNQ?oc=5",
               "id": "sn-us-AAPL-1"
             },
             {
-              "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
-              "publisher": "연합뉴스",
-              "published_at": "2026-12-31T23:42:36+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTamFnTjZtUEdWWWt5S0VaNlR1SUhGaDEzTmxSaUw0bk1VYWFCcDMyZm4taV9KVWV6clREbjF3VzF4X184UHZHMHJJbW1IZmVPTnVJWE5RYWUtZFnSAWBBVV95cUxOcHYtRkJveW9sT0xPNXZmRi1aQXFwb0t1MHl5dHR5MklPN1U4YmZxYlRsZ0k3bUlMWXY0enRFT2IzaTdidDdQRnpYTU1DdTh2MXhxVm5BM1g0eWZBMGV4RnQ?oc=5",
+              "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+              "publisher": "한국경제",
+              "published_at": "2027-01-01T08:24:23+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GZDlWTlNFQmdUcVdVUTNadGl4Si1naWxPbnhKTy1HZUpQaFRBakIzdDFVc01kWThDM2xGRnhnT3FsYTU3Z1lkSC04VnMzbk82UjB0aURpbGFHQQ?oc=5",
               "id": "sn-us-AAPL-2"
             },
             {
-              "title": "[TODAY애플]아이폰 3억5000만대 보안 취약점 노출 가능성 제기",
-              "publisher": "이데일리",
-              "published_at": "2026-12-31T20:04:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeVk5Q2QtQUtsWDZnNWVQZnAxUEo1OTE5V2RUWldDcU1NWENMX2ZGb1VnX1kyWEhWSFVtejlUYU9COExrMHdWWFkxcWdfOVpLblFLYjE5a3l0V0tOU3YwYk1idFBkcTdCdE1ya0JiREl6VlJRZVFYWEdhaHI5YWNvdw?oc=5",
+              "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+              "publisher": "조선일보",
+              "published_at": "2027-01-01T04:36:43+00:00",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
               "id": "sn-us-AAPL-3"
             }
           ]
@@ -1453,32 +1453,68 @@
           "publisher_count": 8,
           "articles": [
             {
-              "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
-              "publisher": "M이코노미뉴스",
-              "published_at": "2027-01-01T04:28:19+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWm50ajJnLTlyLUJKcy13ZzlMVjlNZTk5SXdFR2Z4bzE4X2FyNzN0R015Qzl4RlR1am9qQk1LaXp3Vm55VmtpQnZMSkRrOUo3ODZvUHhzSG5IOGU4Zm03N3o3Rm92NVU?oc=5",
+              "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+              "publisher": "전자신문",
+              "published_at": "2027-01-02T02:40:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
               "id": "sn-us-NVDA-0"
             },
             {
-              "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-              "publisher": "조선일보",
-              "published_at": "2027-01-01T04:28:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+              "title": "엔비디아는 휴지와 비슷한 이름으로 불릴 뻔했고, 젠슨 황에 대한 잘 알려지지 않은 사실들을 소개합니다.",
+              "publisher": "Vietnam.vn",
+              "published_at": "2027-01-02T02:19:35+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUM0NlV6N2FlRjlMWFVFZS13NDZpSHZ4VHRVS0s1YmZRczFiQndPUnQzeHdVOFBGeDc0a1A2d2hwTHZidDE0T09Td1ZXWnh5b3FoSDV5ZlZlOTUyUGc1clI5eWNCNVlYa1Q4a0hJcms1WXZfRFdDZ3p0ZEppRkpFcGhIaUpOOURxSTVvWHhvemQyR1JYeFZqNWxXY2ZIbkl1bG0tTV9EQ3A?oc=5",
               "id": "sn-us-NVDA-1"
             },
             {
-              "title": "엔비디아 30% 가까이 빠졌는데…그래도 '사라'는 월가, 왜?",
-              "publisher": "블루밍비트",
-              "published_at": "2027-01-01T02:21:23+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiOW5BZVRpWXZtZkVHdlluNXZDRjg0WjR3OTQ4QUdTbTJOYjFUYmpuUE40Q1YtaUpZRlBicGRpSzl6MnhrQ3NiSXZHYWRNNEEy?oc=5",
+              "title": "Nvidia 10-Q 지연 공개…내용과 주가 반응",
+              "publisher": "BeInCrypto",
+              "published_at": "2027-01-01T16:03:26+00:00",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oVXVMQUtUbTY4ZEk0Y25ibFgwVlBEYzFaMDBVaGUzVTI1bncwc2dTbjQ1TG9CMDV4ZjA1UjdWMFplVkw3aEJUN3B1cW8tLVZ0Wk9FdFJCbkZLOGVoUzVlTjlRVHozRWxfREZHTklMVQ?oc=5",
               "id": "sn-us-NVDA-2"
             },
             {
-              "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
-              "publisher": "한국경제",
-              "published_at": "2027-01-01T02:10:17+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WDVTWWkyNzhNbndzdTRlUUI1NmpxT2R5QUxVYUQ5QUF5U1lWNkJsWG1UdXFrWi1HdGl2WV9SZTBXU0N2ejJlWkFxT1V0Ny1UOGgwYUJFVTktZw?oc=5",
+              "title": "엔비디아·애플도 못한 801억달러 벌고 주가 내린 삼전…월가 분석은",
+              "publisher": "TradingView",
+              "published_at": "2027-01-01T15:18:42+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52bGJ6bGI3VG5pWnhzc2tYRG9SeG1nZk1Hd2ZJZm5DanAzVWFfajg4bk9QcEtkRGd6ejJGZWppY2tJQ0kwd1pURWVsc1VMbTVSV2JfWnByMmNKbTE3c0lPRXVoV1EzQmZr?oc=5",
               "id": "sn-us-NVDA-3"
+            }
+          ]
+        },
+        {
+          "symbol": "AMZN",
+          "name": "아마존",
+          "article_count": 8,
+          "publisher_count": 7,
+          "articles": [
+            {
+              "title": "2026년 ‘매그니피센트 세븐’ 성적표···애플·아마존·메타만 S&P 500 앞섰다",
+              "publisher": "Benzinga",
+              "published_at": "2027-01-02T02:03:45+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb0ZPaG05UzEwakxYMDVzZXFfVVA3OUlNMjN4ZmxLWkdWS0E0VDhWeUN0Q205b2RLTS1GSG5hVlhLZ3djSkxqQnN0SUpSOEl1NFVpT0hUN3dBNnNFbF9MdkdwaDYteFQ5OVFoOEozOU95YmZobGE3UTlSQ1pkbGRRY1pjc2t5UUZmTDM4b3dVQWpTVUNVRzJWZzAxOFNLVUI5cURtUWlhVy1KM3FnQTNTVjdKY0RBM2Z5WW5oSW5LOTFKNUp2SHkwM3VPWFAxdXYxY3BOQmdock80Zl85T3l2RWV1Vlp3cl94bGZHSmZNSlgxb09ERXUtMDQwcE4wTXB3UV9lOU83YzJFazY5cFFwOWZUaFNOajcxblVNcTZoZGtBYkpKVnQ3WmVB?oc=5",
+              "id": "sn-us-AMZN-0"
+            },
+            {
+              "title": "Cathie Wood Just Sold $7 Million of Amazon Across 2 ARK Funds",
+              "publisher": "TIKR.com",
+              "published_at": "2027-01-01T15:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wcUpWSUVGTEZ5Y2xJSG1hcFhGbjJjRHFEdTRtdmtqaG1mZ2N4eUlXQ0N1djBrSF9aUUpvV1VyYzRUQnBXYkZfdFJsVHhiLU05R1BXTF8tbE9renNtajZxZ09ydWdvMjA0Y0xmVHlNTEk?oc=5",
+              "id": "sn-us-AMZN-1"
+            },
+            {
+              "title": "아마존, 270달러 마감…AWS 성장·설비투자 부담",
+              "publisher": "토큰포스트",
+              "published_at": "2027-01-01T08:51:52+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKSEJGc2VhMUFfYTNjbjNtTm9wQXhpcWRsVXdQY0k4QUFWUVF0R0pCbk1KcC1xZUZKRE9OOFVjNmMwQWFKeVlTOWd2X3N6VUhDaUpUY0t30gFbQVVfeXFMTjh0ck84N1p0bzkwck5RS091aFk3SkstVnA4VVo3bW95MVdHamdqVXhtanZDamEyNVY3YjctdGlXdDloVDFwSmRTQTBvb0hUcmhjN0RBR0FYT1ZSTQ?oc=5",
+              "id": "sn-us-AMZN-2"
+            },
+            {
+              "title": "빅테크 한해 성적은?…애플·아마존 선전, 엔비디아 ’최악’",
+              "publisher": "연합뉴스TV",
+              "published_at": "2026-12-31T23:56:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oNnNXMGlIUFdwcENoNFRXMHpDY2U5ZFpfYmxtV2pEYXY5bVBhV1kxZExIMnEwN0l2Q1RDVlJmZ25Pb1ZKZXVoM2VJcUhJYVE1ZFd2bnpSTll0aTZrZDFaUEFUeGVZZ3c?oc=5",
+              "id": "sn-us-AMZN-3"
             }
           ]
         },
@@ -1486,71 +1522,35 @@
           "symbol": "TSLA",
           "name": "테슬라",
           "article_count": 8,
-          "publisher_count": 8,
-          "articles": [
-            {
-              "title": "[미국주식 분석] 테슬라 3분기 순이익 43% 급감에도 PER 356배…AI 버블 경계감 짙어져",
-              "publisher": "CEO Economy",
-              "published_at": "2027-01-01T02:02:42+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13bUZkQmpudFIwb2x6RVpEZkQ3ZUpDcUZ1ZGNoNzM4Rl9zeDc2X2lqUXdtV19Wc1h0VV95WWpoZElWdWxzOFRwRHUxbGVyVXBhLWFzalBqaVBzOTN6U1BZaHVyWXZfZw?oc=5",
-              "id": "sn-us-TSLA-0"
-            },
-            {
-              "title": "테슬라 주가 4년 만의 연간 하락 전망…스페이스X 상장 여파",
-              "publisher": "Dosya Haber",
-              "published_at": "2026-12-31T17:04:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HS1RJc1BteGVrY1V0anJFak9VX1R2RnM3WVh3YUZoVTJXTXpZS09tNFdveDBWUXY0bE12cUtidFRpZHVNT1dEWjZya3gzU2RDYVpvM1NFWXNaMXdrRUkwWWVVSm0?oc=5",
-              "id": "sn-us-TSLA-1"
-            },
-            {
-              "title": "매수세가 $378.72 지지선을 방어하는 가운데 모멘텀 약세에도 테슬라 주가 보합",
-              "publisher": "Traders Union",
-              "published_at": "2026-12-31T16:26:04+00:00",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnoxZHc1bXlmSlhGWnRRbTRBa0dlQy1wcTY2Ti1MUlh1VnpYcTA1VFdmUWJLN1BZYTBlMVVxWlE5M3hOZU5FY0p4ajhxVzVlbXJBOFhBakJHT3dsMDNSMXJLaVRZdF8yZVVTZlZNOXFMaUFseXlhdUM5bTFvUDZRdWhpbUVpQnVjQUpwSDNR?oc=5",
-              "id": "sn-us-TSLA-2"
-            },
-            {
-              "title": "테슬라 인도량 3년 만에 10% 반등 전망…그런데 대당 이익은 7,590달러로 급감",
-              "publisher": "위키트리",
-              "published_at": "2026-12-31T14:05:00+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01cGtnMHBad0FXd19UWG04OW1ubGphWUJqS3JzYWxQVFhVUy1SYmctYmhoUDRTaGVPdkg5V2kxeFdBdm8wUl9XTjNwcHFLMjl2bHE5V2JR?oc=5",
-              "id": "sn-us-TSLA-3"
-            }
-          ]
-        },
-        {
-          "symbol": "GOOGL",
-          "name": "알파벳(구글)",
-          "article_count": 8,
           "publisher_count": 7,
           "articles": [
             {
-              "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-              "publisher": "TIKR.com",
-              "published_at": "2027-01-01T01:19:53+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFlEY2hBTXJYWVBLYzh4blN1RVdSbzM1ZUpETlplR2hrMW1GR3ZlVmVSLTloSzVWQVhGWUM1aE02MDNpMFBvN053NmZBdTRoQVpLOHJJbUZjMU5RUjlTTTVaVTVjTjNTNHFidGc1elJiSXc3Tmh4Z09CbUdwYlVrUkkzUExCMkVIcmhMQ0lnMm82U2RuVmlaRG5LeGIxR091NnIxam5hM0t5dTRBMzlmMi1zUUtmMEZiUEE?oc=5",
-              "id": "sn-us-GOOGL-0"
+              "title": "[서학개미 레이더] 테슬라 주가 갈림길…인도량 48만 대에 신기록 걸렸다",
+              "publisher": "코인리더스",
+              "published_at": "2027-01-02T00:47:29+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VM3RyZkpJYTVWaVlBRE9sYS1ESktBVTBZS0FfVjNFZ3FIRjlfRDRpWVJFSWh6V0dyOEpqNkE1aVFaZEEwR0xWVk9R?oc=5",
+              "id": "sn-us-TSLA-0"
             },
             {
-              "title": "알파벳 주가, 제미나이 AI 보안 침해 사고 이후 하락",
-              "publisher": "VT Markets",
-              "published_at": "2026-12-31T10:54:58+00:00",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXdETlVmQWpLNUxNOW0xXzE1RFgxRnZCTnpzSC1wSHU5TWZDLXRqNmRsQ3RfWEdOaTJPMVNnMDYteVBfYl8tTkxjMEpNV3pKZEF3TUFlTGRHMUJ5T0s0c0dEMVFNQ1ZSQzF6Q3B0alNITHA0QkFDS2UxUlVwMzJRS1VxdzFHY2JVZ2lHclJReDlOeUNPMkFLNDMtWHhadw?oc=5",
-              "id": "sn-us-GOOGL-1"
+              "title": "테슬라 주가, 2026년 13.3% 하락…연간 인도량 10.4% 증가 전망",
+              "publisher": "토큰포스트",
+              "published_at": "2027-01-01T20:23:37+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfY3gzdXNGV3lKenVuN1hPTkRMRm1EMktpYmg4WDhBOElnUnZ1XzZyVFlDa3FuVkZ2d1RMeFFhN3BjMU1raEdWRjNrUEt6OHNLdkJBQ01R0gFbQVVfeXFMTy1xWklMbnhxT3U1Ykg3QW1aTVFvRF82X3ktMFJoVVBQQmU0ckZvZGNXZ3NnVDJtU253dExxSDVYU3l2UFZOLVVkcTROb1J2alVublNqQmltMU9GNA?oc=5",
+              "id": "sn-us-TSLA-1"
             },
             {
-              "title": "알파벳, AI 제미나이 코드 유출 ‘중대 사고’로 공시",
-              "publisher": "이코노미블록",
-              "published_at": "2026-12-31T01:13:29+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KNTA2a1g3LUtKamZpY0kxQXZOQW9CQklMemxwdUZ5ZnBhMEFPcDZVZlN4R0ZPb3p3bk54aEU5Tk02QlZFNFdRQ2t3Snk?oc=5",
-              "id": "sn-us-GOOGL-2"
+              "title": "테슬라 주가, 매출 증가에도 2022년 이후 최악…이유?",
+              "publisher": "BeInCrypto",
+              "published_at": "2027-01-01T16:03:26+00:00",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RSTlfYmN2blZzZHV5blVVSkZGQjlDV1J0eE1rNmFkcDBvaWhBODhyRi13elNzLUhlb0J6cDVoRDhSenFYOXZxMFlXVGRYbDBxTHRXUFY2TjhpN19mdE9zaDdnWFAxejFlbmZxYmw1c0ZiZlk?oc=5",
+              "id": "sn-us-TSLA-2"
             },
             {
-              "title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
-              "publisher": "TIKR.com",
-              "published_at": "2026-12-30T23:49:49+00:00",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTR3cW51dmQ5bDVBeHltaTFxUkRGYkVRaVhIa2s4NE13MzhZVU5ybmw1ZEl2TE1XTzlXUFhvV2NRODE4U1FOenFUUU9ObDJvMXJjajctN1RCOG81Q05RV2V4RDloWXR5bGsta193dlJ3Tmtoa1dPQVZYM1NYTzVhYWhGbG9QX285TktPN2Rvam5QcEtweFNjQkcxdXJHbUdXY3dMbg?oc=5",
-              "id": "sn-us-GOOGL-3"
+              "title": "머스크가 직접 끊었던 앤트로픽과 테슬라가 장기 사용 계약…금액·기간은 비공개",
+              "publisher": "위키트리",
+              "published_at": "2027-01-01T12:04:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wb0JHZk5ZLVc0cmFVLTN2X1FMdVpNM3Nmb2JJdjZqc1RlV2xWaUF0VWhZWndhbjNqa05CM2JFem13QXE0LXNjM0U2RjJZcDJLaVNrRnhB?oc=5",
+              "id": "sn-us-TSLA-3"
             }
           ]
         },
@@ -1561,37 +1561,37 @@
           "publisher_count": 6,
           "articles": [
             {
+              "title": "AMD 주가 $477: 2026년 123% 상승, 거래 세션 2회 남아",
+              "publisher": "FinanceFeeds",
+              "published_at": "2027-01-01T14:26:45+00:00",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmNPOS16Ync1RHJoRDRMQlo3R2VEVmFJNzZRLTJXYWZEb2U4SXhTeVFXSG9VZDJMVTJYWFBsMjRXODBCa1ROYnJTM2l4UjRKUDJ5bTU3aHpsdGtIbnh5Y2tRNHlGSDdWUnlPU25LY2plejJfUGZZRnZFZjBzWGtXU1BTVQ?oc=5",
+              "id": "sn-us-AMD-0"
+            },
+            {
+              "title": "AMD 주가, 2026년 120% 이상 상승: 고성장에 힘입어 2027년 신고가 경신할 수 있을까?",
+              "publisher": "TradingKey",
+              "published_at": "2027-01-01T02:00:00+00:00",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdzRuM0xGZWxKaVByckhpZFVxLXdONVZNalQycGwxY1lIQUd6MWswbFZYcnFFVk00Q19xS25CMmZUWG9uTVd6bzg1MmJYM2tGdEZ1TGlJOGlDUFZ0Z1JQZ3kyMHd0OHBMaHhPQ3dQOWRPZDJsM2NwX1pPVWk4SGJLaVlYby1RTjdxQ0ZjSVJnUnFLMHE2aG8yZzlBUkx3NVJhcVRMWE85U1RMSmJOQjZDQ1lpSWN6TU9YMXRmYkpnX19wT0ZfUEJRZXlqNHFUNjBJQ1E?oc=5",
+              "id": "sn-us-AMD-1"
+            },
+            {
               "title": "AMD, 466.37달러로 연말 거래 마감…AI 반도체 성장 기대 속 3거래일 연속 하락",
               "publisher": "제민일보",
               "published_at": "2026-12-31T23:39:07+00:00",
               "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc3ZzVm93LVNQRklkcmlDc2kwWlpQWmNWSU4zQnNFVDZsSTdWTWZjS0R5MUd3Y0FMNjhOQ0JTV0F1dWJIVm9LOFByZVhWUlZZc19QVlRjdUIyVTVQaGpNR1UybDE2dms?oc=5",
-              "id": "sn-us-AMD-0"
+              "id": "sn-us-AMD-2"
             },
             {
               "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
               "publisher": "TIKR.com",
               "published_at": "2026-12-31T21:23:21+00:00",
               "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGpUbHRGZzFSaUY2anVrWlZOOFBuVThhQk1YZlJEQlhaN0pkWlBicVNxVEZBd0FfUS11MkprWnhtMk94SkszWllUTGMzNE9aakRFV2F3YXZfU3JKZF96SFpuYjVTQXZmYUxsSzl2RU5KVHRvdnZmNTI1RklVdEJjby05Q2xSRzBKbjFJc1JfOWw0TVRheUVpc2NXUGE5c3NYWjZ5aXBmNFAyeG1TUVVRWndn?oc=5",
-              "id": "sn-us-AMD-1"
-            },
-            {
-              "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
-              "publisher": "제민일보",
-              "published_at": "2026-12-31T21:20:42+00:00",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
-              "id": "sn-us-AMD-2"
-            },
-            {
-              "title": "[美특징주]AMD, 中 반도체 수출규제 부담 지속…주가 2%↓",
-              "publisher": "이데일리",
-              "published_at": "2026-12-31T20:08:47+00:00",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEk4U2NwYk9XQVZVMjh5NmZRV2RHZ2FpZEttN0x3OGR0d0QwakJVRkkwLW8wc0wwbmRrS0ZwWFVWZUI0U2t0cTcxN2c4THpwbV9NcW16M1N6UWp2VkJybnpqX2dDRktFYk15VDVrd2xDM2g0bHQtb2MtWU9IQTE0bQ?oc=5",
               "id": "sn-us-AMD-3"
             }
           ]
         }
       ],
-      "as_of": "2027-01-01T15:32:49.397128+09:00",
+      "as_of": "2027-01-02T14:52:27.306674+09:00",
       "status": "ok",
       "method": "최근 72시간 기사 수·서로 다른 발행처 수; 지정된 후보 9개 내 비교",
       "candidate_count": 9,
@@ -3850,11 +3850,54 @@
           "eligible_for_direction_check": false
         }
       }
+    },
+    {
+      "forecast_date_kst": "2027-01-02",
+      "captured_at": "2027-01-02T14:55:30.344154+09:00",
+      "ai_model": "gemini-3.6-flash → gemini-3.5-flash",
+      "review_status": "completed",
+      "evaluation_horizon_trading_sessions": 5,
+      "horizon_note": "기록 기준 5거래일(약 1주)은 향후 비교를 위한 운영상 정의이며 원문 분석 기간은 별도 보존함",
+      "forecasts": {
+        "stocks_kr": {
+          "direction": "중립",
+          "confidence": "낮음",
+          "original_horizon": "단기 (1~2주)",
+          "benchmark_id": "KOSPI",
+          "benchmark_as_of": "2026-12-30",
+          "benchmark_value": 5177.8,
+          "benchmark_source": "Yahoo Finance",
+          "baseline_status": "delayed",
+          "eligible_for_direction_check": false
+        },
+        "stocks_us": {
+          "direction": "하락 우세",
+          "confidence": "보통",
+          "original_horizon": "단기 (1~2주)",
+          "benchmark_id": "NASDAQCOM",
+          "benchmark_as_of": "2026-12-31",
+          "benchmark_value": 24493.17,
+          "benchmark_source": "FRED / Federal Reserve Bank of St. Louis",
+          "baseline_status": "recent_observation",
+          "eligible_for_direction_check": true
+        },
+        "bonds": {
+          "direction": "하락 우세",
+          "confidence": "보통",
+          "original_horizon": "단기 (1~2주)",
+          "benchmark_id": null,
+          "benchmark_as_of": null,
+          "benchmark_value": null,
+          "benchmark_source": null,
+          "baseline_status": "not_scored",
+          "eligible_for_direction_check": false
+        }
+      }
     }
   ],
   "forecast_archive_summary": {
-    "saved_days": 52,
-    "latest_saved_date": "2027-01-01",
+    "saved_days": 53,
+    "latest_saved_date": "2027-01-02",
     "current_run_archived": true,
     "note": "AI 예측 시점의 최초 기록을 유지합니다. 실제 결과·적중률은 forecast_accuracy_summary에 별도로 계산합니다."
   },
@@ -4320,17 +4363,31 @@
         "hits": 3,
         "accuracy_pct": 37.5,
         "pending": 0,
-        "excluded": 44
+        "excluded": 45
       },
       "US": {
         "scored": 17,
         "hits": 11,
         "accuracy_pct": 64.7,
         "pending": 4,
-        "excluded": 31
+        "excluded": 32
       }
     },
     "recent": [
+      {
+        "forecast_date_kst": "2027-01-02",
+        "topic": "stocks_us",
+        "status": "excluded",
+        "reason": "예측 시점의 직전 확정 종가와 날짜가 일치하지 않음(장중 또는 지연 자료)",
+        "evaluation": null
+      },
+      {
+        "forecast_date_kst": "2027-01-02",
+        "topic": "stocks_kr",
+        "status": "excluded",
+        "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
+        "evaluation": null
+      },
       {
         "forecast_date_kst": "2027-01-01",
         "topic": "stocks_us",
@@ -4396,20 +4453,6 @@
       },
       {
         "forecast_date_kst": "2026-12-28",
-        "topic": "stocks_kr",
-        "status": "excluded",
-        "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
-        "evaluation": null
-      },
-      {
-        "forecast_date_kst": "2026-12-27",
-        "topic": "stocks_us",
-        "status": "excluded",
-        "reason": "예측 시점의 직전 확정 종가와 날짜가 일치하지 않음(장중 또는 지연 자료)",
-        "evaluation": null
-      },
-      {
-        "forecast_date_kst": "2026-12-27",
         "topic": "stocks_kr",
         "status": "excluded",
         "reason": "기준 관측값이 원래 평가 대상에서 제외됨",
